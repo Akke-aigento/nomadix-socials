@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="nx-size" content="1080x1350">
+<title>Post ma: dubbel betaald? Rapporten › Bonnen</title>
+<link rel="stylesheet" href="../../brand.css">
+<!-- POSTS-2 · post (1 beeld), pijler Feature, typografisch + nagebouwde UI-scène.
+     Bron: changelog 2026.17ao `rapport_bonnen_1` (Rapporten › Bonnen: zoeken op bonnummer, tafel, product of bedrag;
+     filter op betaalwijze/medewerker; bon openen = lijnen, wat geannuleerd of terugbetaald is en door wie; CSV).
+     Het scherm is nagebouwd met voorbeeldgegevens (tafel 4, € 32,70 uit de demovideo van Café De Wissel); dat staat ook in beeld. -->
+<style>
+  body { background: var(--cream); }
+  .quote { position:absolute; left:80px; right:80px; top:170px; }
+  .quote .q { font-family:"Poppins",sans-serif; font-weight:800; font-size:84px; line-height:1.02; letter-spacing:-.02em; color:var(--navy); }
+  .quote .q .m { color:var(--coral); }
+  .ui { left:80px; right:80px; top:560px; padding:34px 38px 26px; }
+  .crumb { font-family:"Poppins",sans-serif; font-weight:600; font-size:28px; color:var(--navy); display:flex; justify-content:space-between; align-items:center; }
+  .crumb span.m { color:var(--mute); font-weight:500; }
+  .search { margin:20px 0 10px; border:3px solid var(--coral); border-radius:18px; padding:16px 22px; font-size:30px; font-weight:600; display:flex; gap:16px; align-items:center; }
+  .search i { width:22px; height:22px; border:3px solid var(--navy); border-radius:50%; display:inline-block; position:relative; }
+  .search i:after { content:""; position:absolute; width:10px; height:3px; background:var(--navy); right:-9px; bottom:-4px; transform:rotate(45deg); }
+  .found { font-size:22px; color:var(--mute); margin:12px 2px 4px; }
+  .bon { display:grid; grid-template-columns: 120px 1fr auto; gap:14px; align-items:center; padding:20px 4px; border-top:1px solid var(--line); font-size:27px; }
+  .bon b { font-family:"Poppins",sans-serif; font-weight:600; }
+  .bon .s { font-size:22px; color:var(--mute); margin-top:2px; }
+  .bon.hi { background:var(--coral-soft); border-radius:16px; padding:20px 14px; border-top:0; }
+  .foot { position:absolute; left:80px; right:80px; top:1065px; font-size:34px; line-height:1.38; font-weight:500; color:var(--navy); }
+  .note { position:absolute; left:80px; bottom:62px; font-size:20px; color:var(--mute); }
+</style>
+</head>
+<body>
+  <img class="logo tr" src="../../logo-navy.png" alt="SellQo" style="height:54px;top:64px">
+  <div class="kicker" style="position:absolute;top:84px;left:80px" data-slot="kicker" data-label="Bovenregel" data-max="30">Een gast belt</div>
+  <div class="quote"><div class="q" data-slot="titel" data-label="Citaat" data-max="60">“Ik denk dat ik vrijdag <span class="m">dubbel betaald</span> heb.”</div></div>
+
+  <div class="card ui">
+    <div class="crumb">Rapporten › Bonnen <span class="m">vrijdag</span></div>
+    <div class="search"><i></i>32,70</div>
+    <div class="found">2 bonnen · zoek op bonnummer, tafel, product of bedrag</div>
+    <div class="bon"><b>#1042</b><div>Tafel 4<div class="s">21:14 · Bancontact</div></div><b>€ 32,70</b></div>
+    <div class="bon hi"><b>#1043</b><div>Tafel 4<div class="s">21:15 · Bancontact</div></div><b>€ 32,70</b></div>
+  </div>
+
+  <div class="foot" data-slot="tekst" data-label="Uitleg" data-max="160">Open de bon en je ziet de lijnen, wat geannuleerd of terugbetaald is, en door wie.</div>
+  <div class="note">Nagebouwd scherm met voorbeeldgegevens</div>
+</body>
+</html>

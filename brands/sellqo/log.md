@@ -2,6 +2,35 @@
 
 Wat er gepost is, per week (maandag). Lees dit vóór je een nieuwe week maakt: geen onderwerp, scène of changelog-item herhalen.
 
+## Week van 2026-11-30 (POSTS-2: 4 items)
+
+Gemaakt op 29-11 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: post, carrousel en reel (met bibliotheeknummer) `pending_approval`; poll-story `manual` + `sticker`.
+**Let op:** de 4 items van de week van 23-11 staan nog op `pending_approval`/`manual` en zijn nooit online gegaan (niet goedgekeurd). Daarom is het testslot van vorige week (ma 19:40) herhaald.
+Bron voor claims: sellqo-repo (main 2ef15c5): changelog 2026.17ao `rapport_bonnen_1`, `kassa_huis_redenen_1`, `kassa_afspraken_1`; landing `sector.horeca.video_desc_kassa`. Live `pricing_plans` gelezen; geen prijzen gebruikt.
+**Echt beeld:** frames uit de officiële kassa-demovideo (`https://sellqo.be/assets/demo/sellqo-kassa.mp4`, opgenomen in de demowinkel, staat op sellqo.app/horeca), met ffmpeg bijgesneden tot verticale clips (`weeks/2026-11-30/clips/`, zonder de ingebrande ondertitels). De post is een nagebouwd scherm met voorbeeldgegevens (staat in beeld). Geen nieuw materiaal van Akke in de mediabibliotheek (enkel kopieën van vorige posts).
+Meetdata 14 d: bereik 0–15 per item, scores 0–33. Geen signalen van Akke behalve goedkeuringen. Toegepast uit `lessen.md`: tips-carrousel met cta `opslaan` op wo-avond (`exploit`), reel en carrousel 's avonds, hook `contrast`/`vraag`.
+Onafhankelijke review (subagent, zonder maakgeschiedenis): A 10, B **8 (afgekeurd)**, C 9, D 9. Verwerkt: B andere vraag ("Krijgt je team na de shift een gratis drankje?"), kortere ondertitel, beeld = rekening met drankjes i.p.v. barscherm; C slides 5+6 samengevoegd (7 slides, één idee), laatste slide met doorstuurzin; D eindkaart "In één kassa." (was "Op één scherm.", las als overclaim) en korter; A "open de bon" weg uit de UI-regel, CSV uit de caption. Niet verwerkt: schuine hook-sticker en woord-per-woord-ondertitels (gedeelde Reel.tsx); echte screenshots van de knoppen Personeel/Van het huis en het rapportblok (niet beschikbaar: geen beheer-/kassatoegang vanuit de taak).
+Score na verwerking (eigen herbeoordeling): A 10, B 9, C 10 (echt beeld 0 buiten slide 2), D 10.
+
+| Dag + uur | Wat | Pijler | Idee | Structuur / format | Hook | Score | Bron |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ma 30/11 19:45 **(test)** — maandagavond vóór het avondvenster; vorige week gepland op 19:40 maar nooit online gegaan | post | Feature | "Ik denk dat ik vrijdag dubbel betaald heb.": Rapporten › Bonnen, zoeken op bedrag, bon openen | typografisch + ui-scene / post-bonnen (nieuw) | verhaal (citaat) | 10/12 | changelog `rapport_bonnen_1` |
+| di 01/12 12:20 — lunch, drukste moment voor een sticker | story + poll | Samen | "Krijgt je team na de shift een gratis drankje?" (Ja / Nee, ze betalen), teaser voor wo | poll / story-poll-foto | vraag | 9/12 | geen claim; frame demovideo |
+| wo 02/12 20:50 — na sluiting, administratietijd (bewaren) | carrousel (7) | Ondernemerstips | Personeel of van het huis: twee knoppen, apart in X/Z-rapport, kortingsafspraken, "vraag je boekhouder" | **Problem-Proof** / Remotion statement + split + cta | contrast | 10/12 | changelog `kassa_huis_redenen_1`, `kassa_afspraken_1` |
+| do 03/12 21:10 — sterkste slot (avond) | reel (14,6 s, Kassa Groove) | Feature | Tafel 4 → Verstuur → bar tapt → Klaar → keuken krijgt de bon met allergenen | reel-schermopname (demovideo) | contrast ("Geen briefjes. Geen geloop.") | 10/12 | landing `sector.horeca.video_desc_kassa`; demovideo |
+
+De drie vragen:
+- **ma post** — doorsturen naar je vennoot of zaalverantwoordelijke die de telefoon opneemt: "zo vind je dat terug". Hook: het citaat van de gast. Eén idee: elke bon terugvinden op bedrag.
+- **di story** — geen doorstuur-item maar een reactie: elke uitbater heeft er een regel voor. Hook: de vraag. Eén idee: hoe doe jij het?
+- **wo carrousel** — naar je boekhouder of vennoot ("zo houden we dat apart"). Hook: "Personeel of van het huis? Je rapport weet het." Eén idee: gratis per reden apart houden.
+- **do reel** — een uitbater naar zijn barman/kok, of naar een zaak waar de briefjes nog over de toog vliegen. Hook: "Geen briefjes. Geen geloop." + rekening van tafel 4. Eén idee: één tik en bar en keuken weten het.
+
+Labels (`content_tags`): ma `feature/typografisch/post-bonnen/verhaal/middel/link/test(tijd)` · di `samen/poll/story-poll-foto/vraag/kort/reageren/explore` ·
+wo `tips/lijst/remotion-slide/contrast/lang/opslaan/exploit, genre problem-proof` · do `feature/reel-schermopname/remotion-reel/contrast/middel/delen/explore, genre schermopname`.
+Gebruikte changelog-items: `rapport_bonnen_1`, `kassa_huis_redenen_1`, `kassa_afspraken_1`. Gebruikt beeld: kassa-demovideo (rekening tafel 4, Verstuur, barscherm, keukenscherm).
+Muziek: do Kassa Groove (122 BPM, scènes op 4–6 tellen, start 0). Reel 3,2 MB.
+Nog niet gebruikt (nieuw sinds vorige week): `kassa_dag_afsluiten_1` (dag afsluiten in 5 stappen), `kassa_zaalplan_aanpassen_1`, `kassa_donker_1`, `kassa_auto_versturen_1`, `kassa_lang_drukken_1`, `kassa_korting_rekening_1`, `kassa_mijn_verbruik_1` (niet met GKS), `kassa_rechten_per_medewerker_1`, `kassa_offline_naam_1`, `kassa_netwerk_advies_1`, `kassa_nood_*`, `inkoop_controle_1`, `incasso_stopzetten_1`, `app_split_1`, `kassa_toestelnamen_1`, `kassa_koppelen_account_1`, `kassa_vergeten_uit_1`.
+
 ## Week van 2026-11-23 (POSTS-2: 4 items)
 
 Gemaakt op 22-11 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: post, carrousel en reel (met bibliotheeknummer) `pending_approval`; poll-story `manual` + `sticker`.
