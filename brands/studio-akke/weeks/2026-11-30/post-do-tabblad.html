@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="nx-size" content="1080x1350">
+<title>Post do: kijk naar je tabblad (favicon)</title>
+<link rel="stylesheet" href="../../brand.css">
+<style>
+  .tabs { position:absolute; left:-40px; right:-40px; top:150px; height:210px; background:#0b1020; border-bottom:3px solid rgba(255,255,255,.08); transform:rotate(-3deg); display:flex; gap:10px; padding:40px 60px 0; }
+  .tab { flex:1; min-width:0; height:170px; background:#1C2438; border-radius:26px 26px 0 0; display:flex; align-items:center; gap:20px; padding:0 26px; color:#CBD5E1; font:600 36px/1 Inter, sans-serif; white-space:nowrap; overflow:hidden; }
+  .tab img { width:64px; height:64px; flex:none; border-radius:14px; background:#F4F1EC; padding:6px; }
+  .tab span { overflow:hidden; text-overflow:ellipsis; }
+  .tab.you { background:#F4F1EC; color:#111; outline:6px solid #F2456D; outline-offset:-6px; }
+  .globe { width:56px; height:56px; flex:none; border-radius:50%; border:5px solid #9CA3AF; position:relative; }
+  .globe::before { content:""; position:absolute; inset:-5px 14px; border:5px solid #9CA3AF; border-radius:50%; }
+  .globe::after { content:""; position:absolute; left:-5px; right:-5px; top:20px; border-top:5px solid #9CA3AF; }
+  .arrow { position:absolute; right:140px; top:410px; color:#F2456D; font:800 40px/1 'JetBrains Mono', monospace; transform:rotate(-3deg); }
+  .content { position:absolute; left:80px; right:80px; top:540px; display:flex; flex-direction:column; gap:34px; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="glow teal" style="width:760px; height:760px; right:-300px; top:-200px"></div>
+  <div class="glow violet" style="width:760px; height:760px; left:-300px; bottom:-200px"></div>
+  <div class="tabs">
+    <div class="tab"><img src="img/fav/studioakke.svg" alt=""><span>Studio Akke</span></div>
+    <div class="tab"><img src="img/fav/loveke.png" alt=""><span>Loveke</span></div>
+    <div class="tab"><img src="img/fav/sellqo.png" alt=""><span>SellQo</span></div>
+    <div class="tab you"><i class="globe"></i><span>jouwzaak.be</span></div>
+  </div>
+  <div class="arrow">jij? ↑</div>
+  <div class="content">
+    <div class="code" data-slot="reeks" data-label="Reeks" data-max="28"><span class="c">//</span> kleine moeite</div>
+    <h1 class="h" style="font-size:118px; line-height:.98" data-slot="titel" data-label="Titel" data-max="40">Kijk eens naar<br>je <span class="grad">tabblad.</span></h1>
+    <p class="lead" style="font-size:44px; max-width:880px" data-slot="tekst" data-label="Tekst" data-max="110">Dat icoontje heet een favicon. Staat daar je logo, of een grijs wereldbolletje?</p>
+  </div>
+  <div class="brand bl"><img src="../../mark.svg" alt="">Studio <b>Akke</b></div>
+</body>
+</html>

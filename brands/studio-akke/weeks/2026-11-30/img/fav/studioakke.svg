@@ -1,0 +1,72 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icon Only - For Favicon/Social Media -->
+  
+  <!-- Background circle for better visibility -->
+  <circle cx="60" cy="60" r="55" fill="url(#bgGradIcon)" opacity="0.1"/>
+  
+  <!-- Hexagon Icon - Large centered -->
+  <g id="icon" transform="translate(30, 30)">
+    <!-- Outer hexagon -->
+    <path d="M30 8 L 48 18 L 48 38 L 30 48 L 12 38 L 12 18 Z" 
+          fill="none" 
+          stroke="url(#hexGradIcon)" 
+          stroke-width="4"
+          opacity="0.5"/>
+    
+    <!-- Middle hexagon -->
+    <path d="M30 12 L 44 20 L 44 36 L 30 44 L 16 36 L 16 20 Z" 
+          fill="none" 
+          stroke="url(#hexGradIcon)" 
+          stroke-width="3.5"
+          opacity="0.7"/>
+    
+    <!-- Inner solid hexagon -->
+    <path d="M30 18 L 40 24 L 40 32 L 30 38 L 20 32 L 20 24 Z" 
+          fill="url(#hexGradIcon)"/>
+    
+    <!-- Corner accents - larger for visibility -->
+    <circle cx="30" cy="8" r="4" fill="#14b8a6">
+      <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="48" cy="18" r="4" fill="#06b6d4">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="48" cy="38" r="4" fill="#0ea5e9">
+      <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="30" cy="48" r="4" fill="#14b8a6">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="12" cy="38" r="4" fill="#06b6d4">
+      <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="12" cy="18" r="4" fill="#0ea5e9">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Large A in center -->
+    <path d="M24 52 L 30 36 L 36 52" 
+          stroke="#ffffff" 
+          stroke-width="4" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none"/>
+    <line x1="26" y1="46" x2="34" y2="46" 
+          stroke="#ffffff" 
+          stroke-width="4" 
+          stroke-linecap="round"/>
+  </g>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="bgGradIcon" x1="5" y1="5" x2="115" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="hexGradIcon" x1="42" y1="38" x2="72" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+</svg>
