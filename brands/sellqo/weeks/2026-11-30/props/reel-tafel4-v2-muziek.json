@@ -1,0 +1,51 @@
+{
+ "brand": "sellqo",
+ "hook": "Geen briefjes. Geen geloop.",
+ "transition": "slide",
+ "captionStyle": "bar",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-11-30/clips/kassa-rekening.mp4",
+   "from": 0.9,
+   "dur": 2.95,
+   "caption": "Tafel 4 wil nog twee pils."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-11-30/clips/kassa-verstuur.mp4",
+   "from": 0.3,
+   "dur": 1.97,
+   "caption": "Eén tik op Verstuur."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-11-30/clips/kassa-bar.mp4",
+   "from": 0.95,
+   "dur": 2.46,
+   "caption": "Aan de bar: elke drankbon per tafel."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-11-30/clips/kassa-bar.mp4",
+   "from": 3.2,
+   "dur": 1.97,
+   "caption": "Getapt? Eén tik op Klaar."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-11-30/clips/kassa-keuken.mp4",
+   "from": 0.5,
+   "dur": 3.93,
+   "caption": "De keuken krijgt de bon, met de allergenen erbij."
+  },
+  {
+   "type": "end",
+   "dur": 2.95,
+   "title": "Zaal, toog en keuken.\nIn één kassa.",
+   "sub": "Gefilmd in onze demowinkel. Bekijk de hele demo op sellqo.app/horeca.",
+   "cta": "Link in bio"
+  }
+ ],
+ "music": "brands/sellqo/music/house-kassa-groove.mp3"
+}
