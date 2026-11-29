@@ -29,6 +29,7 @@ Labels (`content_tags`): ma `feature/typografisch/post-bonnen/verhaal/middel/lin
 wo `tips/lijst/remotion-slide/contrast/lang/opslaan/exploit, genre problem-proof` · do `feature/reel-schermopname/remotion-reel/contrast/middel/delen/explore, genre schermopname`.
 Gebruikte changelog-items: `rapport_bonnen_1`, `kassa_huis_redenen_1`, `kassa_afspraken_1`. Gebruikt beeld: kassa-demovideo (rekening tafel 4, Verstuur, barscherm, keukenscherm).
 Muziek: do Kassa Groove (122 BPM, scènes op 4–6 tellen, start 0). Reel 3,2 MB.
+In SellQo gezet op 29-11: 4 rijen (ma, wo, do `pending_approval`; di `manual` + `sticker`), uurcontrole zonder dubbels, melding `social_posts_ready` verstuurd. **`image_recipes` = null**: het ophalen via `net.http_get` werd in deze run geweigerd (toestemming), dus tekst-in-beeld aanpassen vanuit de planning werkt niet voor ma/di; de `.recipe.json`-bestanden staan wel in `weeks/2026-11-30/`.
 Nog niet gebruikt (nieuw sinds vorige week): `kassa_dag_afsluiten_1` (dag afsluiten in 5 stappen), `kassa_zaalplan_aanpassen_1`, `kassa_donker_1`, `kassa_auto_versturen_1`, `kassa_lang_drukken_1`, `kassa_korting_rekening_1`, `kassa_mijn_verbruik_1` (niet met GKS), `kassa_rechten_per_medewerker_1`, `kassa_offline_naam_1`, `kassa_netwerk_advies_1`, `kassa_nood_*`, `inkoop_controle_1`, `incasso_stopzetten_1`, `app_split_1`, `kassa_toestelnamen_1`, `kassa_koppelen_account_1`, `kassa_vergeten_uit_1`.
 
 ## Week van 2026-11-23 (POSTS-2: 4 items)
