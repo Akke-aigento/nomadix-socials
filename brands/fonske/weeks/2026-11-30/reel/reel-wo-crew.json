@@ -1,0 +1,51 @@
+{
+ "brand": "fonske",
+ "hook": "One last night out\nbefore everyone flies home?",
+ "transition": "cut",
+ "captionStyle": "pop",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-11-30/reel/src/3e7b98d1.mp4",
+   "from": 4.5,
+   "dur": 2.0,
+   "caption": "Get your crew together"
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-11-30/reel/src/c607e920.mp4",
+   "from": 2.4,
+   "dur": 2.0,
+   "caption": "One last night out"
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-11-30/reel/src/cdd717dc.mp4",
+   "from": 4.0,
+   "dur": 2.0,
+   "caption": "Bar to bar through Leuven"
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-11-30/reel/src/3e8a2ecd.mp4",
+   "from": 9.5,
+   "dur": 2.0,
+   "caption": "Four bars, one night"
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-11-30/reel/src/011ba278.mp4",
+   "from": 2.0,
+   "dur": 1.8,
+   "caption": "Next stop!"
+  },
+  {
+   "type": "end",
+   "dur": 3.2,
+   "title": "Your crew.\nYour date.",
+   "sub": "Private Fonske Crawl · €19.99 p.p. (min. €239.88) · 18+",
+   "cta": "Request via link in bio"
+  }
+ ],
+ "music": "brands/fonske/music/feest-brass-night.mp3"
+}

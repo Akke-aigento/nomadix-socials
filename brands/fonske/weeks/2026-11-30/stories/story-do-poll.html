@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="nx-size" content="1080x1920">
+<title>Christmas break poll</title>
+<link rel="stylesheet" href="../../../brand.css">
+<!-- Pollstory (do 3 dec, test 08:40). Echte still uit crawlvideo cdd717dc (t 15,0 s, crawl 01: groep in kappen op het plein, regen). Pollsticker in de vrije strook y 900-1250. -->
+<style>
+.bg { position:absolute; inset:0; }
+.bg img { width:100%; height:100%; object-fit:cover; object-position:center 60%; }
+.bg::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(17,12,8,.92) 0%, rgba(17,12,8,.8) 40%, rgba(17,12,8,.25) 62%, rgba(17,12,8,.1) 100%); }
+</style>
+</head>
+<body>
+  <div class="bg"><img src="../../../photos/2026-10-24/still-cdd717dc-t15-0.jpg" alt=""></div>
+  <div class="brandrow" style="top:250px; left:var(--pad)"><img src="../../../logo-mark.png" alt=""><span class="wordmark">The Fonske Crawl</span></div>
+  <div style="position:absolute; left:var(--pad); right:var(--pad); top:360px; display:flex; flex-direction:column; gap:24px">
+    <div class="kicker" data-slot="kicker" data-label="Kicker" data-max="34">Leuven &middot; December</div>
+    <h1 class="display" style="font-size:150px" data-slot="titel" data-label="Titel" data-max="40">Christmas break:<br><span class="gold">Leuven or home?</span></h1>
+    <div class="lead" data-slot="tekst" data-label="Tekst" data-max="80">Vote below.</div>
+  </div>
+</body>
+</html>

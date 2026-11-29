@@ -93,7 +93,8 @@
       "faces": "ja",
       "note": "vier jongens, duimen en pintjes, affichemuur",
       "used": [
-        "2026-10-26 recap"
+        "2026-10-26 recap",
+        "2026-11-30 post-vr-team (posters bovenaan vervaagd: 7f8e63f3-blur-posters.jpg)"
       ]
     },
     {
@@ -104,7 +105,8 @@
       "faces": "nee",
       "note": "regen, paraplu's, Leuven bij nacht met toren, groep van achteren",
       "used": [
-        "2026-10-26 recap"
+        "2026-10-26 recap",
+        "2026-11-30 carrousel-landmarks cover"
       ]
     },
     {
@@ -218,6 +220,28 @@
       "note": "still uit crawlvideo f3f4f5c4 op 6,0 s: groep in de verte op een zebrapad in de regen, straatlantaarn, verlichte gevels; geen herkenbare gezichten",
       "used": [
         "2026-11-27 story-tonight"
+      ]
+    },
+    {
+      "id": "still-cdd717dc-t8-0",
+      "night": "2026-10-24",
+      "path": "photos/2026-10-24/still-cdd717dc-t8-0.jpg",
+      "type": "street",
+      "faces": "nee",
+      "note": "still uit crawlvideo cdd717dc op 8,0 s: groep van achteren met paraplu's op het plein bij de bushalte, regen",
+      "used": [
+        "2026-11-30 carrousel-landmarks slide 5"
+      ]
+    },
+    {
+      "id": "still-cdd717dc-t15-0",
+      "night": "2026-10-24",
+      "path": "photos/2026-10-24/still-cdd717dc-t15-0.jpg",
+      "type": "street",
+      "faces": "nee",
+      "note": "still uit crawlvideo cdd717dc op 15,0 s: groep in kappen van achteren op natte kasseien, rood-blauwe jas",
+      "used": [
+        "2026-11-30 story-do-poll"
       ]
     }
   ]
