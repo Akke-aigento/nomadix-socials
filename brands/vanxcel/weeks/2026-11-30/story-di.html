@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="nx-size" content="1080x1920">
+<title>Sea or mountains poll</title>
+<link rel="stylesheet" href="../../brand.css">
+<!-- photo-split-poll-story (nieuw, 29-11-2026): twee echte reisfoto's boven elkaar + één vraag; Akke plakt de poll-sticker op de naad.
+     Boven: vx-2022-07-30-georgia-1210 (dag 120, Adjara). Onder: vx-2022-04-28-georgia-0242 (dag 27, Georgië).
+     Tekst boven 250 px, onder 340 px vrij. Sticker-zone y ≈ 1000–1260. -->
+<style>
+  .half { position:absolute; left:0; right:0; height:960px; overflow:hidden; }
+  .half img { width:100%; height:100%; object-fit:cover; }
+  .a { top:0; } .b { top:960px; }
+  .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(10,10,10,.85) 0%, rgba(10,10,10,.45) 30%, rgba(10,10,10,0) 45%); }
+  .top { position:absolute; left:var(--pad); right:var(--pad); top:270px; }
+  .tag { position:absolute; left:var(--pad); font-family:"Inter"; font-weight:600; font-size:34px; color:#fff; background:rgba(10,10,10,.55); padding:10px 20px; border-radius:8px; }
+  .t1 { top:840px; } .t2 { top:1500px; }
+</style>
+</head>
+<body>
+  <div class="half a"><img src="../../media/vx-2022-07-30-georgia-1210.jpg" alt="" style="object-position:center 60%"></div>
+  <div class="half b"><img src="../../media/vx-2022-04-28-georgia-0242.jpg" alt="" style="object-position:center 45%"></div>
+  <div class="shade"></div>
+  <div class="top">
+    <div class="stamp" style="font-size:30px"><span class="dot"></span><span data-slot="kicker" data-label="Bovenregel" data-max="28">Six months on the road</span></div>
+    <h1 class="display" style="font-size:140px; margin-top:30px" data-slot="titel" data-label="Titel" data-max="30">Wake up<br><span class="amber">where?</span></h1>
+  </div>
+  <div class="tag t1" data-slot="a" data-label="Foto boven" data-max="30">Day 120 · Georgia</div>
+  <div class="tag t2" data-slot="b" data-label="Foto onder" data-max="30">Day 27 · Georgia</div>
+</body>
+</html>

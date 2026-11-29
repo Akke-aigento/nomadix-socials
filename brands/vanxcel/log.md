@@ -141,3 +141,29 @@ De drie vragen (POSTS-2 §2):
 Kwaliteitspoort (zelf / onafhankelijke subagent vóór fixes): carrousel 11 / 9, reel 11 / 11, productpost 7 (geschrapt), odometerpost 11 / –, story 10 / 8. Verwerkt na review: caption carrousel ("flatbed" weg, concrete doorstuurzin), nummerplaat in de reelclip vervaagd, story: donkerder verloop achter de vraag en uitsnede zonder vervaagd vlak. Niet overgenomen: "six months klopt niet met de data" (beslissing Akke 16-10: duur in posts = 6 months). Open: kickers in `shared/remotion` Slide zijn 28 px (< 34 px uit POSTS-2), voorstel om ze in de gedeelde component te vergroten.
 Muziek: Mountain Dawn (laatst 09-11; vorige reel was Steppe Strings, ander genre).
 In SellQo gezet op 22-11 (4 rijen: 3 `pending_approval`, story `manual`/sticker; recept story nagetrokken met md5, geen dubbele uren) + melding "Week van 23 nov klaar".
+
+## Week van 2026-11-30 (POSTS-2: 4 items)
+
+Instagram **gekoppeld**: carrousel, post en reel (bibliotheekmuziek in de MP4, geen sting) op `pending_approval`; poll-story `manual` (sticker).
+Leren: journey-carrousel met verhaal-hook ma-avond blijft de beste (57,1 · 23,5) → `exploit`. Reels met echte beelden halen het meeste bereik (85, 71, 116) → journey-montage wo-avond (`exploit`). Productposts zakten weer (0,0 op 19 en 20/11), know-how laagst → deze week geen product- of know-how-item, wel een batterijlink in de caption van de carrousel.
+Let op: de vier items van week 23/11 stonden op 29/11 nog op `pending_approval`/`manual` (niet goedgekeurd).
+Nieuw materiaal Akke: geen (`media_assets` laatste 14 d = enkel automatisch geregistreerde eigen posts).
+Vervaagd: nummerplaat + grille-logo (georgia-0356), gezichten van vier derden (georgia-1203). Clips 0358/0375: GoPro op de motorkap zonder leesbaar logo; 0375 aan 0,5× zodat het spiegelembleem (vanaf 1,4 s) niet in beeld komt.
+Clips gecontroleerd met clipcheck: 0336 0+2,4 s (schapen in elk frame); 0339 5,0+2,4 s (rivier); 0344 0,5+2,4 s (watervallen); 0358 1,5+2,4 s (sneeuwwand); 0375 0+2,4 s aan 0,5×.
+Reel eerst 33 MB uit Remotion; hercodeerd naar 3 Mbit/s (6,2 MB).
+
+| Dag | Wat | Pijler | Onderwerp | Media | Uur + reden | Labels |
+| --- | --- | --- | --- | --- | --- | --- |
+| ma 30/11 | carrousel (6), Value-Stack, beeld eerst | Journey | "Where Sandy slept": vijf kampen, dag 9 (vuur), dag 42 Sighnaghi (reservewiel als tafel), dag 46 rivier, dag 86 vuur bij Naryn, dag 119 Khulo met andere rigs → "Who's coming to the next fire? Send this to them." | vx-2022-04-10-xx-0104, vx-2022-05-13-georgia-0387, vx-2022-05-17-georgia-0446, vx-2022-06-26-kyrgyzstan-1022, vx-2022-07-29-georgia-1203 (gezichten vervaagd) | 20:40, avondvenster; journey-carrousel ma-avond 4× de beste score | pillar journey · format carrousel-verhaal · genre value-stack · template remotion-slide-photo · hook verhaal · caption lang · cta delen · people ja · bucket exploit · quality 10 |
+| di 1/12 | story + poll-sticker, twee echte foto's | Builders | "Wake up where?" zee (dag 120, Adjara) of bergen (dag 27, Georgië) | vx-2022-07-30-georgia-1210, vx-2022-04-28-georgia-0242 | 21:45 **(test)**: dinsdag laat, net na het avondvenster, nog nooit geprobeerd | pillar builders · format poll · template photo-split-poll-story · hook vraag · caption kort · cta reageren · people nee · bucket test · experiment tijd · quality 9 |
+| wo 2/12 | reel (20,1 s, muziek "Gravel" 100 BPM, scène 2,4 s), montage foto + clip | Journey | "Day 41. 400,000 km.": kilometerteller, schapen, rivier, watervallen, rotsbedding, sneeuwwand, sneeuw in mei, water over het spoor → "One day. One road." | vx-2022-05-12-georgia-0376, clips -0336, -0339, -0344, foto -0356 (vervaagd), clip -0358, foto -0371, clip -0375 | 20:15, sterkste slot (reels 20:05–20:21 = grootste bereik) | pillar journey · format reel-montage · genre een-dag · template remotion-reel · hook cijfer · caption middel · cta delen · people ja · bucket exploit · quality 11 |
+| vr 4/12 | post (1 beeld), echt beeld + één zin | Journey | "Right of way. We stopped.": schildpad midden op de weg, dag 11 Griekenland (frame uit clip 0123) | clips/vx-2022-04-12-greece-0123 (frame 0,3 s) | 19:15, vrijdagvenster (weekendtrip plannen) | pillar journey · format lifestyle · template remotion-slide-photo · hook statement · caption middel · cta delen · people nee · bucket explore · quality 10 |
+
+De drie vragen (POSTS-2 §2):
+- **Carrousel** · doorsturen naar de vriend met wie je rond zo'n vuur zou zitten ("who's coming to the next fire?") · hook: vuur in het donker + "Where Sandy slept." · één idee: zo zagen de nachten onderweg eruit. Structuur: Value-Stack (telbare belofte "five camps", één kamp per slide, CTA delen).
+- **Reel** · naar de vriend die "ooit de Kaukasus" zegt · hook: kilometerteller op 400000 + "Day 41. 400,000 km." · één idee: één dag, één weg in Georgië.
+- **Post** · naar de vriend die voor elk dier remt · hook: schildpad + schaduw van de gsm, "Right of way." · één idee: we stopten voor een schildpad.
+- **Story** · geen doorstuur-item; band met volgers · hook: "Wake up where?" · één idee: zee of bergen.
+
+Kwaliteitspoort (zelf vóór review / onafhankelijke subagent / zelf na fixes): carrousel 9 / 8 / 10, reel 10 / 9 / 11, post 10 / 10 / 10, story 9 / 8 / 9. Verwerkt na review: odometer (400.000 op dag 41, foto 0376) als hook vooraan in de reel; batterij-slide uit de carrousel (één idee), CTA wordt "send this to them"; "camp 1 of 5" uit de kicker (onleesbaar in de vlammen); "Mountains on every side" geschrapt (klopt niet met het beeld); gezichten van derden vervaagd (Khulo); donkere zee-foto vervangen door een lichtere (eerlijkere poll); concretere doorstuurzinnen in de captions. Niet overgenomen: accentwoord in de reel-ondertitels oogt kleiner/lager (gedeelde component `shared/remotion`, apart voorstel); kickers 28 px < 34 px (zelfde open punt als vorige week).
+Muziek: Gravel (laatst 09-11; vorige reel Mountain Dawn, ander genre).

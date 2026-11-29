@@ -1,0 +1,72 @@
+{
+ "brand": "vanxcel",
+ "hook": "Day 41. 400,000 km.",
+ "transition": "slide",
+ "music": "brands/vanxcel/music/rock-gravel.mp3",
+ "scenes": [
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-05-12-georgia-0376.jpg",
+   "dur": 2.4,
+   "move": "in",
+   "caption": "The odometer rolls over"
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-05-12-georgia-0336.mp4",
+   "dur": 2.4,
+   "from": 0,
+   "caption": "Sheep first"
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-05-12-georgia-0339.mp4",
+   "dur": 2.4,
+   "from": 5.0,
+   "caption": "A river far below"
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-05-12-georgia-0344.mp4",
+   "dur": 2.4,
+   "from": 0.5,
+   "caption": "Waterfalls off the edge"
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/weeks/2026-11-30/georgia-0356-plate-blurred.jpg",
+   "dur": 2.4,
+   "move": "in",
+   "caption": "Then rock and riverbed"
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-05-12-georgia-0358.mp4",
+   "dur": 2.4,
+   "from": 1.5,
+   "caption": "Then a wall of snow"
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-05-12-georgia-0371.jpg",
+   "dur": 2.4,
+   "move": "up",
+   "caption": "Snow in May"
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-05-12-georgia-0375.mp4",
+   "dur": 2.4,
+   "from": 0,
+   "speed": 0.5,
+   "caption": "Water across the track"
+  },
+  {
+   "type": "end",
+   "dur": 3.6,
+   "title": "One day.\nOne road.",
+   "sub": "Day 41 in Georgia. Sandy, a 1984 Land Cruiser. Six months, 17 countries.",
+   "cta": "vanxcel.com"
+  }
+ ]
+}
