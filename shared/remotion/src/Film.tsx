@@ -19,7 +19,7 @@ export type Shot = {
   inset?: number;           // schermopname als 'gsm' verkleind in beeld (bv. 0.55), tekst blijft erbuiten
 };
 export type Word = {text: string; start: number; end: number};
-export type Line = {text: string; start: number; end: number; who?: string; kind?: 'sub' | 'msg'; side?: 'in' | 'out'; top?: number}; // ondertitel, of gsm-bericht (kind 'msg': ballon, in = ontvangen links, out = verstuurd rechts)
+export type Line = {text: string; start: number; end: number; who?: string; kind?: 'sub' | 'msg'; side?: 'in' | 'out'; top?: number; bottom?: number; instant?: boolean}; // ondertitel, of gsm-bericht (kind 'msg': ballon, in = ontvangen links, out = verstuurd rechts)
 export type FilmProps = {
   brand: string;
   shots: Shot[];
@@ -31,7 +31,7 @@ export type FilmProps = {
   musicFrom?: number;       // seconden overslaan in de muziek (stille intro)
   duck?: number;            // muziekvolume terwijl iemand spreekt (fractie van musicVolume), standaard 0.3
   hook?: {text: string; dur?: number};      // grote tekst bovenaan in de eerste seconden
-  end?: {title: string; sub?: string; dur: number; logo?: boolean};
+  end?: {title: string; sub?: string; dur: number; logo?: boolean; bg?: string}; // bg: stilstaand beeld achter de eindkaart (bv. laatste frame van het laatste shot)
   grade?: 'none' | 'warm' | 'film';
   subBottom?: number; msgTop?: number;       // afstand ondertitel tot onderrand (standaard 400)
 };
@@ -58,9 +58,9 @@ export const chunkWords = (words: Word[], at = 0): Line[] => {
 const Sub: React.FC<{line: Line; t: Theme; bottom?: number}> = ({line, t, bottom}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
   const s = spring({frame: f, fps, config: {damping: 18, mass: 0.5}});
-  return <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: bottom ?? 400, paddingLeft: 80, paddingRight: 80}}>
+  return <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: line.bottom ?? bottom ?? 400, paddingLeft: 80, paddingRight: 80}}>
     {line.who ? <div style={{fontFamily: t.text, fontWeight: 700, fontSize: 30, letterSpacing: '.12em', textTransform: 'uppercase', color: t.accent2, marginBottom: 10, opacity: s}}>{line.who}</div> : null}
-    <div style={{fontFamily: t.title, fontWeight: t.titleWeight, textTransform: t.titleUpper ? 'uppercase' : 'none', fontSize: t.titleUpper ? 78 : 62, lineHeight: 1.1,
+    <div style={{fontFamily: t.title, fontWeight: t.titleWeight, textTransform: t.titleUpper ? 'uppercase' : 'none', fontSize: t.titleUpper ? 92 : 76, lineHeight: 1.1,
       color: '#fff', textAlign: 'center', maxWidth: 920, opacity: s, transform: `translateY(${(1 - s) * 16}px)`,
       textShadow: '0 3px 0 rgba(0,0,0,.6), 0 0 24px rgba(0,0,0,.65)'}}>{line.text}</div>
   </AbsoluteFill>;
@@ -69,9 +69,9 @@ const Sub: React.FC<{line: Line; t: Theme; bottom?: number}> = ({line, t, bottom
 
 const Msg: React.FC<{line: Line; t: Theme; row: number; top?: number}> = ({line, t, row, top}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
-  const s = spring({frame: f, fps, config: {damping: 14, mass: 0.6}});
+  const s = line.instant ? 1 : spring({frame: f, fps, config: {damping: 14, mass: 0.6}});
   const out = line.side === 'out';
-  return <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: out ? 'flex-end' : 'flex-start', paddingTop: (line.top ?? top ?? 300) + row * 150, paddingLeft: 90, paddingRight: 90}}>
+  return <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: out ? 'flex-end' : 'flex-start', paddingTop: (line.top ?? top ?? 300) + row * 150, paddingLeft: 110, paddingRight: 170}}>
     <div style={{maxWidth: 760, background: out ? t.accent : '#FFFFFF', color: out ? '#fff' : '#1A1A1A', fontFamily: t.text, fontWeight: 700, fontSize: 52, lineHeight: 1.2,
       padding: '26px 38px', borderRadius: 44, borderBottomRightRadius: out ? 12 : 44, borderBottomLeftRadius: out ? 44 : 12,
       transform: `scale(${0.6 + 0.4 * s}) translateY(${(1 - s) * 30}px)`, transformOrigin: out ? 'right bottom' : 'left bottom', opacity: Math.min(1, s * s), boxShadow: s > 0.8 ? '0 10px 30px rgba(0,0,0,.25)' : 'none'}}>{line.text}</div>
@@ -109,9 +109,14 @@ const Hook: React.FC<{text: string; t: Theme; dur: number}> = ({text, t, dur}) =
 const End: React.FC<{e: NonNullable<FilmProps['end']>; t: Theme}> = ({e, t}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
   const s = spring({frame: f, fps, config: {damping: 16}});
-  return <AbsoluteFill style={{background: t.bg, justifyContent: 'center', alignItems: 'center', padding: '0 90px'}}>
-    <div style={{fontFamily: t.title, fontWeight: t.titleWeight, textTransform: t.titleUpper ? 'uppercase' : 'none', fontSize: t.titleUpper ? 130 : 100, lineHeight: 1, color: t.fg, textAlign: 'center', transform: `scale(${0.9 + 0.1 * s})`, whiteSpace: 'pre-line'}}>{e.title}</div>
-    {e.sub ? <div style={{fontFamily: t.text, fontWeight: 600, fontSize: 42, color: t.accent, marginTop: 36, textAlign: 'center', opacity: spring({frame: f - 8, fps})}}>{e.sub}</div> : null}
+  const dark = !!e.bg;
+  const fade = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
+  return <AbsoluteFill style={{background: dark ? '#000' : t.bg, justifyContent: 'center', alignItems: 'center', padding: '0 90px'}}>
+    {dark ? <Img src={staticFile(e.bg!)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: `brightness(${1 - 0.45 * fade}) blur(${4 * fade}px)`, transform: `scale(${1 + 0.03 * fade})`}} /> : null}
+    <div style={{opacity: dark ? fade : 1, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+    <div style={{fontFamily: t.title, fontWeight: t.titleWeight, textTransform: t.titleUpper ? 'uppercase' : 'none', fontSize: t.titleUpper ? 130 : 100, lineHeight: 1, color: dark ? '#fff' : t.fg, textShadow: dark ? '0 4px 0 rgba(0,0,0,.4), 0 0 40px rgba(0,0,0,.5)' : 'none', textAlign: 'center', transform: `scale(${0.9 + 0.1 * s})`, whiteSpace: 'pre-line'}}>{e.title}</div>
+    {e.sub ? <div style={{fontFamily: t.text, fontWeight: 600, fontSize: dark ? 64 : 42, color: dark ? '#fff' : t.accent, background: dark ? t.accent : 'none', padding: dark ? '14px 40px' : 0, borderRadius: 60, marginTop: 44, textAlign: 'center', opacity: spring({frame: f - 8, fps})}}>{e.sub}</div> : null}
+    </div>
     {e.logo !== false && t.logo ? <Img src={staticFile(t.logo)} style={{position: 'absolute', bottom: 400, width: 360, height: 100, objectFit: 'contain', opacity: spring({frame: f - 14, fps})}} /> : null}
   </AbsoluteFill>;
 };

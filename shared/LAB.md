@@ -62,3 +62,10 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - Deur-shot met zichtbare lippen: 4 van 5 generaties op hetzelfde beeld gaven `failed` zonder uitleg (geen video, geen tekst). Lukte wel: korte, neutrale prompt ("looks up… says softly… her mouth moves clearly… the man stays quiet"). Zinnen als "whispers sleepily", "rests his cheek on her head", "tightens her arms" lijken de filter te raken. Regel: bij een failed eerst de prompt neutraler maken, niet het beeld.
 - Een kale tekstprompt (papieren bootje, 360p) slaagde meteen: de API en de facturatie werken.
 - Kost: ±5 × 4 s 720p ≈ $1,40 aan deur-pogingen; failed generaties lijken niet aangerekend (verbruik in AI Studio natrekken).
+
+### Castblad-first (30-11, Final call v5)
+- Oorzaak van het plafond op 6,8: elk beginbeeld apart gemaakt, dus Nastya, hoodieprint en rugzak verschillen per shot.
+- Nieuwe vaste volgorde: (1) castblad per personage met nano-banana-pro (front, 3/4, rug, portret; 16:9; 6 credits), (2) elk beginbeeld = oud beeld als compositie + castblad(en) als referentie, (3) Omni 720p 4 s, 2 varianten per shot, (4) 6 fps-QC, (5) jury.
+- Valkuilen: wie in de prompt beschreven wordt, verschijnt in beeld. Shots met één personage krijgen enkel dat castblad en "he is the only person". Een castblad met "young woman" werd geweigerd (CONTENT_FILTERED); "adult woman of about 28" met volwassen proporties werkt en oogt beter.
+- Kost Final call v5: 2+2 castbladen + 16 beginbeelden ≈ 100 credits, 10 Omni-shots 720p ≈ $2,80.
+- Film.tsx: `top` per bericht, `bottom` per ondertitel, `instant` voor een bubbel die over een cut doorloopt, `end.bg` (stilstaand laatste beeld achter de eindkaart, met fade en blur).
