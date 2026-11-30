@@ -21,3 +21,4 @@ datum,film,versie,werkwijze,verhaal,beeld,geluid,gemiddeld,akke
 2026-11-23,loveke-final-call-3d,v2,3D veo-3.1 + whisper-VO + ping + loudnorm -14,7,5,7,6.3,-
 2026-11-30,loveke-final-call-omni,v3,gemini-omni 720p 5x4s native audio + lipsync,6.5,7,7,6.8,-
 2026-11-30,loveke-final-call-omni,v4,omni 720p + nieuw deurshot + tekstfixes,6.5,7,7,6.8,-
+2026-11-30,loveke-final-call-omni,v5,castblad-first + omni 720p + nieuwe eindkaart (pil-bug),7,6,6,6.3,-

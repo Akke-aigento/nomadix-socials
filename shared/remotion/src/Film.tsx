@@ -68,13 +68,14 @@ const Sub: React.FC<{line: Line; t: Theme; bottom?: number}> = ({line, t, bottom
 
 
 const Msg: React.FC<{line: Line; t: Theme; row: number; top?: number}> = ({line, t, row, top}) => {
-  const f = useCurrentFrame(); const {fps} = useVideoConfig();
+  const f = useCurrentFrame(); const {fps, durationInFrames: dl} = useVideoConfig();
+  const fo = interpolate(f, [dl - 6, dl - 1], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const s = line.instant ? 1 : spring({frame: f, fps, config: {damping: 14, mass: 0.6}});
   const out = line.side === 'out';
   return <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: out ? 'flex-end' : 'flex-start', paddingTop: (line.top ?? top ?? 300) + row * 150, paddingLeft: 110, paddingRight: 170}}>
     <div style={{maxWidth: 760, background: out ? t.accent : '#FFFFFF', color: out ? '#fff' : '#1A1A1A', fontFamily: t.text, fontWeight: 700, fontSize: 52, lineHeight: 1.2,
       padding: '26px 38px', borderRadius: 44, borderBottomRightRadius: out ? 12 : 44, borderBottomLeftRadius: out ? 44 : 12,
-      transform: `scale(${0.6 + 0.4 * s}) translateY(${(1 - s) * 30}px)`, transformOrigin: out ? 'right bottom' : 'left bottom', opacity: Math.min(1, s * s), boxShadow: s > 0.8 ? '0 10px 30px rgba(0,0,0,.25)' : 'none'}}>{line.text}</div>
+      transform: `scale(${0.6 + 0.4 * s}) translateY(${(1 - s) * 30}px)`, transformOrigin: out ? 'right bottom' : 'left bottom', opacity: Math.min(1, s * s) * fo, boxShadow: s > 0.8 ? '0 10px 30px rgba(0,0,0,.25)' : 'none'}}>{line.text}</div>
   </AbsoluteFill>;
 };
 
@@ -112,7 +113,8 @@ const End: React.FC<{e: NonNullable<FilmProps['end']>; t: Theme}> = ({e, t}) => 
   const dark = !!e.bg;
   const fade = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
   return <AbsoluteFill style={{background: dark ? '#000' : t.bg, justifyContent: 'center', alignItems: 'center', padding: '0 90px'}}>
-    {dark ? <Img src={staticFile(e.bg!)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: `brightness(${1 - 0.45 * fade}) blur(${4 * fade}px)`, transform: `scale(${1 + 0.03 * fade})`}} /> : null}
+    {dark ? <Img src={staticFile(e.bg!)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'}} /> : null}
+    {dark ? <AbsoluteFill style={{background: '#000', opacity: 0.45 * fade}} /> : null}
     <div style={{opacity: dark ? fade : 1, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
     <div style={{fontFamily: t.title, fontWeight: t.titleWeight, textTransform: t.titleUpper ? 'uppercase' : 'none', fontSize: t.titleUpper ? 130 : 100, lineHeight: 1, color: dark ? '#fff' : t.fg, textShadow: dark ? '0 4px 0 rgba(0,0,0,.4), 0 0 40px rgba(0,0,0,.5)' : 'none', textAlign: 'center', transform: `scale(${0.9 + 0.1 * s})`, whiteSpace: 'pre-line'}}>{e.title}</div>
     {e.sub ? <div style={{fontFamily: t.text, fontWeight: 600, fontSize: dark ? 64 : 42, color: dark ? '#fff' : t.accent, background: dark ? t.accent : 'none', padding: dark ? '14px 40px' : 0, borderRadius: 60, marginTop: 44, textAlign: 'center', opacity: spring({frame: f - 8, fps})}}>{e.sub}</div> : null}
