@@ -73,7 +73,7 @@ const Msg: React.FC<{line: Line; t: Theme; row: number; top?: number}> = ({line,
   return <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: out ? 'flex-end' : 'flex-start', paddingTop: (top ?? 300) + row * 150, paddingLeft: 90, paddingRight: 90}}>
     <div style={{maxWidth: 760, background: out ? t.accent : '#FFFFFF', color: out ? '#fff' : '#1A1A1A', fontFamily: t.text, fontWeight: 700, fontSize: 52, lineHeight: 1.2,
       padding: '26px 38px', borderRadius: 44, borderBottomRightRadius: out ? 12 : 44, borderBottomLeftRadius: out ? 44 : 12,
-      boxShadow: '0 10px 30px rgba(0,0,0,.25)', transform: `scale(${0.6 + 0.4 * s}) translateY(${(1 - s) * 30}px)`, transformOrigin: out ? 'right bottom' : 'left bottom', opacity: s}}>{line.text}</div>
+      transform: `scale(${0.6 + 0.4 * s}) translateY(${(1 - s) * 30}px)`, transformOrigin: out ? 'right bottom' : 'left bottom', opacity: Math.min(1, s * s), boxShadow: s > 0.8 ? '0 10px 30px rgba(0,0,0,.25)' : 'none'}}>{line.text}</div>
   </AbsoluteFill>;
 };
 

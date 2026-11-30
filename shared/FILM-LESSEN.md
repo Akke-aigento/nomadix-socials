@@ -33,3 +33,7 @@ Vorm: datum · wat misging · regel die het voorkomt. Een regel die hier staat, 
 - Reacties vóór de oorzaak (zij straalt vóór zijn antwoord) · montage volgt oorzaak → reactie.
 - ElevenLabs leest regie-aanwijzingen tussen haakjes voor · geen regie in de tekst; via voice_settings (stability laag, speed 0,85).
 - Eindkaart dipte via grijs · gefixt in Film.tsx (achtergrond vol, enkel tekst fadet).
+- Tekstbubbels nooit over het merklogo op kleding: `msgTop` zo zetten dat de bubbel onder het logo zit (Final call: 1450).
+- Wie praat, moet in beeld zijn met zichtbare mond. Een gezicht tegen een borst = geen lipsync = jury-aftrek.
+- Knip een shot af vóór een prop-drift (telefoon wisselt model of kleur): liever 0,5 s korter dan een AI-fout.
+- Vertel de jury expliciet welke regels tekstbubbels zijn; anders verwachten ze stem.

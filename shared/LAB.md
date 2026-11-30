@@ -57,3 +57,8 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - Watchtower-route: `gm_video` (body wordt doorgegeven, `{type:'image', url}` wordt automatisch base64; `background:true`), `gm_status` (slaat video op als social-media/<name>.mp4), `gm_models`. Secret: `GEMINI_API_KEY`.
 - Strategie: drafts op 360p (±$0,03/s) laten jureren, winnaar op 720p/1080p; video-bewerking gebruiken om een AI-fout te herstellen i.p.v. opnieuw te genereren.
 - **Eerste test 30-11 (route werkt):** `gemini-omni-1.2-flash`, 360p, 9:16, beginbeeld k3-gate-v2 (3D). Resultaat 10 s (standaardduur; veld voor duur nog uitzoeken), personage, kleren, rugzak en achtergrond blijven stabiel, zegt "Made it." op 5,6 s + lachen. 19.310 output-tokens ≈ $0,23. Modellen beschikbaar: gemini-omni-flash-preview, -1.1-flash, -1.2-flash.
+
+### Omni-iteratie Final call (30-11)
+- Deur-shot met zichtbare lippen: 4 van 5 generaties op hetzelfde beeld gaven `failed` zonder uitleg (geen video, geen tekst). Lukte wel: korte, neutrale prompt ("looks up… says softly… her mouth moves clearly… the man stays quiet"). Zinnen als "whispers sleepily", "rests his cheek on her head", "tightens her arms" lijken de filter te raken. Regel: bij een failed eerst de prompt neutraler maken, niet het beeld.
+- Een kale tekstprompt (papieren bootje, 360p) slaagde meteen: de API en de facturatie werken.
+- Kost: ±5 × 4 s 720p ≈ $1,40 aan deur-pogingen; failed generaties lijken niet aangerekend (verbruik in AI Studio natrekken).
