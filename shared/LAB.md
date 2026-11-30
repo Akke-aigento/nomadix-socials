@@ -92,3 +92,8 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - Studio Akke: stijl 2 (platte vector-explainer). Castblad Akke: `stijltest-merken/studio-akke-cast.jpg`.
 - Fonske: stijl 4, retroposter (zeefdruk 70s, oranje/mosterd/crème/bruin), gekozen door Akke 30-11 23u48. Castblad: `stijltest-merken/fonske-cast-retro.jpg`.
 - TikTok Loveke: Engels.
+
+### Nacht 30-11 → 1-12: klaar voor de videorun van 09:03
+- Stills klaar: Final call stijl 2 (5), Loveke TikTok afl. 1–7 (21), pilots VanXcel/SellQo/Studio Akke/Fonske (12).
+- Videorun 1 dec (max 40): Final call 5 + afl. 1–5 15 + pilots 12 = 32, 8 in reserve voor herkansingen. Afl. 6–7 overmorgen.
+- imgeditor-saldo na de nacht: ±50 credits. Bijkopen nodig voor volgende reeksen.
