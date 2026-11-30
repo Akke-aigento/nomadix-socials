@@ -50,3 +50,9 @@ imgeditor-credit ≈ $0.022–0.06 (abonnementen; packs niet gepubliceerd). Per 
 | Veo 3.1 Lite 720p | n.v.t. | Gemini API $0,05/s → $0,30 |
 | Seedance 2.5 480p | 175 cr ≈ $4,0 | Replicate/OpenRouter $0,1028/s → $0,62 |
 Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtower-route naar Gemini API (Veo) en Replicate of OpenRouter (Seedance), sleutel door Akke; (2) trapsgewijs: varianten eerst goedkoop (Lite/Fast/480p-draft), jury kiest, enkel de winnaar in topkwaliteit; (3) kost per goedgekeurde seconde bijhouden in FILM-SCORES.
+
+## Update 30-11: Google rechtstreeks
+- Veo 3.1 (preview) is op de Gemini API **uitgeschakeld sinds 22-10-2026**; opvolger is **Gemini Omni Flash** (Interactions API, `POST /v1beta/interactions`). Omni 1.2 Flash (GA 5-11): 3–15 s, eigen audio, beeld- en video-input, begin- en eindbeeld, video bewerken in gesprek; ±$0,07/s op 720p, $0,03/s op 360p (versie 1.1). Geen gratis laag.
+- Facturatie: Default Gemini Project (sleutel "Gemini API Key - Watchtower") hangt sinds 30-11 aan factureringsaccount 01133C-F804F0-E9A205 (info@sellqo.app, Nomadix), Tier 1. Het oude account 0130CD-… is gesloten.
+- Watchtower-route: `gm_video` (body wordt doorgegeven, `{type:'image', url}` wordt automatisch base64; `background:true`), `gm_status` (slaat video op als social-media/<name>.mp4), `gm_models`. Secret: `GEMINI_API_KEY`.
+- Strategie: drafts op 360p (±$0,03/s) laten jureren, winnaar op 720p/1080p; video-bewerking gebruiken om een AI-fout te herstellen i.p.v. opnieuw te genereren.
