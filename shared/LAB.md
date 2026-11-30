@@ -85,3 +85,10 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - Beginbeelden: `loveke/films/s2/k1-2, k2-1, k3-1, k4-1, k5-2.jpg`. Kwaliteit op stills al duidelijk boven de 3D-versie.
 - Omni-generaties van 23u15 faalden allemaal, ook een kale tekstprompt: tegoed of quotum bij Google. `gm_status` geeft geen foutreden door; die moet erbij.
 - `filmqc.py`: vaste technische check vóór de jury (loudness, sprongen tegenover geplande cuts, stem tegenover ondertitel, stilte bij de start, zwart eindframe). Getest op v8: groen.
+
+### Stijlkeuzes merken (Akke, 30-11 23u36–23u38)
+- VanXcel: stijl 1 (geschilderd 2D). Castblad Sandy: storage `loveke/films/stijltest-merken/vanxcel-cast-sandy.jpg`.
+- SellQo: stijl 1 (plat 2D, vette lijnen). Bestaand castblad `brands/sellqo/films/characters/winkeliers-sheet.jpg`.
+- Studio Akke: stijl 2 (platte vector-explainer). Castblad Akke: `stijltest-merken/studio-akke-cast.jpg`.
+- Fonske: getekend zoals 1, maar mysterieus en magisch bij nacht, met een piratenrandje (Akke). Kandidaten `fonske-7` (piratenhoed, zwevende lantaarns) en `fonske-8` (bandana, lichtende schattenkaart van kroeg naar kroeg); Akke kiest.
+- TikTok Loveke: Engels.
