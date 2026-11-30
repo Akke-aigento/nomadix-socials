@@ -69,3 +69,12 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - Valkuilen: wie in de prompt beschreven wordt, verschijnt in beeld. Shots met één personage krijgen enkel dat castblad en "he is the only person". Een castblad met "young woman" werd geweigerd (CONTENT_FILTERED); "adult woman of about 28" met volwassen proporties werkt en oogt beter.
 - Kost Final call v5: 2+2 castbladen + 16 beginbeelden ≈ 100 credits, 10 Omni-shots 720p ≈ $2,80.
 - Film.tsx: `top` per bericht, `bottom` per ondertitel, `instant` voor een bubbel die over een cut doorloopt, `end.bg` (stilstaand laatste beeld achter de eindkaart, met fade en blur).
+
+### Plafond Final call (30-11, v3–v7 tussen 6,3 en 6,8)
+- Montage, geluid en tekst zijn nu technisch in orde (loudness, lipsync, onset-timing, pings, eindkaart).
+- Wat blijft terugkomen bij elke onafhankelijke jury:
+  1. In de Pixar-achtige 3D-stijl leest Nastya als tiener naast een bodybuilder-Akke. Dat is een stijlprobleem, niet op te lossen met prompts op losse beelden.
+  2. Hook: de eerste seconde is een stille knuffel.
+  3. Payoff: "Made it!" in een lege hal, zonder gate of deur.
+- Volgende proef (v9): nieuwe stijl met volwassen proporties (painterly 3D of semi-realistisch geanimeerd, Arcane-achtig), Akke slanker. Cold open op het rennen of de omroep. Payoff aan de vliegtuigdeur die achter hem sluit. Kostenraming ±$4 Omni en ±80 credits.
+- Omni-shots kunnen interne sprongetjes bevatten: altijd scènedetectie (`select='gt(scene,0.08)'`) op de eindmontage en vóór de sprong knippen.
