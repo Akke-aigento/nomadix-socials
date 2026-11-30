@@ -37,3 +37,8 @@ Vorm: datum · wat misging · regel die het voorkomt. Een regel die hier staat, 
 - Wie praat, moet in beeld zijn met zichtbare mond. Een gezicht tegen een borst = geen lipsync = jury-aftrek.
 - Knip een shot af vóór een prop-drift (telefoon wisselt model of kleur): liever 0,5 s korter dan een AI-fout.
 - Vertel de jury expliciet welke regels tekstbubbels zijn; anders verwachten ze stem.
+- Eén personage, één referentie: elk keyframe van hetzelfde personage krijgt hetzelfde castbeeld mee (Nastya-gezicht uit k5), anders verschuiven ogen, sproeten en leeftijd tussen shots.
+- Tekst in de Instagram-safe-zone (niet onder ±75 % hoogte) én niet over gezichten of logo's: bubbelhoogte per bericht zetten (`top` per lijn), niet één vaste hoogte.
+- Chatperspectief: in het shot van de afzender staat het bericht rechts/oranje (verstuurd), in het shot van de ontvanger links/wit.
+- Geen sprekerlabels: te klein op een gsm.
+- Eindkaart minstens 2 s; muziek zonder fade-in, zodat frame 0 geluid heeft.

@@ -19,7 +19,7 @@ export type Shot = {
   inset?: number;           // schermopname als 'gsm' verkleind in beeld (bv. 0.55), tekst blijft erbuiten
 };
 export type Word = {text: string; start: number; end: number};
-export type Line = {text: string; start: number; end: number; who?: string; kind?: 'sub' | 'msg'; side?: 'in' | 'out'}; // ondertitel, of gsm-bericht (kind 'msg': ballon, in = ontvangen links, out = verstuurd rechts)
+export type Line = {text: string; start: number; end: number; who?: string; kind?: 'sub' | 'msg'; side?: 'in' | 'out'; top?: number}; // ondertitel, of gsm-bericht (kind 'msg': ballon, in = ontvangen links, out = verstuurd rechts)
 export type FilmProps = {
   brand: string;
   shots: Shot[];
@@ -28,6 +28,7 @@ export type FilmProps = {
   lines?: Line[];
   music?: string;
   musicVolume?: number;     // standaard 0.55
+  musicFrom?: number;       // seconden overslaan in de muziek (stille intro)
   duck?: number;            // muziekvolume terwijl iemand spreekt (fractie van musicVolume), standaard 0.3
   hook?: {text: string; dur?: number};      // grote tekst bovenaan in de eerste seconden
   end?: {title: string; sub?: string; dur: number; logo?: boolean};
@@ -70,7 +71,7 @@ const Msg: React.FC<{line: Line; t: Theme; row: number; top?: number}> = ({line,
   const f = useCurrentFrame(); const {fps} = useVideoConfig();
   const s = spring({frame: f, fps, config: {damping: 14, mass: 0.6}});
   const out = line.side === 'out';
-  return <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: out ? 'flex-end' : 'flex-start', paddingTop: (top ?? 300) + row * 150, paddingLeft: 90, paddingRight: 90}}>
+  return <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: out ? 'flex-end' : 'flex-start', paddingTop: (line.top ?? top ?? 300) + row * 150, paddingLeft: 90, paddingRight: 90}}>
     <div style={{maxWidth: 760, background: out ? t.accent : '#FFFFFF', color: out ? '#fff' : '#1A1A1A', fontFamily: t.text, fontWeight: 700, fontSize: 52, lineHeight: 1.2,
       padding: '26px 38px', borderRadius: 44, borderBottomRightRadius: out ? 12 : 44, borderBottomLeftRadius: out ? 44 : 12,
       transform: `scale(${0.6 + 0.4 * s}) translateY(${(1 - s) * 30}px)`, transformOrigin: out ? 'right bottom' : 'left bottom', opacity: Math.min(1, s * s), boxShadow: s > 0.8 ? '0 10px 30px rgba(0,0,0,.25)' : 'none'}}>{line.text}</div>
@@ -131,7 +132,7 @@ export const Film: React.FC<FilmProps> = (p) => {
   const mv = p.musicVolume ?? 0.55; const duck = p.duck ?? 0.3;
   const musicVol = (x: number) => {
     const talk = speaking.some(([a, b]) => x >= a - 6 && x <= b + 6);
-    const env = interpolate(x, [0, 10, durationInFrames - fps * 1.5, durationInFrames - 1], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+    const env = interpolate(x, [0, 2, durationInFrames - fps * 1.5, durationInFrames - 1], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
     return mv * env * (talk ? duck : 1);
   };
   const grade = p.grade === 'warm' ? 'saturate(1.08) sepia(.08) contrast(1.04)' : p.grade === 'film' ? 'contrast(1.06) saturate(.92)' : 'none';
@@ -145,6 +146,6 @@ export const Film: React.FC<FilmProps> = (p) => {
     {p.end ? <Sequence from={shotsEnd} durationInFrames={fr(p.end.dur, fps)}><End e={p.end} t={t} /></Sequence> : null}
     {p.voice ? <Sequence from={fr(vAt, fps)}><Audio src={staticFile(p.voice.src)} volume={p.voice.volume ?? 1} /></Sequence> : null}
     {(p.voices ?? []).map((v, i) => <Sequence key={'v' + i} from={fr(v.at, fps)}><Audio src={staticFile(v.src)} volume={v.volume ?? 1} /></Sequence>)}
-    {p.music ? <Audio src={staticFile(p.music)} volume={musicVol} /> : null}
+    {p.music ? <Audio src={staticFile(p.music)} volume={musicVol} startFrom={Math.round((p.musicFrom ?? 0) * fps)} /> : null}
   </AbsoluteFill>;
 };
