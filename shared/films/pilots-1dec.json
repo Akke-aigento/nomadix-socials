@@ -1,0 +1,48 @@
+{
+  "_info": "Pilots per merk (1 dec). Beginbeelden: storage social-media/loveke/films/pilots/<id>.jpg. Omni 720p 4s. Max 8 per minuut, 40 per dag. Teksten in beeld komen in de montage, niet in de video.",
+  "vanxcel": {
+    "series": "Sandy's Nights",
+    "lang": "en",
+    "base": "Painterly 2D animation; keep exactly this art style, this car and this place; nothing appears or disappears; no text. ",
+    "shots": {
+      "vx1a": "Continue from this image: night at the remote mountain campsite, the campfire flickers, the river flows, the warm interior light of the car glows, then flickers twice. Slow push-in. Sound: river, crickets, crackling fire, a faint electrical buzz. No music, no voices.",
+      "vx1b": "Continue from this image: everything is dark and silent, a cold wind moves the grass, a fridge hum stops with a click. Slow push-in on the dark rear of the car. Sound: wind, a click, then silence. No music, no voices.",
+      "vx1c": "Continue from this image: sunrise slowly lights up the peaks, warm light glows steadily inside the car, steam rises from the coffee cup. Slow pull-back. Sound: birds, river, a soft fridge hum. No music, no voices."
+    },
+    "onscreen": ["2 a.m. Kyrgyzstan.", "Fridge or phone? Pick one.", "Or don't.", "Power Your Journey"]
+  },
+  "sellqo": {
+    "series": "Maandag 7u",
+    "lang": "nl",
+    "base": "Flat 2D animation with bold outlines; keep exactly this art style, this character and this bakery; nothing appears or disappears; no readable text. ",
+    "shots": {
+      "sq1a": "Continue from this image: the phone on the counter buzzes again and again, she glances from the phone to the paper notes to the laptop, flustered. She does not speak. Sound: phone vibrating, oven timer beeping, bakery morning. No music.",
+      "sq1b": "Continue from this image: she looks at the buzzing phone, then at the slips of paper, and sighs dramatically in Dutch: \"Niet wéér...\" Her mouth moves clearly with the words. Sound: phone buzzing, her voice. No music.",
+      "sq1c": "Continue from this image: she takes a relaxed sip of coffee, smiles, glances at the softly glowing laptop and nods, the morning sun warms the shop. She does not speak. Sound: calm bakery, birds outside. No music."
+    },
+    "onscreen": ["Maandag. 7 uur.", "Bestellingen op papier, in je mails en op je gsm?", "Alles op één plek.", "sellqo.app"],
+    "note": "Na sq1c volgt een echt SellQo-scherm (live functie), geen AI-scherm."
+  },
+  "studio-akke": {
+    "series": "Akke legt uit",
+    "lang": "nl",
+    "base": "Clean flat vector explainer animation; keep exactly this art style and this character; nothing appears or disappears; no readable text. ",
+    "shots": {
+      "sa1a": "Continue from this image: he holds the phone toward the camera, the loading spinner keeps turning, he raises an eyebrow and says in Dutch: \"Laadt jouw website ook zo traag?\" His mouth moves clearly with the words. No music.",
+      "sa1b": "Continue from this image: he points at the wireframe on the wall and says in Dutch with a confident smile: \"Ik maak hem snel.\" His mouth moves clearly with the words. Simple shapes animate on the wall. No music.",
+      "sa1c": "Continue from this image: the check mark pops, he leans back and gives a thumbs up with a grin. He does not speak. Sound: a soft pop. No music."
+    },
+    "onscreen": ["Gratis websitescan", "studioakke.com"]
+  },
+  "fonske": {
+    "series": "Fonske neemt je mee",
+    "lang": "nl",
+    "base": "Retro screen-print poster animation, grainy; keep exactly this art style, this character and this square; nothing appears or disappears; no readable text. ",
+    "shots": {
+      "fo1a": "Continue from this image: the frozen statue's other eye pops open, he glances left and right, a sparkle twinkles. Sound: night square, a distant bell striking, a magical twinkle. No music, no voices.",
+      "fo1b": "Continue from this image: he stretches, takes a big satisfied sip, wipes his mouth and grins at the camera. Sound: a gulp, a happy sigh. No music, no voices.",
+      "fo1c": "Continue from this image: he walks toward the glowing pub windows, looks back over his shoulder and beckons the viewer to follow. Sound: footsteps on cobblestones, distant laughter and music from the pubs."
+    },
+    "onscreen": ["Middernacht in Leuven.", "Fonske wordt wakker.", "Kom je mee?"]
+  }
+}
