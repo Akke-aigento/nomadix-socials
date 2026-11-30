@@ -78,3 +78,10 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
   3. Payoff: "Made it!" in een lege hal, zonder gate of deur.
 - Volgende proef (v9): nieuwe stijl met volwassen proporties (painterly 3D of semi-realistisch geanimeerd, Arcane-achtig), Akke slanker. Cold open op het rennen of de omroep. Payoff aan de vliegtuigdeur die achter hem sluit. Kostenraming ±$4 Omni en ±80 credits.
 - Omni-shots kunnen interne sprongetjes bevatten: altijd scènedetectie (`select='gt(scene,0.08)'`) op de eindmontage en vóór de sprong knippen.
+
+### Stijl 2 gekozen (30-11, 23u)
+- Akke kiest stijl 2: getekende animatiefilm, warm, zachte lijnen, aansluitend bij de Loveke-strip. Castbladen: storage `loveke/films/s2/cast-nastya-2.jpg` en `cast-akke-1.jpg` (Akke in zwart T-shirt, slank).
+- Nieuw scenario Final call: (1) cold open, hij sprint, omroep "Final call." (2) flashback gang "One more minute..." (3) hij stapt net op tijd het vliegtuig in, "Made it!" (4) Nastya in bed stuurt "Was it worth it?" (5) hij antwoordt "Every second." (6) eindkaart.
+- Beginbeelden: `loveke/films/s2/k1-2, k2-1, k3-1, k4-1, k5-2.jpg`. Kwaliteit op stills al duidelijk boven de 3D-versie.
+- Omni-generaties van 23u15 faalden allemaal, ook een kale tekstprompt: tegoed of quotum bij Google. `gm_status` geeft geen foutreden door; die moet erbij.
+- `filmqc.py`: vaste technische check vóór de jury (loudness, sprongen tegenover geplande cuts, stem tegenover ondertitel, stilte bij de start, zwart eindframe). Getest op v8: groen.
