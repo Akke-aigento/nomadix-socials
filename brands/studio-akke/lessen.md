@@ -15,4 +15,6 @@ Doorstreepte regels (`~~…~~`) of regels met `(Akke: nee)` worden nooit meer ge
 
 _Stand 23-11: 25 posts in 90 d, gemiddelde 5,7. Ook deze week scoorde geen enkele gemeten post boven 0 (6 posts, bereik 1–10). Volgers 12 (+1). Site: 0 Instagram-bezoekers deze week (90 d: 8), 0 aanvragen._
 
+_Stand 30-11: geen nieuwe data. Deze week is er niets gepost: 3 posts van 23–29 nov staan nog op pending_approval (tijd verstreken). Cijfers 90 d ongewijzigd (24 met score, gemiddelde 5,7). Volgers 12 (+1 sinds 22-11). Site: 0 Instagram-bezoekers deze week (90 d: 8), 0 aanvragen._
+
 ## Vervallen

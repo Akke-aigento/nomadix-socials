@@ -17,4 +17,6 @@ Doorstreepte regels (`~~…~~`) of regels met `(Akke: nee)` worden nooit meer ge
 
 _Stand 23-11: 29 gemeten posts in 90 d, gemiddelde 10,6. Beste post deze week: carrousel-verhaal 16-11 20:41 (score_48h 57,1, bereik 17, 5 likes, 1 bewaard). Volgers 37 (stabiel). Site: 0 Instagram-bezoekers deze week (90 d: 3), 0 aanvragen, 0 bestellingen._
 
+_Stand 30-11: geen nieuwe data. Deze week is er niets gepost: 3 posts van 23–29 nov staan nog op pending_approval (tijd verstreken). Cijfers 90 d ongewijzigd (29 gemeten, gemiddelde 10,6). Volgers 37 (stabiel). Site: 0 Instagram-bezoekers deze week (90 d: 3), 0 aanvragen, 0 bestellingen._
+
 ## Vervallen

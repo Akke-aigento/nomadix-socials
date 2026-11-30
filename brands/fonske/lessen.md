@@ -5,12 +5,13 @@ Doorstreepte regels (`~~…~~`) of regels met `(Akke: nee)` worden nooit meer ge
 
 ## Actief
 
-- 2026-11-23 · format `aanbod` (tickets, groepen) scoort boven het merkgemiddelde (score 20,9 vs 13,0; 4 posts, o.a. 29-10 46,7, 12-11 18,2) · voorlopig: gedragen door de groepenpost van 29-10
-- 2026-11-23 · hook `cijfer` scoort het hoogst (24,6; 3 posts: groepen 29-10 46,7, aanbod 12-11 18,2, reel 04-11 9,1) · voorlopig
-- 2026-11-23 · beste dagdeel is de middag, beste uur 12u (middag 16,9 over 7 posts, 12u 18,7 over 5) tegenover avond (12,1 over 14) · voorlopig, in de zin van POSTTIJDEN
-- 2026-11-23 · reels halen het meeste bereik (gem. 114) maar de laagste score (2,6; 9 posts; deze week 3 reels op 0 bij 55–63 bereik) · voorlopig: reels voor bereik, beelden voor interactie (beelden 20,3 over 11 posts)
+- 2026-11-30 · format `aanbod` (tickets, groepen) scoort boven het merkgemiddelde (score 19,6 vs 13,2; 5 posts, o.a. 29-10 46,7, 12-11 18,2, 24-11 14,3) · voorlopig: gedragen door de groepenpost van 29-10
+- 2026-11-30 · hook `cijfer` scoort het hoogst (22,1; 4 posts: groepen 29-10 46,7, aanbod 12-11 18,2, aanbod 24-11 14,3, reel 04-11 9,1) · voorlopig
+- 2026-11-30 · beste dagdeel is de middag, beste uur 12u (middag 18,3 over 7 posts, 12u 18,0 over 6) tegenover avond (12,8 over 13) en namiddag (8,7 over 4) · voorlopig, in de zin van POSTTIJDEN
+- 2026-11-30 · reels halen het meeste bereik (gem. 108) maar de laagste score (2,7; 10 posts; reel-tekst 26-11 3,2 bij 32 bereik) · voorlopig: reels voor bereik, beelden (19,8; 12 posts) en carrousels (21,7; 3 posts) voor interactie
+- 2026-11-30 · cta `delen` (7,5; 4 posts) en `opslaan` (7,1; 3 posts) scoren onder het merkgemiddelde (13,2) · voorlopig: bereik 16–75 per post, nog ruis
 
-_Stand 23-11: 22 gemeten posts in 90 d, gemiddelde 13,0. Beste post deze week: fotostrip 19-11 12:40 (score_48h 18,8, bereik 17). Volgers 18 (stabiel). Site: 0 Instagram-bezoekers deze week, 90 d: 16, 0 aanvragen, 0 bestellingen: te weinig voor een site-les._
+_Stand 30-11: 25 gemeten posts in 90 d, gemiddelde 13,2. Beste post deze week: carrousel-walkthrough 23-11 20:41 (score_48h 25,0, bereik 20, 1 bewaard). Volgers 18 (stabiel). Site: 0 Instagram-bezoekers deze week, 90 d: 16, 0 aanvragen, 0 bestellingen: te weinig voor een site-les._
 
 ## Vervallen
 

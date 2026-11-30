@@ -14,4 +14,6 @@ Doorstreepte regels (`~~…~~`) of regels met `(Akke: nee)` worden nooit meer ge
 
 _Stand 23-11: 27 posts in 90 d, 22 met score, gemiddelde 26,7, bereik 0–16 per beeld: elke uitspraak is ruis tot het bereik groeit. Stories halen nog steeds 0 bereik (5 stories). Beste post deze week: bierviltje-carrousel 18-11 20:45 (33,3, bereik 3). Volgers 5 (stabiel, maand: +2). 0 Instagram-bezoekers op de site deze week en in 90 dagen._
 
+_Stand 30-11: geen nieuwe data. Deze week is er niets gepost: 3 posts van 23–29 nov staan nog op pending_approval (tijd verstreken). Cijfers 90 d ongewijzigd (22 met score, gemiddelde 26,7). Volgers 5 (stabiel). 0 Instagram-bezoekers op de site deze week en in 90 dagen._
+
 ## Vervallen
