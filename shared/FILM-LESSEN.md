@@ -42,6 +42,8 @@ Vorm: datum · wat misging · regel die het voorkomt. Een regel die hier staat, 
 - Chatperspectief: in het shot van de afzender staat het bericht rechts/oranje (verstuurd), in het shot van de ontvanger links/wit.
 - Geen sprekerlabels: te klein op een gsm.
 - Eindkaart minstens 2 s; muziek zonder fade-in, zodat frame 0 geluid heeft.
-- Geen CSS `filter: blur()` op een volbeeld-Img in Remotion: in parallelle render-tabs vielen andere lagen frame per frame weg (de loveke.be-pil "knipperde"). Gebruik een zwarte laag met opacity of bak het beeld vooraf met ffmpeg.
+- (Ingetrokken: de blur was niet de oorzaak van de knipperende pil, zie stapelregel hieronder.)
 - Ondertitels en pings op de gemeten stemmomenten zetten (RMS per 0,1 s van het shot), niet op Whisper-tijden: Whisper zat 0,3–0,6 s te vroeg.
 - In een gestileerde 3D-stijl oogt een vrouw al snel kinderlijk (grote ogen, klein). Altijd "adult, about 30", volwassen proporties en lengte tot zijn kin; de jury controleert "leest het koppel als twee volwassenen".
+- Eindkaart-pil "knipperde" niet door blur maar door stapeling: een absoluut gepositioneerde achtergrond-Img wordt over gewone tekst geschilderd; alleen tekst met een transform bleef zichtbaar. Tekstlagen boven een absolute achtergrond krijgen altijd `position: relative; zIndex: 1`. Controle: verzadiging per frame meten op de pil (signalstats), niet op een 3–5 fps-blad.
+- Dode tijd vóór een gebeurtenis maximaal ±0,7 s na een cut; alle gesproken ondertitels op één vaste hoogte.

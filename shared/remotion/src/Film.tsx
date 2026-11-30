@@ -115,9 +115,9 @@ const End: React.FC<{e: NonNullable<FilmProps['end']>; t: Theme}> = ({e, t}) => 
   return <AbsoluteFill style={{background: dark ? '#000' : t.bg, justifyContent: 'center', alignItems: 'center', padding: '0 90px'}}>
     {dark ? <Img src={staticFile(e.bg!)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'}} /> : null}
     {dark ? <AbsoluteFill style={{background: '#000', opacity: 0.45 * fade}} /> : null}
-    <div style={{opacity: dark ? fade : 1, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+    <div style={{position: 'relative', zIndex: 1, opacity: dark ? fade : 1, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
     <div style={{fontFamily: t.title, fontWeight: t.titleWeight, textTransform: t.titleUpper ? 'uppercase' : 'none', fontSize: t.titleUpper ? 130 : 100, lineHeight: 1, color: dark ? '#fff' : t.fg, textShadow: dark ? '0 4px 0 rgba(0,0,0,.4), 0 0 40px rgba(0,0,0,.5)' : 'none', textAlign: 'center', transform: `scale(${0.9 + 0.1 * s})`, whiteSpace: 'pre-line'}}>{e.title}</div>
-    {e.sub ? <div style={{fontFamily: t.text, fontWeight: 600, fontSize: dark ? 64 : 42, color: dark ? '#fff' : t.accent, background: dark ? t.accent : 'none', padding: dark ? '14px 40px' : 0, borderRadius: 60, marginTop: 44, textAlign: 'center', opacity: spring({frame: f - 8, fps})}}>{e.sub}</div> : null}
+    {e.sub ? <div style={{fontFamily: t.text, fontWeight: 600, fontSize: dark ? 64 : 42, color: dark ? '#fff' : t.accent, background: dark ? t.accent : 'none', padding: dark ? '14px 40px' : 0, borderRadius: 60, marginTop: 44, textAlign: 'center', opacity: interpolate(f, [8, 16], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>{e.sub}</div> : null}
     </div>
     {e.logo !== false && t.logo ? <Img src={staticFile(t.logo)} style={{position: 'absolute', bottom: 400, width: 360, height: 100, objectFit: 'contain', opacity: spring({frame: f - 14, fps})}} /> : null}
   </AbsoluteFill>;

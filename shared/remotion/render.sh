@@ -15,7 +15,7 @@ BARG=""; [ -n "$BROWSER" ] && BARG="--browser-executable=$BROWSER"
 cd "$HERE"
 case $KIND in
   reel)  npx remotion render src/index.ts Reel "$OUT" --props="$PROPS" --public-dir="$PUB" $BARG --codec=h264 --crf=20 --log=error ;;
-  film)  npx remotion render src/index.ts Film "$OUT" --props="$PROPS" --public-dir="$PUB" $BARG --codec=h264 --crf=19 --audio-bitrate=192k --log=error ;;
+  film)  npx remotion render src/index.ts Film "$OUT" --props="$PROPS" --public-dir="$PUB" $BARG --codec=h264 --crf=19 --audio-bitrate=192k --log=error $RARGS ;;
   slide) npx remotion still src/index.ts Slide "$OUT" --props="$PROPS" --public-dir="$PUB" $BARG --image-format=jpeg --jpeg-quality=90 --log=error ;;
   story) npx remotion still src/index.ts Story "$OUT" --props="$PROPS" --public-dir="$PUB" $BARG --image-format=jpeg --jpeg-quality=90 --log=error ;;
   *) echo "onbekend: $KIND"; exit 1 ;;
