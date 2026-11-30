@@ -90,5 +90,5 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - VanXcel: stijl 1 (geschilderd 2D). Castblad Sandy: storage `loveke/films/stijltest-merken/vanxcel-cast-sandy.jpg`.
 - SellQo: stijl 1 (plat 2D, vette lijnen). Bestaand castblad `brands/sellqo/films/characters/winkeliers-sheet.jpg`.
 - Studio Akke: stijl 2 (platte vector-explainer). Castblad Akke: `stijltest-merken/studio-akke-cast.jpg`.
-- Fonske: getekend zoals 1, maar mysterieus en magisch bij nacht, met een piratenrandje (Akke). Kandidaten `fonske-7` (piratenhoed, zwevende lantaarns) en `fonske-8` (bandana, lichtende schattenkaart van kroeg naar kroeg); Akke kiest.
+- Fonske: stijl 4, retroposter (zeefdruk 70s, oranje/mosterd/crème/bruin), gekozen door Akke 30-11 23u48. Castblad: `stijltest-merken/fonske-cast-retro.jpg`.
 - TikTok Loveke: Engels.
