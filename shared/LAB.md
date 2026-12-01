@@ -105,3 +105,7 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - `filmqc.py`: scènewissels onder 0,2 worden een waarschuwing (zooms); de stemdetectie geeft vals alarm als de muziek meteen bij de start inzet. Bij twijfel Whisper met woordtijden (`language='nl'`) op de eindmontage.
 - Loudness: met luide pings haalt lineaire loudnorm −14 niet. Daarom een limiter met oversampling erna en een dynamische fallback in build_episode.py.
 - Omni spreekt Nederlands correct ("Laadt jouw website ook zo traag?", "Ik maak hem snel.").
+
+### Beslissing 1 dec (Akke): alles via Google, langere afleveringen
+- Beelden voortaan rechtstreeks via Gemini: Watchtower-actie `gm_image` (commit 590e836, Akke moet publiceren). Standaard `gemini-3-pro-image` (Nano Banana Pro, ±$0,134 per 2K-beeld); goedkoper `gemini-nano-banana-2.1`. imgeditor wordt niet meer bijgekocht.
+- Afleveringen zijn te kort (±10 s). Omni kan tot 15 s per shot en de daglimiet telt verzoeken, geen seconden. Nieuw formaat: 30–45 s per aflevering, 4–5 shots van 6–10 s, meer dialoog. ±$3 per aflevering.
