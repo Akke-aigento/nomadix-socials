@@ -33,9 +33,15 @@ def main(mp4, props_path):
         t += s['dur'] - s.get('fadeIn', 0); cuts.append(round(t, 3))
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', mp4, '-vf', "select='gt(scene,0.08)',metadata=print:file=-", '-f', 'null', '-'], capture_output=True, text=True).stdout
     scenes = [float(x) for x in re.findall(r'pts_time:([\d.]+)', out)]
+    # Hoge score (>= 0.2) buiten een cut = echte sprong. Lagere scores zijn vaak een snelle zoom of beweging: waarschuwing, met de hand nakijken.
+    out2 = subprocess.run(['ffmpeg', '-v', 'error', '-i', mp4, '-vf', "select='gt(scene,0.2)',metadata=print:file=-", '-f', 'null', '-'], capture_output=True, text=True).stdout
+    hard = [float(x) for x in re.findall(r'pts_time:([\d.]+)', out2)]
     for sc in scenes:
         if not any(abs(sc - c) <= 2 / 30 + 0.001 for c in cuts):
-            fails.append(f'sprong in beeld op {sc:.2f} s (geen geplande cut)')
+            if any(abs(sc - h) < 0.001 for h in hard):
+                fails.append(f'sprong in beeld op {sc:.2f} s (geen geplande cut)')
+            else:
+                print(f'  waarschuwing: beweging/zoom op {sc:.2f} s, nakijken op het contactblad')
     print('cuts gepland:', cuts, '| gevonden:', [round(x, 2) for x in scenes])
     # RMS per 0,1 s
     out = subprocess.run(['ffmpeg', '-v', 'error', '-i', mp4, '-af', 'aresample=8000,asetnsamples=800,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=-', '-f', 'null', '-'], capture_output=True, text=True).stdout
@@ -44,10 +50,10 @@ def main(mp4, props_path):
     if rms and max(rms[:3]) < -40: fails.append(f'stilte bij de start ({max(rms[:3]):.0f} dB)')
     # 3. stem vs ondertitel (simpele detectie: sprong van >= 12 dB boven het bed)
     for l in p.get('lines', []):
-        if l.get('kind') == 'msg': continue
+        if l.get('kind') in ('msg', 'text'): continue
         a = int(l['start'] * 10)
         bed = sorted(rms[max(0, a - 6):a + 1])[0] if a < len(rms) else -60
-        onset = next((i / 10 for i in range(max(0, a - 3), min(len(rms), a + 12)) if rms[i] >= bed + 12), None)
+        onset = next((i / 10 for i in range(max(0, a - 3), min(len(rms), a + 12)) if rms[i] >= bed + 8 or rms[i] >= -14), None)
         if onset is None:
             fails.append(f'geen stem gevonden bij ondertitel "{l["text"]}" ({l["start"]} s)')
         else:

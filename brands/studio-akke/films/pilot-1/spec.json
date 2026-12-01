@@ -1,0 +1,51 @@
+{
+ "name": "studio-akke-pilot-1",
+ "pings": [],
+ "props": {
+  "brand": "studio-akke",
+  "shots": [
+   {
+    "src": "brands/studio-akke/films/pilot-1/shots/sa1a.mp4",
+    "from": 1.1,
+    "dur": 2.4,
+    "volume": 1.0
+   },
+   {
+    "src": "brands/studio-akke/films/pilot-1/shots/sa1b.mp4",
+    "from": 0.7,
+    "dur": 1.6,
+    "volume": 1.0
+   },
+   {
+    "src": "brands/studio-akke/films/pilot-1/shots/sa1c.mp4",
+    "from": 0,
+    "dur": 2.2,
+    "volume": 1.0
+   }
+  ],
+  "lines": [
+   {
+    "text": "Laadt jouw website ook zo traag?",
+    "start": 0.3,
+    "end": 2.4
+   },
+   {
+    "text": "Ik maak hem snel.",
+    "start": 2.7,
+    "end": 4.0
+   }
+  ],
+  "music": "brands/studio-akke/music/minimal-strak.mp3",
+  "musicVolume": 0.45,
+  "duck": 0.5,
+  "subBottom": 620,
+  "end": {
+   "title": "Gratis websitescan",
+   "sub": "studioakke.com",
+   "dur": 2.0,
+   "logo": false,
+   "bg": "brands/studio-akke/films/pilot-1/end-bg.jpg",
+   "pos": "bottom"
+  }
+ }
+}

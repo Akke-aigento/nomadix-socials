@@ -1,0 +1,62 @@
+{
+ "name": "sellqo-pilot-1",
+ "pings": [],
+ "props": {
+  "brand": "sellqo",
+  "shots": [
+   {
+    "src": "brands/sellqo/films/pilot-1/shots/sq1a.mp4",
+    "from": 0,
+    "dur": 3.0,
+    "volume": 1.0
+   },
+   {
+    "src": "brands/sellqo/films/pilot-1/shots/sq1b.mp4",
+    "from": 1.2,
+    "dur": 2.4,
+    "volume": 1.0
+   },
+   {
+    "src": "brands/sellqo/films/pilot-1/shots/sq1c.mp4",
+    "from": 0,
+    "dur": 3.2,
+    "volume": 0.8
+   }
+  ],
+  "lines": [
+   {
+    "text": "Bestellingen op papier, in je mails \u00e9n op je gsm?",
+    "kind": "text",
+    "start": 0.3,
+    "end": 2.9
+   },
+   {
+    "text": "Niet w\u00e9\u00e9r...",
+    "start": 4.2,
+    "end": 5.4
+   },
+   {
+    "text": "Alles op \u00e9\u00e9n plek.",
+    "kind": "text",
+    "start": 5.6,
+    "end": 8.6
+   }
+  ],
+  "music": "brands/sellqo/music/speels-knipoog.mp3",
+  "musicVolume": 0.35,
+  "duck": 0.5,
+  "subBottom": 620,
+  "end": {
+   "title": "SellQo",
+   "sub": "sellqo.app",
+   "dur": 2.0,
+   "logo": false,
+   "bg": "brands/sellqo/films/pilot-1/end-bg.jpg",
+   "pos": "bottom"
+  },
+  "hook": {
+   "text": "Maandag. 7 uur.",
+   "dur": 2.4
+  }
+ }
+}

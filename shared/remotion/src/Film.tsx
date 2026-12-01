@@ -19,7 +19,7 @@ export type Shot = {
   inset?: number;           // schermopname als 'gsm' verkleind in beeld (bv. 0.55), tekst blijft erbuiten
 };
 export type Word = {text: string; start: number; end: number};
-export type Line = {text: string; start: number; end: number; who?: string; kind?: 'sub' | 'msg'; side?: 'in' | 'out'; top?: number; bottom?: number; instant?: boolean}; // ondertitel, of gsm-bericht (kind 'msg': ballon, in = ontvangen links, out = verstuurd rechts)
+export type Line = {text: string; start: number; end: number; who?: string; kind?: 'sub' | 'msg' | 'text'; side?: 'in' | 'out'; top?: number; bottom?: number; instant?: boolean}; // ondertitel, of gsm-bericht (kind 'msg': ballon, in = ontvangen links, out = verstuurd rechts)
 export type FilmProps = {
   brand: string;
   shots: Shot[];
@@ -31,7 +31,7 @@ export type FilmProps = {
   musicFrom?: number;       // seconden overslaan in de muziek (stille intro)
   duck?: number;            // muziekvolume terwijl iemand spreekt (fractie van musicVolume), standaard 0.3
   hook?: {text: string; dur?: number};      // grote tekst bovenaan in de eerste seconden
-  end?: {title: string; sub?: string; dur: number; logo?: boolean; bg?: string}; // bg: stilstaand beeld achter de eindkaart (bv. laatste frame van het laatste shot)
+  end?: {title: string; sub?: string; dur: number; logo?: boolean; bg?: string; pos?: 'center' | 'bottom'}; // bg: stilstaand beeld achter de eindkaart (bv. laatste frame van het laatste shot)
   grade?: 'none' | 'warm' | 'film';
   subBottom?: number; msgTop?: number;       // afstand ondertitel tot onderrand (standaard 400)
 };
@@ -112,7 +112,8 @@ const End: React.FC<{e: NonNullable<FilmProps['end']>; t: Theme}> = ({e, t}) => 
   const s = spring({frame: f, fps, config: {damping: 16}});
   const dark = !!e.bg;
   const fade = interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
-  return <AbsoluteFill style={{background: dark ? '#000' : t.bg, justifyContent: 'center', alignItems: 'center', padding: '0 90px'}}>
+  const bottom = e.pos === 'bottom';
+  return <AbsoluteFill style={{background: dark ? '#000' : t.bg, justifyContent: bottom ? 'flex-end' : 'center', alignItems: 'center', padding: bottom ? '0 90px 470px' : '0 90px'}}>
     {dark ? <Img src={staticFile(e.bg!)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'}} /> : null}
     {dark ? <AbsoluteFill style={{background: '#000', opacity: 0.45 * fade}} /> : null}
     <div style={{position: 'relative', zIndex: 1, opacity: dark ? fade : 1, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
@@ -135,7 +136,7 @@ export const Film: React.FC<FilmProps> = (p) => {
   const shotsEnd = at;
   const vAt = p.voice?.at ?? 0;
   const lines = [...(p.lines ?? []), ...(p.voice ? chunkWords(p.voice.words, vAt) : []), ...(p.voices ?? []).filter((v) => v.caption !== false).flatMap((v) => chunkWords(v.words, v.at).map((l) => ({...l, who: v.who})))];
-  const speaking = lines.filter((l) => l.kind !== 'msg').map((l) => [fr(l.start, fps), fr(l.end, fps)] as const);
+  const speaking = lines.filter((l) => l.kind !== 'msg' && l.kind !== 'text').map((l) => [fr(l.start, fps), fr(l.end, fps)] as const);
   const mv = p.musicVolume ?? 0.55; const duck = p.duck ?? 0.3;
   const musicVol = (x: number) => {
     const talk = speaking.some(([a, b]) => x >= a - 6 && x <= b + 6);

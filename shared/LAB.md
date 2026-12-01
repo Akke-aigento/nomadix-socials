@@ -97,3 +97,11 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - Stills klaar: Final call stijl 2 (5), Loveke TikTok afl. 1–7 (21), pilots VanXcel/SellQo/Studio Akke/Fonske (12).
 - Videorun 1 dec (max 40): Final call 5 + afl. 1–5 15 + pilots 12 = 32, 8 in reserve voor herkansingen. Afl. 6–7 overmorgen.
 - imgeditor-saldo na de nacht: ±50 credits. Bijkopen nodig voor volgende reeksen.
+
+### Videorun 1 dec (09:03)
+- 37 Omni-shots (32 + 5 herkansingen), 37 van 40 per dag. De 5 mislukte zaten allemaal in de derde batch: drie batches van 8 binnen ±2 min overschrijdt de 8/min-limiet bij Google, ook al worden ze aanvaard. Regel: 1 batch van max 8 per 70 s, en altijd status nakijken.
+- Klaar: Final call stijl 2 (v2, 11 s), TikTok reeks 1 afl. 1–5, pilots VanXcel, SellQo, Studio Akke, Fonske. Bouwscript `shared/remotion/build_episode.py` (props, render, pings, loudnorm + limiter, filmqc, contactblad).
+- Jury Final call stijl 2 v1: beeld 7, geluid 6, verhaal 6 (gem. 6,3). In v2 opgelost: chronologische volgorde, dode stukken eruit (13,7 naar 11 s), eindkaart onderaan, luidere pings, ondertitels op één hoogte. Blijft: Akke's haar en gezicht verschillen per shot (stijl 2 is nog niet strak genoeg voor hem; het castblad sterker herhalen).
+- `filmqc.py`: scènewissels onder 0,2 worden een waarschuwing (zooms); de stemdetectie geeft vals alarm als de muziek meteen bij de start inzet. Bij twijfel Whisper met woordtijden (`language='nl'`) op de eindmontage.
+- Loudness: met luide pings haalt lineaire loudnorm −14 niet. Daarom een limiter met oversampling erna en een dynamische fallback in build_episode.py.
+- Omni spreekt Nederlands correct ("Laadt jouw website ook zo traag?", "Ik maak hem snel.").

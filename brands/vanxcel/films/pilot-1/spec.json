@@ -1,0 +1,57 @@
+{
+ "name": "vanxcel-pilot-1",
+ "pings": [],
+ "props": {
+  "brand": "vanxcel",
+  "shots": [
+   {
+    "src": "brands/vanxcel/films/pilot-1/shots/vx1a.mp4",
+    "from": 0,
+    "dur": 3.0,
+    "volume": 1.0
+   },
+   {
+    "src": "brands/vanxcel/films/pilot-1/shots/vx1b.mp4",
+    "from": 0,
+    "dur": 2.8,
+    "volume": 1.0
+   },
+   {
+    "src": "brands/vanxcel/films/pilot-1/shots/vx1c.mp4",
+    "from": 0,
+    "dur": 3.5,
+    "volume": 1.0
+   }
+  ],
+  "lines": [
+   {
+    "text": "Fridge or phone? Pick one.",
+    "kind": "text",
+    "start": 3.1,
+    "end": 5.8
+   },
+   {
+    "text": "Or don't.",
+    "kind": "text",
+    "start": 6.0,
+    "end": 9.3
+   }
+  ],
+  "music": "brands/vanxcel/music/filmisch-open-steppe.mp3",
+  "musicVolume": 0.35,
+  "duck": 0.5,
+  "subBottom": 620,
+  "end": {
+   "title": "Power Your Journey",
+   "sub": "VanXcel",
+   "dur": 2.0,
+   "logo": false,
+   "bg": "brands/vanxcel/films/pilot-1/end-bg.jpg",
+   "pos": "bottom"
+  },
+  "hook": {
+   "text": "2 a.m. Kyrgyzstan.",
+   "dur": 2.4
+  }
+ }
+}

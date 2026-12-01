@@ -1,0 +1,57 @@
+{
+ "name": "fonske-pilot-1",
+ "pings": [],
+ "props": {
+  "brand": "fonske",
+  "shots": [
+   {
+    "src": "brands/fonske/films/pilot-1/shots/fo1a.mp4",
+    "from": 0,
+    "dur": 3.0,
+    "volume": 1.0
+   },
+   {
+    "src": "brands/fonske/films/pilot-1/shots/fo1b.mp4",
+    "from": 0,
+    "dur": 3.0,
+    "volume": 1.0
+   },
+   {
+    "src": "brands/fonske/films/pilot-1/shots/fo1c-r2.mp4",
+    "from": 0,
+    "dur": 3.5,
+    "volume": 1.0
+   }
+  ],
+  "lines": [
+   {
+    "text": "Fonske heeft dorst.",
+    "kind": "text",
+    "start": 3.1,
+    "end": 5.9
+   },
+   {
+    "text": "Kom je mee?",
+    "kind": "text",
+    "start": 6.1,
+    "end": 9.4
+   }
+  ],
+  "music": "brands/fonske/music/folk-pub-stomp.mp3",
+  "musicVolume": 0.35,
+  "duck": 0.5,
+  "subBottom": 620,
+  "end": {
+   "title": "The Fonske Crawl",
+   "sub": "fonskecrawl.com",
+   "dur": 2.0,
+   "logo": false,
+   "bg": "brands/fonske/films/pilot-1/end-bg.jpg",
+   "pos": "bottom"
+  },
+  "hook": {
+   "text": "Middernacht in Leuven.",
+   "dur": 2.4
+  }
+ }
+}
