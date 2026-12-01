@@ -14,7 +14,7 @@ Elke taak heeft een korte opdracht: "Lees en volg `shared/taken/ALGEMEEN.md` en 
   git push origin main   # geweigerd: git fetch origin main && git rebase origin/main && opnieuw pushen
   ```
   Lees ook altijd van een verse main (dezelfde eerste regel), zodat je het werk van andere taken ziet.
-- **SellQo-database:** Lovable-connector `query_database`, project `9932a7fe-43a1-42de-9c64-168968599600`. Akke Insights: project `f639dfa8-ad8f-4c7f-9b35-9672dd0fefbc` (enkel lezen).
+- **SellQo-database:** Lovable-connector `query_database`, project `9932a7fe-43a1-42de-9c64-168968599600`. Akke Insights: project `aeed9442-4eb8-44cc-87d4-c0b3928c22e1` (enkel lezen).
 - **Externe skills:** `shared/taken/vendor/marketingskills-social/` (MIT, coreyhaines31/marketingskills, skill `social` met `references/`). Remotion-skills: probeer `git clone --depth 1 https://github.com/remotion-dev/skills /tmp/remotion-skills`. Lukt dat niet, ga dan verder met `shared/remotion/README.md`; dat is niet fataal.
 - **Projects-tool** (brand bible `claude/brand-<slug>.md`) is er meestal niet. Dan volstaan de README's in de repo.
 - **Renderen:** `PLAYWRIGHT_MODULE=/opt/npm-tools/node_modules/playwright/index.mjs` en `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers` voor HTML-templates, `shared/remotion/render.sh` voor reels en slides (Loveke: `LOVEKE_DIR=<repo-map van loveke>`). Ontbreekt een pad, zoek het (`ls /opt`, `npx playwright`) in plaats van te stoppen.

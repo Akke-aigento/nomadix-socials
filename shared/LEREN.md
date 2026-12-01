@@ -104,7 +104,7 @@ Altijd de volledige URL met `https://`, klaar om te kopiëren, en nooit "link na
 
 ## 6. Wat Instagram oplevert op de site (Akke Insights)
 
-Besloten 16-10 (Akke: "die cijfers doorgeven is zeker nuttig"). De maandagtaak leest Insights **alleen-lezen** via de Lovable-connector, `query_database` op project `f639dfa8-ad8f-4c7f-9b35-9672dd0fefbc`. Er is geen API, en schrijven doen we daar nooit.
+Besloten 16-10 (Akke: "die cijfers doorgeven is zeker nuttig"). Sinds 20-11 draait Insights op **Akke Insights EU** (`aeed9442-…`); de oude database (`f639dfa8-…`) ontvangt niets meer en mag nooit meer gelezen worden. De maandagtaak leest Insights **alleen-lezen** via de Lovable-connector, `query_database` op project `aeed9442-4eb8-44cc-87d4-c0b3928c22e1`. Er is geen API, en schrijven doen we daar nooit.
 
 | Merk | Insights-site (`sites.name`) |
 | --- | --- |

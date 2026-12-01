@@ -27,7 +27,7 @@ Merken met hun site in Akke Insights (`sites.name`):
    - volgers: `select captured_on, followers_count from social_account_stats where tenant_id='<t>' order by captured_on desc limit 30`.
 
 2b. Wat Instagram oplevert op de site (LEREN.md §6):
-   - Draai per merk de Insights-query uit §6 voor de laatste 7 dagen, en voor de lessen ook met interval '90 days'. Dat is `query_database` op project `f639dfa8-ad8f-4c7f-9b35-9672dd0fefbc`, ALLEEN LEZEN: enkel select, nooit iets schrijven in Insights.
+   - Draai per merk de Insights-query uit §6 voor de laatste 7 dagen, en voor de lessen ook met interval '90 days'. Dat is `query_database` op project `aeed9442-4eb8-44cc-87d4-c0b3928c22e1`, ALLEEN LEZEN: enkel select, nooit iets schrijven in Insights.
    - Koppel rijen aan posts via `utm_campaign <merk>-<JJJJMMDD>` (zeker) of, zonder campagne, aan de post(s) van die dag en de dag ervoor (waarschijnlijk).
    - Weektotalen per merk: bezoekers, aanvragen, bestellingen en omzet via Instagram.
    - Minder dan 10 Instagram-bezoekers in de week: cijfers noemen, geen les trekken.
