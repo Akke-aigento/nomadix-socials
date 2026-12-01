@@ -168,3 +168,11 @@ De drie vragen (POSTS-2 §2):
 Kwaliteitspoort (zelf vóór review / onafhankelijke subagent / zelf na fixes): carrousel 9 / 8 / 10, reel 10 / 9 / 11, post 10 / 10 / 10, story 9 / 8 / 9. Verwerkt na review: odometer (400.000 op dag 41, foto 0376) als hook vooraan in de reel; batterij-slide uit de carrousel (één idee), CTA wordt "send this to them"; "camp 1 of 5" uit de kicker (onleesbaar in de vlammen); "Mountains on every side" geschrapt (klopt niet met het beeld); gezichten van derden vervaagd (Khulo); donkere zee-foto vervangen door een lichtere (eerlijkere poll); concretere doorstuurzinnen in de captions. Niet overgenomen: accentwoord in de reel-ondertitels oogt kleiner/lager (gedeelde component `shared/remotion`, apart voorstel); kickers 28 px < 34 px (zelfde open punt als vorige week).
 Muziek: Gravel (laatst 09-11; vorige reel Mountain Dawn, ander genre).
 In SellQo gezet op 29-11 (4 rijen: 3 `pending_approval`, story `manual`/sticker; recept story via raw-URL opgehaald en nagetrokken met md5, geen dubbele uren) + melding "Week van 30 nov klaar".
+
+**Op aanvraag (2-12, Akke: stock moet weg):**
+
+| Dag | Wat | Pijler | Onderwerp | Media | Uur + reden | Labels |
+| --- | --- | --- | --- | --- | --- | --- |
+| do 3/12 | carrousel (3), licht, productkaarten | Product | "Battery to 230V. One box.": camper power kit (5-in-1 1500W + breaker 150A + switch 200A + 50 mm² kabels + stopcontact) → "Five jobs. One device." → kit 1000W €299 / 1500W €379, 5 per maat, DM "KIT" | SellQo-productfoto's (bijgesneden in weeks/2026-11-30/kit-*.jpg) | 20:35, avondvenster; donderdag nog vrij, ander uur dan ma 20:40 / wo 20:15 | pillar product · format carrousel-product · template kit-light (nieuw, licht) · hook statement · caption middel · cta dm · people nee · bucket explore · quality 9 |
+
+Prijzen en voorraad live uit SellQo (2-12 00:40): VX-PAK-1500 €379 (5), VX-PAK-1000 €299 (5). Geen doorstreepte prijs, geen "cheaper than". 230V-waarschuwing op slide 3. Status `pending_approval` (Instagram gekoppeld).
