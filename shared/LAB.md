@@ -109,3 +109,4 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 ### Beslissing 1 dec (Akke): alles via Google, langere afleveringen
 - Beelden voortaan rechtstreeks via Gemini: Watchtower-actie `gm_image` (commit 590e836, Akke moet publiceren). Standaard `gemini-3-pro-image` (Nano Banana Pro, ±$0,134 per 2K-beeld); goedkoper `gemini-nano-banana-2.1`. imgeditor wordt niet meer bijgekocht.
 - Afleveringen zijn te kort (±10 s). Omni kan tot 15 s per shot en de daglimiet telt verzoeken, geen seconden. Nieuw formaat: 30–45 s per aflevering, 4–5 shots van 6–10 s, meer dialoog. ±$3 per aflevering.
+- Akke (1 dec, 09u52): korte versies van ±10 s worden niet gebruikt. Doel: afleveringen van 1–2 minuten, opbouwend en spannend. Per aflevering ±10 shots van 8–10 s, ±$7 (video + beelden). Max ±3–4 afleveringen per dag binnen de Tier 1-limiet (40 video's). Nieuw probleem: vaste stem per personage over meerdere shots, zie e01-barefoot.md.
