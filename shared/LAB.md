@@ -110,3 +110,12 @@ Conclusie: voor de topmodellen is imgeditor 2–6× duurder. Plan: (1) Watchtowe
 - Beelden voortaan rechtstreeks via Gemini: Watchtower-actie `gm_image` (commit 590e836, Akke moet publiceren). Standaard `gemini-3-pro-image` (Nano Banana Pro, ±$0,134 per 2K-beeld); goedkoper `gemini-nano-banana-2.1`. imgeditor wordt niet meer bijgekocht.
 - Afleveringen zijn te kort (±10 s). Omni kan tot 15 s per shot en de daglimiet telt verzoeken, geen seconden. Nieuw formaat: 30–45 s per aflevering, 4–5 shots van 6–10 s, meer dialoog. ±$3 per aflevering.
 - Akke (1 dec, 09u52): korte versies van ±10 s worden niet gebruikt. Doel: afleveringen van 1–2 minuten, opbouwend en spannend. Per aflevering ±10 shots van 8–10 s, ±$7 (video + beelden). Max ±3–4 afleveringen per dag binnen de Tier 1-limiet (40 video's). Nieuw probleem: vaste stem per personage over meerdere shots, zie e01-barefoot.md.
+
+### Videorun 2 dec: lang formaat afl. 1 "Barefoot" + afl. 2 "Becherovka at noon"
+- 21 Omni-shots in 3 batches (8, 8, 5) met 75 s tussenruimte: 21/21 gelukt. Daarna 3 herkansingen (Nastya-close-ups volwassener, treinshot met Nastya erbij). 24 van 40 vandaag.
+- Omni improviseert extra zinnen en personages ("Nastya, don't worry, it's just me", "I'm Aki", "Here they are", een vreemd koppel achter de deur, een vreemde vrouw in de trein). Regel: elke shot transcriberen (faster-whisper) + contactblad, en in de montage wegknippen. Bruikbaar per shot: meestal 3–6 s van de 6–10.
+- Spraakinzet: whisper-starttijden liggen 0,3–0,8 s te vroeg. Energie-inzet (bed + 15 dB) gebruiken; ondertitel 0,3 s vóór de inzet.
+- Stemproef A vs B: A (Omni spreekt zelf, vaste stemomschrijving in elke prompt) wint. B (ElevenLabs erover) heeft slechte lipsync (6 van 13 zinnen 1–1,5 s korter dan de mondbeweging) en verliest alle sfeergeluid. Toonhoogte A per personage blijft redelijk binnen bereik. Standaard voortaan: A.
+- Montage: muziek (30 s) liep op in alle films; `Film.tsx` herhaalt de muziek nu (musicLoop, standaard aan). Shotgeluid krijgt een korte inzet (3 frames vanaf 30 %) en shots worden onderling gelijk getrokken (90e percentiel, max 1). build_episode.py corrigeert loudness nog eens als de limiter onder −14 drukt.
+- Nastya-close-ups: castblad-referentie geeft een te jong poppengezicht (grote ogen, rode wangen). Beter: een al volwassen keyframe (e02-s04-v3) als gezichtsreferentie + "mature face, light blush only". Nog niet perfect.
+- Lengte na montage: ±50 s per aflevering. Jury verhaal: niet samenvoegen, wel na 3 afleveringen een "full story"-compilatie van 1:30–2:00.

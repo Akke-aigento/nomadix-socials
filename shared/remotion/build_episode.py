@@ -53,6 +53,13 @@ def main(spec_path, out):
         tmp = final + '.tmp.mp4'
         sh(f'ffmpeg -v error -y -i {mix} -af "loudnorm=I=-14:TP=-2:LRA=11,aresample=192000,alimiter=limit=0.79:level=false:attack=1:release=50,aresample=48000" -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest {tmp}')
         os.replace(tmp, final)
+    # Nog steeds naast het doel (limiter na loudnorm drukt het niveau): eenmalig bijstellen met gain + limiter.
+    chk = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', final, '-af', 'loudnorm=print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    I = float(json.loads(chk[chk.rfind('{'):chk.rfind('}') + 1])['input_i'])
+    if abs(I + 14) > 0.6:
+        tmp = final + '.tmp.mp4'
+        sh(f'ffmpeg -v error -y -i {final} -af "volume={-14 - I:.2f}dB,aresample=192000,alimiter=limit=0.79:level=false:attack=1:release=50,aresample=48000" -c:v copy -c:a aac -b:a 192k -ar 48000 {tmp}')
+        os.replace(tmp, final)
     qc = subprocess.run(['python3', os.path.join(HERE, 'filmqc.py'), final, props_path], capture_output=True, text=True).stdout
     qc = '\n'.join(l for l in qc.splitlines() if 'waarschuwing' not in l)
     # contactblad 4 fps

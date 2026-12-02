@@ -28,7 +28,8 @@ export type FilmProps = {
   lines?: Line[];
   music?: string;
   musicVolume?: number;     // standaard 0.55
-  musicFrom?: number;       // seconden overslaan in de muziek (stille intro)
+  musicFrom?: number;
+  musicLoop?: boolean;      // muziek herhalen als de film langer is dan het nummer (standaard aan)       // seconden overslaan in de muziek (stille intro)
   duck?: number;            // muziekvolume terwijl iemand spreekt (fractie van musicVolume), standaard 0.3
   hook?: {text: string; dur?: number};      // grote tekst bovenaan in de eerste seconden
   end?: {title: string; sub?: string; dur: number; logo?: boolean; bg?: string; pos?: 'center' | 'bottom'}; // bg: stilstaand beeld achter de eindkaart (bv. laatste frame van het laatste shot)
@@ -91,7 +92,7 @@ const ShotView: React.FC<{s: Shot; fps: number; first: boolean}> = ({s, fps, fir
     </div></AbsoluteFill>; }
   if (isVid) return <AbsoluteFill style={{opacity: op, background: '#000'}}>
     <OffthreadVideo src={staticFile(s.src)} startFrom={fr(s.from ?? 0, fps)} playbackRate={s.speed ?? 1}
-      volume={(x) => (s.volume ?? 1) * interpolate(x, [0, Math.max(1, fi), d - 6, d], [fi ? 0 : 1, 1, 1, 0.6], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} style={style} />
+      volume={(x) => (s.volume ?? 1) * interpolate(x, [0, Math.max(3, fi), d - 4, d], [fi ? 0 : first ? 1 : 0.3, 1, 1, 0.5], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} style={style} />
   </AbsoluteFill>;
   const p = interpolate(f, [0, d], [0, 1], {easing: Easing.inOut(Easing.quad)});
   return <AbsoluteFill style={{opacity: op, background: '#000'}}><Img src={staticFile(s.src)} style={{...style, transform: `scale(${1.04 + 0.08 * p})`}} /></AbsoluteFill>;
@@ -154,6 +155,6 @@ export const Film: React.FC<FilmProps> = (p) => {
     {p.end ? <Sequence from={shotsEnd} durationInFrames={fr(p.end.dur, fps)}><End e={p.end} t={t} /></Sequence> : null}
     {p.voice ? <Sequence from={fr(vAt, fps)}><Audio src={staticFile(p.voice.src)} volume={p.voice.volume ?? 1} /></Sequence> : null}
     {(p.voices ?? []).map((v, i) => <Sequence key={'v' + i} from={fr(v.at, fps)}><Audio src={staticFile(v.src)} volume={v.volume ?? 1} /></Sequence>)}
-    {p.music ? <Audio src={staticFile(p.music)} volume={musicVol} startFrom={Math.round((p.musicFrom ?? 0) * fps)} /> : null}
+    {p.music ? <Audio src={staticFile(p.music)} loop={p.musicLoop !== false} volume={musicVol} startFrom={Math.round((p.musicFrom ?? 0) * fps)} /> : null}
   </AbsoluteFill>;
 };
