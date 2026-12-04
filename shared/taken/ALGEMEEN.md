@@ -29,6 +29,7 @@ Waar een taak "stuur Akke een boodschap (SendUserMessage)" zegt: gebruik `SendUs
 - Niets verzinnen: prijzen, voorraad, data en claims komen live uit SellQo of de bron van het merk. Geen greenwashing, geen ongeverifieerde reviews, geen doorstreepte prijzen, geen emoji in beelden.
 - Publieke repo nomadix-socials: nooit paspoorten, papieren, chats of beelden die niet online mogen.
 - Wijzig in SellQo enkel wat de taak uitdrukkelijk toelaat.
+- Model: Claude Opus 5.5 (`claude-opus-5-5`, staat in het modelveld van de taak). Een subagent (Agent-tool) krijgt nooit een `model`-override: hij erft Opus 5.5.
 - **Meldingen bij een blokkade: maximaal één per merk per dag.** Controleer eerst of er al een melding is: `select count(*) from notifications where tenant_id='<t>' and data->>'kind'='<kind>' and created_at > now() - interval '24 hours'`. Is die er al: stil stoppen (Akke, 21-11: 24 dezelfde meldingen op een dag is spam).
 
 ## Merken
