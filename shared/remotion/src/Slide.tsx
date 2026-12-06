@@ -12,6 +12,7 @@ export type SlideProps = {
   tone?: 'dark' | 'accent' | 'light';
   page?: string;                           // bv. "2/6"
   swipe?: boolean;                         // "swipe →" op de eerste slide
+  textPos?: 'bottom' | 'top';              // enkel layout photo: tekst bovenaan als het onderwerp onderaan staat (standaard bottom)
 };
 
 const Title: React.FC<{t: Theme; text: string; size?: number; color: string; hi: string}> = ({t, text, size, color, hi}) => {
@@ -35,8 +36,8 @@ export const Slide: React.FC<SlideProps> = (p) => {
 
   if (p.layout === 'photo') return <AbsoluteFill style={{background: '#000'}}>
     {p.photo ? <Img src={staticFile(p.photo)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: p.photoPos ?? 'center'}} /> : null}
-    <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(0,0,0,.15) 0%,transparent 35%,rgba(0,0,0,.82) 100%)'}} />
-    <div style={{position: 'absolute', left: 72, right: 72, bottom: 130}}>{K}<Title t={t} text={p.title} color="#fff" hi={t.accent2 === '#FFF7F2' ? t.accent : t.accent2} />{p.body ? <div style={{fontFamily: t.text, fontWeight: 500, fontSize: 36, lineHeight: 1.38, color: '#fff', marginTop: 24, whiteSpace: 'pre-line'}}>{p.body}</div> : null}</div>
+    <AbsoluteFill style={{background: p.textPos === 'top' ? 'linear-gradient(180deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.45) 38%,transparent 62%,rgba(0,0,0,.35) 100%)' : 'linear-gradient(180deg,rgba(0,0,0,.15) 0%,transparent 35%,rgba(0,0,0,.82) 100%)'}} />
+    <div style={p.textPos === 'top' ? {position: 'absolute', left: 72, right: 72, top: 96} : {position: 'absolute', left: 72, right: 72, bottom: 130}}>{K}<Title t={t} text={p.title} color="#fff" hi={t.accent2 === '#FFF7F2' ? t.accent : t.accent2} />{p.body ? <div style={{fontFamily: t.text, fontWeight: 500, fontSize: 36, lineHeight: 1.38, color: '#fff', marginTop: 24, whiteSpace: 'pre-line'}}>{p.body}</div> : null}</div>
     <div style={{position: 'absolute', left: 72, right: 72, bottom: 54, display: 'flex', justifyContent: 'space-between', fontFamily: t.text, fontWeight: 700, fontSize: 26, color: '#fff', opacity: 0.8}}><span>{p.page ?? ''}</span><span>{p.swipe ? 'swipe →' : ''}</span></div>
   </AbsoluteFill>;
   if (p.layout === 'split') return <AbsoluteFill style={{background: bg}}>

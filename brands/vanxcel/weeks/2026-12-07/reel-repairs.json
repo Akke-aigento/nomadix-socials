@@ -1,0 +1,51 @@
+{
+ "brand": "vanxcel",
+ "hook": "The part nobody posts.",
+ "transition": "slide",
+ "music": "brands/vanxcel/music/indie-long-road.mp3",
+ "scenes": [
+  {
+   "type": "image",
+   "src": "brands/vanxcel/weeks/2026-12-07/kazakhstan-0827-logos-blurred.jpg",
+   "dur": 2.18,
+   "move": "left",
+   "caption": "Day 75. Wheel nuts."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-05-31-kazakhstan-0592.jpg",
+   "dur": 2.18,
+   "move": "in",
+   "caption": "Day 60. Underneath."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-06-02-kazakhstan-0603.jpg",
+   "dur": 2.18,
+   "move": "up",
+   "caption": "Day 62. Still underneath."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-06-10-kazakhstan-0684.jpg",
+   "dur": 2.18,
+   "move": "in",
+   "caption": "Day 70. One hose, wrapped."
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-06-12-kazakhstan-0708.mp4",
+   "dur": 2.18,
+   "from": 0,
+   "speed": 0.5,
+   "caption": "Then back on the road."
+  },
+  {
+   "type": "end",
+   "dur": 3.27,
+   "title": "Six months.\nNot all sunsets.",
+   "sub": "Sandy, a 1984 Land Cruiser. 17 countries.",
+   "cta": "vanxcel.com"
+  }
+ ]
+}
