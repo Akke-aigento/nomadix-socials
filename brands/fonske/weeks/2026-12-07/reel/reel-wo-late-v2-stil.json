@@ -1,0 +1,50 @@
+{
+ "brand": "fonske",
+ "hook": "Most Leuven bars\nfill up after 22:00.",
+ "transition": "cut",
+ "captionStyle": "pop",
+ "scenes": [
+  {
+   "type": "image",
+   "src": "brands/fonske/photos/2026-10-24/still-cdd717dc-t4-2.jpg",
+   "dur": 1.94,
+   "move": "in",
+   "caption": "We head out."
+  },
+  {
+   "type": "image",
+   "src": "brands/fonske/photos/2026-10-24/still-f3f4f5c4-t6-0.jpg",
+   "dur": 1.94,
+   "move": "up",
+   "caption": "Across town, in the rain."
+  },
+  {
+   "type": "image",
+   "src": "brands/fonske/photos/2026-10-24/b1323f66-591c-4966-876e-a1e9fdd71fae.jpg",
+   "dur": 1.94,
+   "move": "out",
+   "caption": "Glasses up."
+  },
+  {
+   "type": "image",
+   "src": "brands/fonske/photos/2026-10-24/still-cdd717dc-t15-0.jpg",
+   "dur": 1.94,
+   "move": "left",
+   "caption": "On to the next one."
+  },
+  {
+   "type": "image",
+   "src": "brands/fonske/photos/2026-10-24/37aca576-af92-4498-8b4d-ac5ac3f0c824.jpg",
+   "dur": 1.94,
+   "move": "in",
+   "caption": "Worth the wait."
+  },
+  {
+   "type": "end",
+   "dur": 3.2,
+   "title": "Start late.\nEnd on the Oude Markt.",
+   "sub": "4 bars · a shot per stop (alcohol-free on request) · 18+",
+   "cta": "Your own date? Link in bio"
+  }
+ ]
+}
