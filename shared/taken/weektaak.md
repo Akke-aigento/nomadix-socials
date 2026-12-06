@@ -15,7 +15,7 @@ De opdracht van de taak noemt het merk. Hieronder staan eerst de stappen voor el
    - **Post en story:** mogen ook een eigen HTML-template met een echte foto zijn.
    - **Altijd:** geen emoji in beelden, veilige zones respecteren.
 6. Kwaliteitspoort (POSTS-2 §6, verplicht):
-   - Bekijk elk beeld en enkele frames van de reel, maak één contactsheet en score elk item 0–2 op de zes punten. Onder 9 van 12: opnieuw maken of een ander idee, **nooit schrappen**. Er gaan altijd minstens 4 items per merk naar SellQo (Akke, 22-11).
+   - Bekijk elk beeld en enkele frames van de reel, maak één contactsheet en score elk item 0–2 op de zes punten. Onder 10 van 12 (sinds 6-12): opnieuw maken of een ander idee, **nooit schrappen**. Er gaan altijd minstens 4 items per merk naar SellQo (Akke, 22-11).
    - Is de Agent-tool er, laat dan een subagent zonder de maakgeschiedenis de contactsheet en captions onafhankelijk beoordelen: dezelfde zes punten plus "zou een mens dit doorsturen?". Verwerk wat hij afkeurt.
    - Noteer de scores in het log. Liever 3 sterke items dan 4 met een zwakke.
 7. Push naar main van de repo van het merk:

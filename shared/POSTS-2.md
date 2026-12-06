@@ -63,11 +63,13 @@ Slide 1 is de hook (groot, kort, swipe-reden). Laatste slide = één CTA. Tekst 
 ## 6. Kwaliteitspoort (verplicht vóór iets in SellQo komt)
 
 Score elk item 0–2 op: **hook in 1 s · sendbaar (vraag 1) · één idee · echt beeld · leesbaar op gsm (tekst ≥ 34 px, contrast) · merkregels en feiten**. Max. 12.
-- **< 9 = opnieuw maken, nooit schrappen.** Akke (22-11): 4 per merk is een ondergrens. Een afgekeurd item wordt vervangen door een ander idee of opnieuw gemaakt tot het 9 haalt. Lukt dat echt niet (geen materiaal), dan maak je een film volgens `shared/FILM.md`; die heeft geen materiaal van Akke nodig.
+- **< 10 = opnieuw maken, nooit schrappen** (poort van 9 naar 10 sinds 6-12-2026, Akke). Akke (22-11): 4 per merk is een ondergrens. Een afgekeurd item wordt vervangen door een ander idee of opnieuw gemaakt tot het 10 haalt. Lukt dat echt niet (geen materiaal), dan maak je een film volgens `shared/FILM.md`; die heeft geen materiaal van Akke nodig.
 - Daarna een **tweede, onafhankelijke review**: als de Agent-tool beschikbaar is, laat een subagent (zonder de maakgeschiedenis) de contactsheet + captions beoordelen op dezelfde 6 punten en op "zou een mens dit doorsturen?". Zonder Agent-tool: zelf de contactsheet opnieuw bekijken alsof je hem voor het eerst ziet, en de zwakste eruit halen.
 - Noteer de scores in `log.md`.
 
 ## 7. Wat blijft gelden
 
 Spelregels uit het masterplan (niets verzinnen, prijzen live, geen greenwashing, geen ongeverifieerde reviews, geen emoji in beelden), veilige zones, `content_tags` volgens `LEREN.md` (+ `genre` = de carrouselstructuur of het reelformat, `quality` = score), UTM-links, nooit `approved`/`posted` zetten.
+**Captions (6-12-2026):** open niet elke caption met een emoji, dat leest als een sjabloon. Per merk per week opent hooguit één caption met een emoji; de andere openen met de hook zelf (een zin, vraag of feit). In de rest van de caption: spaarzaam, hooguit één.
+
 GENRES.md en VARIATIE.md blijven bruikbaar als **ideeënbron**, niet als verplichting: variatie komt uit verschillende ideeën en echte beelden, niet uit trucjes.

@@ -24,13 +24,14 @@ Elke zondag om 11:13, na de vijf weektaken. Akke, 17-11-2026: "het moet gewoon i
    - **Kwaliteit:** score 0–2 op de zes punten van POSTS-2 §6. Vraag je eerlijk af: zou een mens dit doorsturen?
 3b. **Aantal:** tel per merk de items van de week (zonder `cancelled`). Minder dan 4 (Fonske crawlweek: 5) is een fout: meld het per merk als "dringend: x items, er ontbreken er y" (Akke, 22-11: nooit minder dan 4).
 4. Beslis per item:
-   - **In orde** (score minstens 9 en geen fout): niets doen.
-   - **Een fout of score onder 9.** Fouten zijn: een feit, een ondertitel die niet klopt met het beeld, afgesneden tekst, een tikfout, emoji in beeld.
+   - **In orde** (score minstens 10 en geen fout): niets doen.
+   - **Een fout of score onder 10.** Fouten zijn: een feit, een ondertitel die niet klopt met het beeld, afgesneden tekst, een tikfout, emoji in beeld.
      - Meer dan 3 uur van nu gepland: vraag "Opnieuw maken" aan:
        ```
        update social_posts set status='regenerate_requested', regenerate_from=status, regenerate_note='Eindcontrole <datum>: <wat er precies mis is, met tijdstip in de reel of slidenummer> → <wat het moet worden>', regenerate_language=null, regenerate_requested_at=now(), updated_at=now() where id='<id>' and status in ('pending_approval','manual');
        ```
      - Binnen 3 uur: wijzig niets, enkel melden als "dringend".
+     **Taak afvuren:** heb je in deze run minstens één rij op `regenerate_requested` gezet, vuur dan op het einde één keer de geplande taak "Social · opnieuw maken" af (`fire_trigger`, id `trig_019uZsNRPqt1t2PutjGXKJ3i`, met als tekst "Teruggestuurd door <taak>: <aantal> item(s)"). Is die tool er niet of faalt hij: niet erg, het vangnet van 19:07 pakt ze op; vermeld dat in je bericht.
    - **Verder:** wijzig NIETS. Geen tekst, geen tijd, geen andere kolommen of tabellen; nooit 'approved' of 'posted'.
 5. Zet per merk één melding in SellQo:
    ```
@@ -39,6 +40,6 @@ Elke zondag om 11:13, na de vijf weektaken. Akke, 17-11-2026: "het moet gewoon i
 6. Bericht aan Akke:
    - per merk "x items gecontroleerd, y in orde, z teruggestuurd (waarom, in één regel)", plus wat dringend is;
    - is alles in orde, zeg dat in één zin: dan kan hij met een gerust hart "Week goedkeuren";
-   - "Social: opnieuw maken" (elk uur 8–22 u) maakt de teruggestuurde items opnieuw; hij keurt die pas goed als ze opnieuw klaarstaan.
+   - "Social · opnieuw maken" (op aanvraag, afgevuurd door deze taak; vangnet 19:07) maakt de teruggestuurde items opnieuw; hij keurt die pas goed als ze opnieuw klaarstaan.
 
 Lukt een stap niet (repo, connector, download), meld dat en ga verder met de rest.

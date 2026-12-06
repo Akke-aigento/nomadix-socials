@@ -19,6 +19,14 @@ Elke taak heeft een korte opdracht: "Lees en volg `shared/taken/ALGEMEEN.md` en 
 - **Projects-tool** (brand bible `claude/brand-<slug>.md`) is er meestal niet. Dan volstaan de README's in de repo.
 - **Renderen:** `PLAYWRIGHT_MODULE=/opt/npm-tools/node_modules/playwright/index.mjs` en `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers` voor HTML-templates, `shared/remotion/render.sh` voor reels en slides (Loveke: `LOVEKE_DIR=<repo-map van loveke>`). Ontbreekt een pad, zoek het (`ls /opt`, `npx playwright`) in plaats van te stoppen.
 
+## Werkhouding (6-12-2026, nieuw model)
+
+De taken draaien op een sterker model. De stappen in de taakbestanden zijn een **vangnet, geen recept**:
+- Het doel telt: posts die mensen doorsturen, uitkijken en opslaan. Kies zelf hoe je daar komt binnen de vaste regels hieronder.
+- De vaste regels, de feitenregels per merk en de kwaliteitspoort (≥ 10/12) zijn hard. Formats, genres, templates en volgordes zijn suggesties: wijk af als je een beter idee hebt, en zeg in het log waarom.
+- Liever één gedurfd, origineel idee dan een veilige variatie op vorige week. Kijk naar wat in het log het best scoorde (LEREN.md §2) en bouw daarop verder.
+- Sta je twijfel tussen twee ideeën: maak het beste, niet het makkelijkste.
+
 ## Bericht aan Akke
 
 Waar een taak "stuur Akke een boodschap (SendUserMessage)" zegt: gebruik `SendUserMessage` als die tool er is. Anders is je **laatste antwoord** het bericht; dat komt als melding bij Akke. Nederlands (Vlaams), kort, "maat". Is er niets te doen, dan antwoord je enkel "Niets te doen." en verder niets.

@@ -1,6 +1,11 @@
 # Opnieuw maken: verzoeken "Opnieuw maken" uit de SellQo Social planning
 
-Elk uur van 8 tot 22 u. Schrijf in het Nederlands (Vlaams, casual).
+Sinds 6-12-2026 **op aanvraag**, niet meer elk uur (Akke). De taak start:
+- meteen, wanneer de eindcontrole of de prijscheck iets terugstuurt (die vuren de taak af);
+- wanneer Akke in een chat vraagt om opnieuw te maken;
+- als vangnet één keer per dag om 19:07, voor verzoeken via de knop in SellQo.
+
+Schrijf in het Nederlands (Vlaams, casual).
 
 1. Doe eerst precies één read-only query via de Lovable-connector:
    ```
@@ -22,7 +27,7 @@ Elk uur van 8 tot 22 u. Schrijf in het Nederlands (Vlaams, casual).
    - **Opmerking van Akke:** `regenerate_note` is leidend. Volg ze, en verwerk een herhaald patroon (bv. twee keer "minder verkoperig") in `lessen.md` volgens LEREN.md §4.
    - **Nieuwe versie:**
      - zelfde soort (post, carrousel, story of reel), zelfde dag en uur;
-     - volgens POSTS-2: echt beeld eerst, één idee, hook in 1 s; score op de zes punten van §6, onder 9 = opnieuw;
+     - volgens POSTS-2: echt beeld eerst, één idee, hook in 1 s; score op de zes punten van §6, onder 10 = opnieuw;
      - taal: `regenerate_language` als die ingevuld is, anders de huidige `language`;
      - heeft Akke de tekst in het beeld al aangepast (`image_recipes` in SellQo verschilt van de `.recipe.json` in de repo), vertrek dan van de teksten uit SellQo;
      - geen dubbels met het log of met andere rijen van die tenant;

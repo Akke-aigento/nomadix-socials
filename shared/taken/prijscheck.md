@@ -25,6 +25,7 @@ Bron per merk:
    ```
    Staat hij binnen 2 uur gepland: wijzig niets, enkel melden met "dringend". Wijzig verder NIETS: geen tekst, geen tijd, geen status naar approved of posted, geen andere kolommen of tabellen.
    Was de post al **approved**, zeg dat dan duidelijk in de melding. Na het opnieuw maken moet Akke hem opnieuw goedkeuren, anders gaat hij niet online.
+   **Taak afvuren:** heb je in deze run minstens één rij op `regenerate_requested` gezet, vuur dan op het einde één keer de geplande taak "Social · opnieuw maken" af (`fire_trigger`, id `trig_019uZsNRPqt1t2PutjGXKJ3i`, met als tekst "Teruggestuurd door <taak>: <aantal> item(s)"). Is die tool er niet of faalt hij: niet erg, het vangnet van 19:07 pakt ze op; vermeld dat in je bericht.
 4. Was er minstens één afwijking? Zet één melding per betrokken merk:
    ```
    insert into notifications (tenant_id, category, type, priority, title, message, action_url, data) values ('<t>','marketing','social_posts_ready','medium','Prijscheck: <n> post(s) opnieuw gemaakt','<per post: dag + uur, wat niet meer klopte, wat het nu is>','/admin/marketing/social', jsonb_build_object('kind','price_check'));
