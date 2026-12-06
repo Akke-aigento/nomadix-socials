@@ -28,6 +28,8 @@ Labels (`content_tags`): ma `feature/typografisch/post-kastelling/contrast/lang/
 wo `tips/lijst/remotion-slide/belofte/lang/opslaan/exploit, genre value-stack` · do `feature/reel-schermopname/remotion-reel/statement/lang/delen/explore, genre schermopname`.
 Gebruikte changelog-items: `kas_tellen_2`, `maandrapport_1`, `werkdag_1`. Gebruikt beeld: bar-demovideo (QR-menukaart, mandje, Al besteld aan tafel 4, rekening, gelijk delen, fooi, betaald), beheer-demovideo (dashboard Café De Wissel).
 Muziek: do Bossa Terras (92 BPM, start 0). Reel 7,8 MB.
+In SellQo gezet op 06-12: 4 rijen (ma, wo, do `pending_approval`; di `manual` + `sticker`), recepten ma/di via net.http_get (md5 gecontroleerd), uurcontrole zonder dubbels, melding `social_posts_ready` verstuurd. Caption ma kreeg de doorstuurzin "Wie sluit bij jullie 's avonds de kas? Stuur het naar die persoon."
+Opgemerkt: de reel van 26-11 (allergenenfilter) staat in SellQo op `failed`.
 Nog niet gebruikt (nieuw sinds vorige week): `telling_verbeter_1` (kastelling verbeteren tot de Z), `rapport_pdf_1/2` (alle rapporten als PDF), `csv_xlsx_1` (Excel naast CSV), `kassa_rapport_1` (kassa-omzet in de btw-aangifte), `verkopen_corrigeren_1/2` (enkel witte kassa!), `correctie_voorraad_1`, `voorraad_sluit_1`, `rapport_bron_1`, `zaal_opstelling_kassa_1`, `kassa_zoek_zaal_1`, `kassa_zoom_1`, `drukte_1`, `vandaag_per_spoor`, `open_sinds_1`, `editor_3`, `lever_werkdag_1`; demovideo's `sellqo-online` en `sellqo-online-betalen`.
 
 ## Week van 2026-11-30 (POSTS-2: 4 items)
