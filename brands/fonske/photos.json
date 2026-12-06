@@ -29,7 +29,8 @@
       "faces": "ja",
       "note": "groep binnen, duimen omhoog (zelfde moment als 37aca576)",
       "used": [
-        "2026-11-04 reel-five-things"
+        "2026-11-04 reel-five-things",
+        "2026-12-07 post-vr-photos"
       ]
     },
     {
@@ -117,7 +118,8 @@
       "faces": "nee",
       "note": "zelfde straat in de regen, iets verder",
       "used": [
-        "2026-11-02 carrousel-cover"
+        "2026-11-02 carrousel-cover",
+        "2026-12-07 carrousel-margriet slide 5"
       ]
     },
     {
@@ -139,7 +141,8 @@
       "faces": "ja",
       "note": "groep aan tafel, hand in beeld linksboven (webp)",
       "used": [
-        "2026-11-04 reel-five-things"
+        "2026-11-04 reel-five-things",
+        "2026-12-07 story-zo-poll"
       ],
       "path_jpg": "photos/2026-10-24/31e6b7bd-3de6-426a-a6bd-748c937ed86f.jpg"
     },
@@ -242,6 +245,28 @@
       "note": "still uit crawlvideo cdd717dc op 15,0 s: groep in kappen van achteren op natte kasseien, rood-blauwe jas",
       "used": [
         "2026-11-30 story-do-poll"
+      ]
+    },
+    {
+      "id": "still-cdd717dc-t4-2",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-cdd717dc-t4-2.jpg",
+      "type": "street",
+      "faces": "nee",
+      "note": "still uit crawlvideo cdd717dc op 4,2 s: groep van achteren met paraplu's op een plein in de regen, toren en gevels op de achtergrond",
+      "used": [
+        "2026-12-07 carrousel-margriet cover"
+      ]
+    },
+    {
+      "id": "still-f3f4f5c4-t2-0",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-f3f4f5c4-t2-0.jpg",
+      "type": "street",
+      "faces": "nee",
+      "note": "still uit crawlvideo f3f4f5c4 op 2,0 s: breed straatbeeld bij nacht, zebrapad in de regen, groep klein in de verte (bord VE Immo links)",
+      "used": [
+        "2026-12-07 carrousel-margriet slide 2"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 # The Fonske Crawl Instagram — werkwijze
 
 @the.fonske.crawl · Engels · tenant `95f6685b-3474-42fe-81ad-a5e6ca3d6806` · SellQo-project `9932a7fe-43a1-42de-9c64-168968599600`.
-Site: fonskecrawl.com (repo `Akke-aigento/fonske-crawl-hq`, Lovable-project `377b3ca5-a57f-413e-a53a-dc1889be4b40`).
+Site: fonskecrawl.com (Lovable-project `eda0dc71-728a-4c92-8e8f-b5faf66a61ea` "Fonske Crawl Frontend EU", sinds de EU-verhuis; het oude project `377b3ca5-…` en storage `mrwiqgrxsyphbxiahule` bestaan niet meer, vastgesteld 06-12-2026).
 Brand bible: claude.ai-project "Nomadix Socials", `claude/brand-fonske.md` (volgt na de crawl van 24 okt).
 
 ## Wat waar staat
@@ -47,8 +47,8 @@ Volg `shared/VARIATIE.md` (beslissing Akke, 16 okt 2026): elke post uniek, per w
 
 ## Foto's van de crawl (bron: Crawl Log op fonskecrawl.com)
 
-- Waar: Lovable-project `377b3ca5-a57f-413e-a53a-dc1889be4b40` (eigen Supabase), tabellen `crawl_nights` (night_date, title, crawlers, published, cover_photo_id) en `crawl_photos` (path, thumb_path, width, height, sort); publieke bucket `crawl-photos`.
-  URL: `https://mrwiqgrxsyphbxiahule.supabase.co/storage/v1/object/public/crawl-photos/<path>`.
+- Waar: Lovable-project `eda0dc71-728a-4c92-8e8f-b5faf66a61ea` (eigen Supabase), tabellen `crawl_nights` (night_date, title, crawlers, published, cover_photo_id) en `crawl_photos` (path, thumb_path, width, height, sort); publieke bucket `crawl-photos`.
+  URL: `https://axppwzswamtlltuzqkio.supabase.co/storage/v1/object/public/crawl-photos/<path>`.
 - **Enkel avonden met `published = true`.** Die heeft Akke of een gids via de beheerlogin gekozen. Nooit iets uit niet-gepubliceerde avonden.
 - Voorwaarden van de site: foto's mogen op site en socials; wie niet op de foto wil, zegt het aan de gids. Daarbovenop onze regels: geen close-up van één persoon die er dronken of ongemakkelijk uitziet, niemand die overgeeft of op de grond ligt, geen beelden van mensen buiten de groep in close-up, geen herkenbare nummerplaten of schermen.
 - Catalogus `photos.json` (zoals `media.json` bij VanXcel): per foto `id` (= crawl_photos.id), `night`, `path`, `type`, `faces` (ja/nee), `note`, `used`. Types: `group` (groep aan de Totem), `shot` (shotmoment), `street` (onderweg, Leuven bij nacht), `bar` (sfeer binnen), `finale` (Oude Markt), `host` (de gids), `detail` (glazen, polsbandjes, handen, tickets). Claude kijkt elke nieuwe foto zelf na en vult de catalogus aan; twijfel = niet opnemen.
@@ -58,8 +58,8 @@ Volg `shared/VARIATIE.md` (beslissing Akke, 16 okt 2026): elke post uniek, per w
 
 Sinds 25 okt 2026 (FONSKE-MEDIA-1) uploaden Akke en Nastya in /beheer → tab "Content · private" video's en extra foto's die **nooit op de site komen**, enkel om posts en reels mee te maken. Dit is de bron voor reels met echte beelden.
 
-- Query (Lovable-project `377b3ca5-a57f-413e-a53a-dc1889be4b40`): `select id, night_date, kind, path, mime, size_bytes, note, used_at, created_at from crawl_media order by created_at desc;`
-- URL: `https://mrwiqgrxsyphbxiahule.supabase.co/storage/v1/object/public/crawl-media/<path>` (exacte URL, niet linken of publiek tonen).
+- Query (Lovable-project `eda0dc71-728a-4c92-8e8f-b5faf66a61ea`): `select id, night_date, kind, path, mime, size_bytes, note, used_at, created_at from crawl_media order by created_at desc;`
+- URL: `https://axppwzswamtlltuzqkio.supabase.co/storage/v1/object/public/crawl-media/<path>` (exacte URL, niet linken of publiek tonen).
 - `note` = wat Akke erbij zette (bv. "shots aan bar 2"); `night_date` = welke crawl. Bekijk elk bestand zelf (video: een paar frames met ffmpeg) en pas dezelfde regels toe als bij de foto's (geen dronken close-ups, niemand op de grond, niemand buiten de groep in close-up). Twijfel = niet gebruiken.
 - Reels uit video: knippen tot 7–15 s op de beat, 1080x1920, H.264, max 9,5 MB (ffmpeg `-preset veryfast`), stille versie voor eigen muziek; tekst in beeld enkel in de huisstijl. Per week max 1 reel.
 - Muziek (sinds 28 okt): nummer uit `music/` volgens `shared/MUZIEK.md`. Bij video: `ffmpeg … -ss <best_start> -i music/<file> -map 0:v -map 1:a -shortest` met fade-out, naast de stille versie. In SellQo `video_url` = muziekversie, `music_hint.track` ingevuld, status zoals een post (gekoppeld = `pending_approval`). Zonder passend nummer: `manual` + `music`.
@@ -81,7 +81,7 @@ Regel: per week hoogstens de helft van de beelden met mensen in close-up; afwiss
 
 ### Bereikbaarheid
 
-De sandbox moet `mrwiqgrxsyphbxiahule.supabase.co` mogen bereiken (claude.ai → Settings → Capabilities → toegelaten domeinen). Lukt dat niet: catalogus wel bijwerken (de query werkt via de Lovable-connector), beelden niet downloaden, die week getekend werken en het melden.
+De sandbox moet `axppwzswamtlltuzqkio.supabase.co` mogen bereiken (claude.ai → Settings → Capabilities → toegelaten domeinen). Lukt dat niet: catalogus wel bijwerken (de query werkt via de Lovable-connector), beelden niet downloaden, die week getekend werken en het melden.
 
 ## Ritme (dagen; uren volgens `shared/POSTTIJDEN.md`, venster Fonske)
 
@@ -100,7 +100,7 @@ De sandbox moet `mrwiqgrxsyphbxiahule.supabase.co` mogen bereiken (claude.ai →
 
 1. Lees `log.md`, `photos.json` en deze README. Geen onderwerp of foto herhalen.
 2. SellQo (query_database, project `9932a7fe-43a1-42de-9c64-168968599600`): komende crawls (query bij "Feiten"), Instagram-koppeling (`social_connections`), bestaande `social_posts` van de tenant.
-3. Fonske-site (query_database, project `377b3ca5-a57f-413e-a53a-dc1889be4b40`): `select n.id, n.night_date, n.title, n.crawlers, p.id photo_id, p.path, p.width, p.height from crawl_nights n join crawl_photos p on p.night_id=n.id where n.published order by n.night_date desc, p.sort;` Nieuwe foto's downloaden (zie Bereikbaarheid), bekijken, in `photos.json` zetten.
+3. Fonske-site (query_database, project `eda0dc71-728a-4c92-8e8f-b5faf66a61ea`): `select n.id, n.night_date, n.title, n.crawlers, p.id photo_id, p.path, p.width, p.height from crawl_nights n join crawl_photos p on p.night_id=n.id where n.published order by n.night_date desc, p.sort;` Nieuwe foto's downloaden (zie Bereikbaarheid), bekijken, in `photos.json` zetten.
 4. HTML in `weeks/<maandag>/` naar de templates; `shared/VARIATIE.md` volgen, uren uit `shared/POSTTIJDEN.md` (controlequery vóór de insert). Render (`shared/render.mjs`), elk beeld bekijken, recepten (`shared/recipe.mjs`).
 5. Publiceer naar `published/<maandag>/`, push, raw-URL's 200.
 6. SellQo `social_posts` (tenant `95f6685b-3474-42fe-81ad-a5e6ca3d6806`): niet gekoppeld → alles `manual` (`sticker` of `other`); gekoppeld → posts `pending_approval`, stickerstories `manual`. `source` `content_task`, `language` `en`, `image_recipes`. Nooit `approved`/`posted`, geen bestaande rijen wijzigen.

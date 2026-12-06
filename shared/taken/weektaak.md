@@ -122,8 +122,8 @@ Lukt een stap niet, meld dat en stop, en zet niets half in SellQo. Dat geldt voo
   - wat erbij zit enkel van de site;
   - geen cafénamen, geen deelnemersaantallen, geen reviews, geen "sold out".
 - **Crawlfoto's en -video:**
-  - query_database op project `377b3ca5-a57f-413e-a53a-dc1889be4b40`, enkel avonden met `crawl_nights.published = true`, met de query uit de README;
-  - download via `https://mrwiqgrxsyphbxiahule.supabase.co/storage/v1/object/public/crawl-photos/<path>`;
+  - query_database op project `eda0dc71-728a-4c92-8e8f-b5faf66a61ea`, enkel avonden met `crawl_nights.published = true`, met de query uit de README;
+  - download via `https://axppwzswamtlltuzqkio.supabase.co/storage/v1/object/public/crawl-photos/<path>`;
   - bekijk elke foto zelf en zet ze in `photos.json` volgens de README (twijfel = niet opnemen).
   - Lukt het downloaden niet: meld dat. Akke moet dan het domein toelaten in de netwerkinstellingen van de cloudomgeving.
 - **Planning:** +1 item in een crawlweek; een gepubliceerde avond zonder recap krijgt een recap-carrousel. Getekende scènes enkel als aanvulling.
