@@ -1,0 +1,71 @@
+{
+ "brand": "sellqo",
+ "hook": "Ze bestellen zelf.\nZe betalen zelf.",
+ "transition": "cut",
+ "captionStyle": "bar",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-07/clips/bar-tafel.mp4",
+   "from": 6.0,
+   "dur": 1.5,
+   "caption": "Ze scannen de QR-code."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-07/clips/bar-tafel.mp4",
+   "from": 13.0,
+   "dur": 1.5,
+   "caption": "Eén mandje per tafel."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-07/clips/bar-tafel.mp4",
+   "from": 15.1,
+   "dur": 2.2,
+   "caption": "Eén tik: doorgegeven aan de bediening."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-07/clips/bar-tafel.mp4",
+   "from": 24.6,
+   "dur": 1.9,
+   "caption": "Nog een rondje? Gewoon opnieuw bestellen."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-07/clips/bar-tafel.mp4",
+   "from": 31.2,
+   "dur": 2.2,
+   "caption": "Alles staat op de rekening van de tafel."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-07/clips/bar-tafel.mp4",
+   "from": 36.6,
+   "dur": 2.6,
+   "caption": "Op het einde delen ze gelijk."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-07/clips/bar-tafel.mp4",
+   "from": 41.2,
+   "dur": 2.6,
+   "caption": "Fooi erbij? Eén tik."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-07/clips/bar-tafel.mp4",
+   "from": 49.1,
+   "dur": 2.3,
+   "caption": "Betaald. De bediening ziet het meteen."
+  },
+  {
+   "type": "end",
+   "dur": 3.0,
+   "title": "Bestellen en betalen\naan tafel.",
+   "sub": "Gefilmd in onze demowinkel Café De Wissel. Bekijk de demo op sellqo.app/horeca.",
+   "cta": "Link in bio"
+  }
+ ]
+}

@@ -2,6 +2,34 @@
 
 Wat er gepost is, per week (maandag). Lees dit vóór je een nieuwe week maakt: geen onderwerp, scène of changelog-item herhalen.
 
+## Week van 2026-12-07 (POSTS-2: 4 items)
+
+Gemaakt op 06-12 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: post, carrousel en reel (met bibliotheeknummer) `pending_approval`; poll-story `manual` + `sticker`.
+Bron voor claims: sellqo-repo (main 308216a): changelog 2026.17cw `kas_tellen_2`, `maandrapport_1`, 2026.17cv `werkdag_1`; landing `sector.horeca.video_desc_bar`, `video_desc_beheer`. Live `pricing_plans` gelezen; geen prijzen gebruikt.
+**Echt beeld:** de officiële demovideo's op sellqo.app/horeca (`sellqo.be/assets/demo/sellqo-bar.mp4`, bijgesneden tot de gsm, zonder ingebrande ondertitels: `weeks/2026-12-07/clips/bar-tafel.mp4`; `sellqo-beheer.mp4`, frame van het dashboard van Café De Wissel: `img/beheer-dashboard.jpg`). De post is een nagebouwde telling (staat in beeld). Geen nieuw materiaal van Akke in de mediabibliotheek (map `social` = kopieën van vorige posts, map `ai` = AI-beelden, niet gebruikt).
+Meetdata 14 d: bereik 2–12 per item, scores 0–50 (1 like). Geen signalen van Akke. Toegepast uit `lessen.md`: tips-carrousel met cta `opslaan` op wo-avond (`exploit`), reel en carrousel 's avonds.
+Onafhankelijke review (subagent, zonder maakgeschiedenis): A 9, B 9, C 10, D 11. Verwerkt: A "De telling en de envelop komen op je Z" → "De telling komt op je Z" (envelop is een aparte instelling) + doorstuurzin in de caption; B kicker gelijk met de carrousel ("Einde van de maand"); C slide 4 "Betalingen en fooien", slide 6 concreet ("Later een bon verbeterd?"), slide 7 genderneutraal; D overgangen `cut` i.p.v. `slide` (geen halve frames meer). Niet verwerkt: echte opname van het telscherm en van het maandrapport (geen kassa-/beheertoegang vanuit de taak), contrast witte subtekst op koraal (gedeelde Slide.tsx), ondertitels woord per woord (gedeelde Reel.tsx).
+Score na verwerking (eigen herbeoordeling): A 9 (echt beeld 0), B 10, C 10, D 11.
+
+| Dag + uur | Wat | Pijler | Idee | Structuur / format | Hook | Score | Bron |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ma 07/12 22:50 **(test)** — na sluiting, het moment dat de kas geteld wordt; nog nooit geprobeerd | post | Feature | Kas tellen per biljet en munt, de kassa telt op; envelop; standaard uit | typografisch + ui-scene / post-kastelling (nieuw) | contrast ("Jij telt de briefjes. De kassa telt op.") | 9/12 | changelog `kas_tellen_2` |
+| di 08/12 12:35 — lunch, drukste moment voor een sticker | story + poll | Samen | "Wat krijgt je boekhouder elke maand van jou?" (Een doos bonnetjes / Een bestand), teaser voor wo | poll / story-poll-foto (licht) | vraag | 10/12 | geen claim; frame beheer-demovideo |
+| wo 09/12 20:40 — na sluiting, administratietijd (bewaren) | carrousel (7) | Ondernemerstips | Maandrapport voor je boekhouder: waar, wat erin staat, werkdag tot 06:00, rekent opnieuw, "vraag je boekhouder" | **Value-Stack** / Remotion statement + split + list + cta | belofte ("Je boekhouder vraagt je cijfers. Eén download.") | 10/12 | changelog `maandrapport_1`, `werkdag_1` |
+| do 10/12 20:55 — sterkste slot (avond) | reel (19,8 s, Bossa Terras) | Feature | Gasten bestellen zelf via QR, één mandje, rekening loopt mee, op het einde betalen ze met hun gsm (gelijk delen, fooi), bediening ziet het | reel-schermopname (demovideo bar) | statement ("Ze bestellen zelf. Ze betalen zelf.") | 11/12 | landing `sector.horeca.video_desc_bar`; demovideo Café De Wissel |
+
+De drie vragen:
+- **ma post** — doorsturen naar wie bij jou 's avonds de kas sluit ("zet dit aan"). Hook: "Jij telt de briefjes. De kassa telt op." Eén idee: de kassa telt je kas op.
+- **di story** — geen doorstuur-item maar een reactie: elke uitbater levert iets aan zijn boekhouder. Hook: de vraag. Eén idee: hoe lever jij je cijfers aan?
+- **wo carrousel** — naar je boekhouder of wie de cijfers doorgeeft ("kan jij hiermee?"). Hook: "Je boekhouder vraagt je cijfers. Eén download." Eén idee: het maandrapport.
+- **do reel** — een uitbater naar zijn vennoot, of iemand naar een café waar je aan de toog moet aanschuiven om af te rekenen. Hook: "Ze bestellen zelf. Ze betalen zelf." Eén idee: bestellen en betalen aan tafel.
+
+Labels (`content_tags`): ma `feature/typografisch/post-kastelling/contrast/lang/link/test(tijd)` · di `samen/poll/story-poll-foto/vraag/kort/reageren/explore` ·
+wo `tips/lijst/remotion-slide/belofte/lang/opslaan/exploit, genre value-stack` · do `feature/reel-schermopname/remotion-reel/statement/lang/delen/explore, genre schermopname`.
+Gebruikte changelog-items: `kas_tellen_2`, `maandrapport_1`, `werkdag_1`. Gebruikt beeld: bar-demovideo (QR-menukaart, mandje, Al besteld aan tafel 4, rekening, gelijk delen, fooi, betaald), beheer-demovideo (dashboard Café De Wissel).
+Muziek: do Bossa Terras (92 BPM, start 0). Reel 7,8 MB.
+Nog niet gebruikt (nieuw sinds vorige week): `telling_verbeter_1` (kastelling verbeteren tot de Z), `rapport_pdf_1/2` (alle rapporten als PDF), `csv_xlsx_1` (Excel naast CSV), `kassa_rapport_1` (kassa-omzet in de btw-aangifte), `verkopen_corrigeren_1/2` (enkel witte kassa!), `correctie_voorraad_1`, `voorraad_sluit_1`, `rapport_bron_1`, `zaal_opstelling_kassa_1`, `kassa_zoek_zaal_1`, `kassa_zoom_1`, `drukte_1`, `vandaag_per_spoor`, `open_sinds_1`, `editor_3`, `lever_werkdag_1`; demovideo's `sellqo-online` en `sellqo-online-betalen`.
+
 ## Week van 2026-11-30 (POSTS-2: 4 items)
 
 Gemaakt op 29-11 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: post, carrousel en reel (met bibliotheeknummer) `pending_approval`; poll-story `manual` + `sticker`.
