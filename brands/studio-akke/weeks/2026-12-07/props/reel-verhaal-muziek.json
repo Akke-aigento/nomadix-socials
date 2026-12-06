@@ -1,0 +1,37 @@
+{
+ "brand": "studio-akke",
+ "hook": "Heeft je zaak een verhaal?",
+ "transition": "slide",
+ "captionStyle": "pop",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/studio-akke/weeks/2026-12-07/clips/loveke-home.mp4",
+   "from": 0,
+   "dur": 3.7,
+   "caption": "Loveke: streetwear met een verhaal"
+  },
+  {
+   "type": "clip",
+   "src": "brands/studio-akke/weeks/2026-12-07/clips/loveke-verhaal.mp4",
+   "from": 0.4,
+   "dur": 3.7,
+   "caption": "Dat verhaal krijgt een eigen pagina"
+  },
+  {
+   "type": "clip",
+   "src": "brands/studio-akke/weeks/2026-12-07/clips/loveke-strip.mp4",
+   "from": 0.4,
+   "dur": 4.9,
+   "caption": "en een strip in twee delen"
+  },
+  {
+   "type": "end",
+   "dur": 3.0,
+   "title": "Vertel je verhaal\nop je site.",
+   "sub": "Zoals op loveke.be, een webshop van Studio Akke.",
+   "cta": "studioakke.com"
+  }
+ ],
+ "music": "brands/studio-akke/music/synthwave-nachtcode.mp3"
+}
