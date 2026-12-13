@@ -1,0 +1,51 @@
+{
+ "brand": "fonske",
+ "hook": "Storm warning.\nWe went anyway.",
+ "transition": "cut",
+ "captionStyle": "pop",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-12-14/reel/src/c607e920.mp4",
+   "from": 5.8,
+   "dur": 2.14,
+   "caption": "The umbrella optimist."
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-12-14/reel/src/c607e920.mp4",
+   "from": 2.7,
+   "dur": 2.14,
+   "caption": "The cheerleader."
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-12-14/reel/src/c607e920.mp4",
+   "from": 13.4,
+   "dur": 2.14,
+   "caption": "Hood up. Full speed."
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-12-14/reel/src/c607e920.mp4",
+   "from": 21.8,
+   "dur": 2.14,
+   "speed": 0.56,
+   "caption": "Unbothered."
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-12-14/reel/src/f3f4f5c4.mp4",
+   "from": 8.0,
+   "dur": 2.14,
+   "caption": "Next bar: that way."
+  },
+  {
+   "type": "end",
+   "dur": 2.0,
+   "title": "Which one\nare you?",
+   "sub": "Tag them.",
+   "cta": "Rain or not, we walk"
+  }
+ ]
+}

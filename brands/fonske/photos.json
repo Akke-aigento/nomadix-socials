@@ -1,5 +1,5 @@
 {
-  "source": "Crawl Log (fonskecrawl.com), Lovable-project 377b3ca5-a57f-413e-a53a-dc1889be4b40, bucket crawl-photos; enkel crawl_nights.published = true",
+  "source": "Crawl Log (fonskecrawl.com), Lovable-project eda0dc71-728a-4c92-8e8f-b5faf66a61ea, bucket crawl-photos; enkel crawl_nights.published = true",
   "types": [
     "group",
     "shot",
@@ -60,7 +60,8 @@
       "note": "hele groep staand binnen, gids wijst omhoog",
       "used": [
         "2026-10-26 recap",
-        "2026-11-25 story-last-day"
+        "2026-11-25 story-last-day",
+        "2026-12-14 carrousel-bachelor slide 6"
       ]
     },
     {
@@ -107,7 +108,8 @@
       "note": "regen, paraplu's, Leuven bij nacht met toren, groep van achteren",
       "used": [
         "2026-10-26 recap",
-        "2026-11-30 carrousel-landmarks cover"
+        "2026-11-30 carrousel-landmarks cover",
+        "2026-12-14 carrousel-bachelor slide 3"
       ]
     },
     {
@@ -267,6 +269,50 @@
       "note": "still uit crawlvideo f3f4f5c4 op 2,0 s: breed straatbeeld bij nacht, zebrapad in de regen, groep klein in de verte (bord VE Immo links)",
       "used": [
         "2026-12-07 carrousel-margriet slide 2"
+      ]
+    },
+    {
+      "id": "still-3e8a2ecd-t10-6",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-3e8a2ecd-t10-6.jpg",
+      "type": "group",
+      "faces": "ja",
+      "note": "still uit crawlvideo 3e8a2ecd op 10,6 s: drie mensen lachend aan het raam (spin-decoratie), glazen onderaan; scherpe gezichten",
+      "used": [
+        "2026-12-14 carrousel-bachelor cover"
+      ]
+    },
+    {
+      "id": "still-c607e920-t3-6",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-c607e920-t3-6.jpg",
+      "type": "street",
+      "faces": "ja",
+      "note": "still uit crawlvideo c607e920 op 3,6 s: jongen met arm omhoog komt lachend uit een cafédeur in de regen",
+      "used": [
+        "2026-12-14 carrousel-bachelor slide 4"
+      ]
+    },
+    {
+      "id": "still-3e7b98d1-t9-2",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-3e7b98d1-t9-2.jpg",
+      "type": "bar",
+      "faces": "ja",
+      "note": "still uit crawlvideo 3e7b98d1 op 9,2 s: twee jongens aan een tafel, lachend, pintjes onderaan (crop bovenaan)",
+      "used": [
+        "2026-12-14 post-vr-firstnight"
+      ]
+    },
+    {
+      "id": "still-f3f4f5c4-t16-0",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-f3f4f5c4-t16-0.jpg",
+      "type": "street",
+      "faces": "nee",
+      "note": "still uit crawlvideo f3f4f5c4 op 16,0 s: plein met zebrapad in de regen, lichtjes, kleine figuren veraf",
+      "used": [
+        "2026-12-14 story-za-quiz"
       ]
     }
   ]
