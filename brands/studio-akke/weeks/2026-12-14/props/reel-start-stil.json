@@ -1,0 +1,30 @@
+{
+ "brand": "studio-akke",
+ "hook": "Start je in 2027 een zaak?",
+ "transition": "slide",
+ "captionStyle": "pop",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/studio-akke/weeks/2026-12-14/clips/prijs-a.mp4",
+   "from": 0,
+   "dur": 4.8,
+   "caption": "Je eerste site: één pagina, €895 excl. btw"
+  },
+  {
+   "type": "clip",
+   "src": "brands/studio-akke/weeks/2026-12-14/clips/proc.mp4",
+   "from": 0,
+   "dur": 3.4,
+   "speed": 0.75,
+   "caption": "Formulier, preview, revisie, live"
+  },
+  {
+   "type": "end",
+   "dur": 3.4,
+   "title": "Live in 5 tot 7\nwerkdagen.",
+   "sub": "Zodra je logo, teksten en foto's binnen zijn. Landing Page, €895 excl. btw.",
+   "cta": "studioakke.com/prijzen"
+  }
+ ]
+}
