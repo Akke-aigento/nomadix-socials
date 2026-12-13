@@ -2,6 +2,35 @@
 
 Wat er gepost is, per week (maandag). Lees dit vóór je een nieuwe week maakt: geen onderwerp, scène of changelog-item herhalen.
 
+## Week van 2026-12-14 (POSTS-2: 4 items)
+
+Gemaakt op 13-12 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: post, carrousel en reel (met bibliotheeknummer) `pending_approval`; poll-story `manual` + `sticker`.
+Bron voor claims: sellqo-repo (main 5da91df): changelog 2026.17dp `kassa_winkel_geen_bon`, `inkoop_prijscontrole`, `inkoop_7_slepen_foto`; landing `sector.horeca.video_desc_online`, `sector.horeca.f_pay_text` ("SellQo rekent geen kosten per bestelling, enkel je betaalprovider bij online betalen"), `sector.horeca.meta_desc` ("Vast maandbedrag, geen commissie"). Live `pricing_plans` gelezen; geen prijzen gebruikt.
+**Echt beeld:** de bestel-demovideo `sellqo.be/assets/demo/sellqo-online.mp4` (nog niet gebruikt; bijgesneden tot de gsm op 1080×1920, `weeks/2026-12-14/clips/online-afhalen.mp4`), de keukenbon uit `sellqo-kassa.mp4` (`img/keukenbon.jpg`) en de drankenkaart uit `sellqo-online-betalen.mp4` (`img/fiamma-dranken.jpg`). De carrousel is een rekenvoorbeeld met eigen getallen (staat in beeld); slide 6 is een nagebouwde controlelijst. Geen nieuw materiaal van Akke in de mediabibliotheek (map `social` = kopieën van vorige posts, `ai` niet gebruikt).
+Meetdata 21 d: bereik 2–12, scores 0–50. Geen signalen van Akke behalve goedkeuringen. Toegepast uit `lessen.md`: geen `lijst`-carrousel meer (scoorde 0) maar een rekenvoorbeeld met hook `cijfer` (best scorende hook), tips + `opslaan` op wo-avond (`exploit`), reel en carrousel 's avonds (20u-slot), feature anders gebracht (voor-na, cijfer).
+Onafhankelijke review (subagent, zonder maakgeschiedenis): A **8 (afgekeurd)**, B 10, C 11, D 10. Verwerkt: A opnieuw gemaakt als voor-na (rekening met cadeaupakket links, echte keukenbon rechts, "Geen cadeaupakket.") met ondubbelzinnige hook "Cadeaupakket aan de toog? Je keuken hoeft daar geen bon van."; B uitsnede vanaf "Dranken" en subregel "Water: € 3,00. Woensdag: …"; C slide 1 "Eén fles. Reken mee.", slide 7 subtekst navy; D gsm groter in beeld (760 px breed), hook op twee regels. Niet verwerkt: echte screenshot van Bestellen › Posten en van de controlelijst (geen beheertoegang vanuit de taak), ondertitels per zin i.p.v. woord per woord en onder de gsm (gedeelde Reel.tsx).
+Score na verwerking (eigen herbeoordeling): A 10, B 10, C 11, D 11.
+
+| Dag + uur | Wat | Pijler | Idee | Structuur / format | Hook | Score | Bron |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ma 14/12 14:40 **(test)** — horecadal op maandag, nog nooit geprobeerd; horeca-onderwerp | post | Feature | Cadeaupakket/merch aan de toog: zelfde rekening, nooit op een keuken- of barbon (Bestellen › Posten › Geen bon) | voor-na / post-geen-bon (nieuw) | contrast | 10/12 | changelog `kassa_winkel_geen_bon`; keukenbon demovideo |
+| di 15/12 12:25 — lunch, drukste moment voor een sticker | story + poll | Samen | "Wanneer merk jij dat je inkoop duurder werd?" (Op de factuur / Pas aan mijn marge), teaser voor wo | poll / story-poll-foto (donker) | vraag | 10/12 | geen claim; drankenkaart demowinkel Pizzeria Fiamma |
+| wo 16/12 20:35 — na sluiting, administratietijd (bewaren) | carrousel (7) | Ondernemerstips | Leverancier +10 %, verkoopprijs gelijk: marge 60 → 56 %, € 0,12/fles = € 120/1.000, zelfde marge = ÷ 0,40 = € 3,30; SellQo-slide prijscontrole bij inlezen factuur | **Problem-Proof** / HTML-genre "leveranciersfactuur" (wo-factuur, nieuw) | cijfer ("Je leverancier: +10 %. Jouw prijs: dezelfde.") | 11/12 | changelog `inkoop_prijscontrole`, `inkoop_7_slepen_foto` |
+| do 17/12 20:50 — sterkste slot (avond, 20u) | reel (18,3 s, Kassa Percussie) | Feature | Afhaalbestelling op je eigen bestelsite: kaart met allergenen, formaat/extra's, mandje € 23,00, afhaaluur kiezen, betalen bij afhalen, commissie € 0,00 | reel-schermopname (bestel-demovideo) | cijfer ("€ 23 besteld. € 0 commissie.") | 11/12 | landing `sector.horeca.video_desc_online`, `f_pay_text`, `meta_desc`; demovideo Pizzeria Fiamma |
+
+De drie vragen:
+- **ma post** — doorsturen naar wie bij jullie de cadeaupakketten of merch verkoopt, of naar de kok die zich ergert aan bonnen voor T-shirts. Hook: "Cadeaupakket aan de toog? Je keuken hoeft daar geen bon van." Eén idee: merch op de rekening zonder keukenbon.
+- **di story** — geen doorstuur-item maar een reactie: elke uitbater krijgt prijsverhogingen. Hook: de vraag. Eén idee: wanneer merk jij het?
+- **wo carrousel** — naar wie de facturen inleest of de vennoot die de prijzen zet ("dit kost ons dus …"). Hook: "Je leverancier: +10 %. Jouw prijs: dezelfde." Eén idee: wat een stille prijsstijging je marge kost.
+- **do reel** — naar een bevriende pizzeria/frituur die met de feestdagen afhaalbestellingen aan de telefoon noteert of via een platform met commissie werkt. Hook: "€ 23 besteld. € 0 commissie." Eén idee: je eigen bestelsite, zonder commissie.
+
+Labels (`content_tags`): ma `feature/voor-na/post-geen-bon/contrast/middel/delen/test(tijd)` · di `samen/poll/story-poll-foto/vraag/kort/reageren/explore` ·
+wo `tips/rekenvoorbeeld/wo-factuur/cijfer/lang/opslaan/exploit, genre problem-proof` · do `feature/reel-schermopname/remotion-reel/cijfer/lang/delen/explore, genre schermopname`.
+Gebruikte changelog-items: `kassa_winkel_geen_bon`, `inkoop_prijscontrole`, `inkoop_7_slepen_foto`. Gebruikt beeld: bestel-demovideo (website, menukaart, Margherita groot + extra mozzarella, mandje € 23,00, afhaaluur, betalen bij afhalen, bedankt/afhalen 18:30), keukenbon tafel B2 (kassa-demovideo), drankenkaart (betalen-demovideo).
+Muziek: do Kassa Percussie (112 BPM, scènes 4 tellen = 2,143 s, start 0). Reel 6,8 MB.
+In SellQo gezet op 13-12: 4 rijen (ma, wo, do `pending_approval`; di `manual` + `sticker`), recepten ma/di via net.http_get (md5 gecontroleerd), uurcontrole zonder dubbels, melding `social_posts_ready` verstuurd.
+Nog niet gebruikt (nieuw sinds vorige week): `kassa_vertrek_overnemen` (kassa overnemen bij shiftwissel), `kassa_vertrek_laatste`, `kassa_vertrek_auto_z`, `kassa_waterdicht_*`, `kassa_loon_cash`, `kassa_standaardmaat`, `bereiding_details` (ⓘ aan de toog), `kaart_dupliceren_verwijderen`, `voorraadlijst_horeca`, `modifier_voorraad`, `ebay_1`, `kassa_winkel_start`/`kassa_winkel_scan` (kassa voor winkels), `kassa_zaken_kiezen`, `fact_1` (bankregels verklaard), `afpunt_1_*`, `maandrapport_2`, `pdf_zoom_1`, `spoor_bestellingen_per_soort`, `connect_bedrijf_keuze`; demovideo `sellqo-online-betalen` (enkel één frame gebruikt).
+
 ## Week van 2026-12-07 (POSTS-2: 4 items)
 
 Gemaakt op 06-12 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: post, carrousel en reel (met bibliotheeknummer) `pending_approval`; poll-story `manual` + `sticker`.
