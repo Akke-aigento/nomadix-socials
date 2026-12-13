@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="nx-size" content="1080x1920">
+<title>Guess the country quiz</title>
+<link rel="stylesheet" href="../../brand.css">
+<!-- photo-quiz-story (nieuw 13-12-2026): echte foto + één vraag; Akke plakt de quiz-sticker onderaan (Croatia / Turkey / Tajikistan, juist = Tajikistan).
+     Foto: vx-2022-06-30-tajikistan-1051 (dag 90, Sughd, Tadzjikistan). Land NIET in beeld (spoiler). Tekst boven 250 px, onder 340 px vrij. Sticker-zone y ≈ 1380–1570. -->
+<style>
+  .top { position:absolute; left:var(--pad); right:var(--pad); top:270px; }
+  .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(10,10,10,.7) 0%, rgba(10,10,10,.4) 20%, rgba(10,10,10,0) 32%, rgba(10,10,10,0) 68%, rgba(10,10,10,.35) 100%); }
+</style>
+</head>
+<body>
+  <img class="photo" src="../../media/vx-2022-06-30-tajikistan-1051.jpg" alt="" style="object-position:50% 50%">
+  <div class="shade"></div>
+  <div class="top">
+    <div class="stamp" style="font-size:30px"><span class="dot"></span><span data-slot="kicker" data-label="Bovenregel" data-max="28">Day 90 · Quiz</span></div>
+    <h1 class="display" style="font-size:124px; margin-top:22px" data-slot="titel" data-label="Titel" data-max="20">Guess <span class="amber">the country.</span></h1>
+    <p class="lead" style="font-size:42px; margin-top:14px" data-slot="vraag" data-label="Vraag" data-max="60">Six months on the road. Where was this swim?</p>
+  </div>
+</body>
+</html>

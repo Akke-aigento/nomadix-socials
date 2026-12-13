@@ -1,0 +1,114 @@
+{
+ "brand": "vanxcel",
+ "hook": "Same view for six months.",
+ "transition": "cut",
+ "music": "brands/vanxcel/music/folk-steppe-strings.mp3",
+ "scenes": [
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-04-09-greece-0078.jpg",
+   "dur": 1.2,
+   "move": "in",
+   "caption": "Day 8. Greece."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-04-14-turkey-0129.jpg",
+   "dur": 1.2,
+   "move": "up",
+   "caption": "Day 13. Turkey."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-04-21-turkey-0201.jpg",
+   "dur": 1.2,
+   "move": "in",
+   "caption": "Day 20. Still Turkey."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-05-11-georgia-0327.jpg",
+   "dur": 1.2,
+   "move": "left",
+   "caption": "Day 40. Georgia."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-05-12-georgia-0335.jpg",
+   "dur": 1.2,
+   "move": "in",
+   "caption": "Day 41. Sheep first."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-05-21-azerbaijan-0466.jpg",
+   "dur": 1.2,
+   "move": "up",
+   "caption": "Day 50. Azerbaijan."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-05-27-kazakhstan-0543.jpg",
+   "dur": 1.2,
+   "move": "in",
+   "caption": "Day 56. Kazakhstan."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-06-12-kazakhstan-0720.jpg",
+   "dur": 1.2,
+   "move": "right",
+   "caption": "Day 72. Gravel."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-06-21-kyrgyzstan-0882.jpg",
+   "dur": 1.2,
+   "move": "in",
+   "caption": "Day 81. Kyrgyzstan."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-06-23-kyrgyzstan-0932.jpg",
+   "dur": 1.2,
+   "move": "up",
+   "caption": "Day 83. Red hills."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-06-26-kyrgyzstan-0988.jpg",
+   "dur": 1.2,
+   "move": "in",
+   "caption": "Day 86. Naryn."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-06-26-kyrgyzstan-1011.jpg",
+   "dur": 1.2,
+   "move": "left",
+   "caption": "Day 86. The gorge."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/media/vx-2022-08-02-bulgaria-1219.jpg",
+   "dur": 1.2,
+   "move": "in",
+   "caption": "Day 123. Bulgaria."
+  },
+  {
+   "type": "image",
+   "src": "brands/vanxcel/weeks/2026-12-14/slovenia-1236-logo-blurred.jpg",
+   "dur": 1.2,
+   "move": "in",
+   "caption": "Day 126. Last tunnel."
+  },
+  {
+   "type": "end",
+   "dur": 3.0,
+   "title": "Same bonnet.\n17 countries.",
+   "sub": "Sandy, a 1984 Land Cruiser. Six months.",
+   "cta": "vanxcel.com"
+  }
+ ],
+ "captionStyle": "bar"
+}
