@@ -1,0 +1,23 @@
+/* Carrousel wo 16/12 · genre "leveranciersfactuur": papier op diep navy, cijfers tabulair. Rekenvoorbeeld, excl. btw. */
+body { background: var(--deep); color:#fff; }
+.k { position:absolute; top:84px; left:80px; }
+.pg { position:absolute; top:84px; right:80px; font-family:"Poppins",sans-serif; font-weight:600; font-size:26px; color:var(--mute); }
+.T { position:absolute; left:80px; right:80px; font-family:"Poppins",sans-serif; font-weight:800; letter-spacing:-.02em; line-height:1.03; }
+.T .m { color:var(--coral); }
+.paper { position:absolute; left:110px; right:110px; background:#FFFDF9; color:var(--navy); border-radius:10px; padding:44px 54px 40px;
+  box-shadow:0 40px 80px rgba(0,0,0,.45); font-variant-numeric: tabular-nums; }
+.paper.tl { transform:rotate(-1.6deg); } .paper.tr { transform:rotate(1.4deg); }
+.paper:after { content:""; position:absolute; left:0; right:0; bottom:-18px; height:18px;
+  background: linear-gradient(135deg,#FFFDF9 33%,transparent 33%) 0 0/36px 18px, linear-gradient(-135deg,#FFFDF9 33%,transparent 33%) 0 0/36px 18px; }
+.ph { font-family:"Poppins",sans-serif; font-weight:700; font-size:30px; letter-spacing:.06em; text-transform:uppercase; color:var(--mute); display:flex; justify-content:space-between; }
+.ln { display:flex; justify-content:space-between; align-items:baseline; padding:20px 0; border-top:2px dashed rgba(0,20,91,.16); font-size:42px; font-weight:500; }
+.ln:first-of-type { border-top:0; }
+.ln b { font-family:"Poppins",sans-serif; font-weight:700; }
+.ln .up { color:#D2452A; font-size:30px; font-weight:700; margin-left:12px; }
+.tot { margin-top:14px; padding:22px 26px; border-radius:16px; background:var(--coral-soft); display:flex; justify-content:space-between; font-family:"Poppins",sans-serif; font-weight:800; font-size:50px; }
+.tot.ok { background:#DDF5EA; color:#0F6B42; }
+.B { position:absolute; left:80px; right:80px; font-size:38px; line-height:1.38; font-weight:500; color:#fff; opacity:.92; }
+.note { position:absolute; left:80px; bottom:52px; font-size:22px; color:var(--mute); }
+.sw { position:absolute; right:80px; bottom:48px; font-family:"Poppins",sans-serif; font-weight:700; font-size:30px; color:var(--coral); }
+body.light { background: var(--cream); color:var(--navy); } body.light .B { color:var(--navy); }
+body.acc { background: var(--coral); } body.acc .T .m { color:var(--deep); } body.acc .pg, body.acc .note { color:rgba(255,255,255,.85); }

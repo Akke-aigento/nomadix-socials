@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="nx-size" content="1080x1350">
+<title>Post ma: cadeaupakket zonder keukenbon</title>
+<link rel="stylesheet" href="../../brand.css">
+<!-- POSTS-2 · post (1 beeld), pijler Feature, voor-na/contrast (licht).
+     Rechts: ECHTE keukenbon uit het keukenscherm van de kassa-demovideo van SellQo (sellqo.be/assets/demo/sellqo-kassa.mp4, demowinkel; op sellqo.app/horeca).
+     Links: nagebouwde rekening (voorbeeld, staat in beeld) met dezelfde bestelling + een cadeaupakket.
+     Bron: changelog 2026.17dp `kassa_winkel_geen_bon` ("Verkoop je naast eten en drinken ook T-shirts of cadeaupakketten? Zet die categorie of dat product
+     in Bestellen › Posten op 'Geen bon': het komt op dezelfde rekening, maar nooit op een keuken- of barbon."). -->
+<style>
+  body { background: var(--cream); }
+  .t { position:absolute; left:80px; right:80px; top:165px; font-family:"Poppins",sans-serif; font-weight:800; font-size:74px; line-height:1.04; letter-spacing:-.02em; color:var(--navy); }
+  .t .m { color:var(--coral); }
+  .col { position:absolute; top:520px; width:440px; }
+  .lab { font-family:"Poppins",sans-serif; font-weight:700; font-size:30px; color:var(--navy); margin-bottom:14px; }
+  .lab small { display:block; font-family:"Inter",sans-serif; font-weight:500; font-size:22px; color:var(--mute); margin-top:2px; }
+  .rek { background:#fff; border-radius:22px; padding:26px 30px; box-shadow:0 24px 48px rgba(0,20,91,.18); color:var(--navy); transform:rotate(-1.5deg); }
+  .rek .h2 { font-family:"Poppins",sans-serif; font-weight:700; font-size:30px; padding-bottom:12px; }
+  .rek .r { font-size:32px; font-weight:600; padding:14px 0; border-top:2px solid var(--line); }
+  .rek .r.gift { background:var(--coral-soft); margin:0 -14px; padding:14px; border-radius:12px; border-top:0; }
+  .bon { border-radius:22px; overflow:hidden; box-shadow:0 24px 48px rgba(0,20,91,.18); transform:rotate(1.5deg); border:5px solid #fff; }
+  .bon img { display:block; width:100%; }
+  .no { margin-top:22px; font-family:"Poppins",sans-serif; font-weight:700; font-size:32px; color:#C9452A; }
+  .foot { position:absolute; left:80px; right:80px; top:1010px; font-size:34px; line-height:1.4; color:var(--navy); }
+  .foot b { font-weight:700; }
+</style>
+</head>
+<body>
+  <img class="logo tr" src="../../logo-navy.png" alt="SellQo" style="height:54px;top:64px">
+  <div class="kicker" style="position:absolute;top:84px;left:80px" data-slot="kicker" data-label="Bovenregel" data-max="30">Feestdagen aan de toog</div>
+  <div class="t" data-slot="titel" data-label="Titel" data-max="70">Cadeaupakket aan de toog?<br><span class="m">Je keuken hoeft daar geen bon van.</span></div>
+  <div class="col" style="left:70px">
+    <div class="lab">Op de rekening<small>voorbeeld</small></div>
+    <div class="rek"><div class="h2">Tafel B2</div>
+      <div class="r">2× Croque monsieur</div>
+      <div class="r gift">1× Cadeaupakket</div></div>
+  </div>
+  <div class="col" style="right:70px">
+    <div class="lab">In de keuken<small>echt keukenscherm, demowinkel</small></div>
+    <div class="bon"><img src="img/keukenbon.jpg" alt=""></div>
+    <div class="no">Geen cadeaupakket.</div>
+  </div>
+  <div class="foot" data-slot="tekst" data-label="Uitleg" data-max="170">Zet het product of de categorie in <b>Bestellen › Posten</b> op <b>Geen bon</b>. Het staat op dezelfde rekening, nooit op een keuken- of barbon.</div>
+</body>
+</html>

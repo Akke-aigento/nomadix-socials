@@ -1,0 +1,64 @@
+{
+ "brand": "sellqo",
+ "hook": "€ 23 besteld. € 0 commissie.",
+ "transition": "cut",
+ "captionStyle": "bar",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-14/clips/online-afhalen.mp4",
+   "from": 6.6,
+   "dur": 2.143,
+   "caption": "Je eigen bestelsite, met je eigen kaart."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-14/clips/online-afhalen.mp4",
+   "from": 11.6,
+   "dur": 2.143,
+   "caption": "De kaart, met de allergenen erbij."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-14/clips/online-afhalen.mp4",
+   "from": 16.6,
+   "dur": 2.143,
+   "caption": "Groot, extra mozzarella: de prijs rekent mee."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-14/clips/online-afhalen.mp4",
+   "from": 23.2,
+   "dur": 2.143,
+   "caption": "Margherita en tiramisu: € 23,00."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-14/clips/online-afhalen.mp4",
+   "from": 32.6,
+   "dur": 2.143,
+   "caption": "Ze kiezen zelf hun afhaaluur."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-14/clips/online-afhalen.mp4",
+   "from": 40.3,
+   "dur": 2.143,
+   "caption": "Betalen bij het afhalen."
+  },
+  {
+   "type": "clip",
+   "src": "brands/sellqo/weeks/2026-12-14/clips/online-afhalen.mp4",
+   "from": 43.6,
+   "dur": 2.143,
+   "caption": "Besteld. Commissie aan SellQo: € 0,00."
+  },
+  {
+   "type": "end",
+   "dur": 3.4,
+   "title": "Je eigen bestelsite.\nZonder commissie.",
+   "sub": "Gefilmd in onze demowinkel Pizzeria Fiamma. Betaalt je klant online, dan enkel de kosten van Stripe.",
+   "cta": "Link in bio"
+  }
+ ]
+}
