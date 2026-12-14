@@ -5,17 +5,20 @@ Doorstreepte regels (`~~…~~`) of regels met `(Akke: nee)` worden nooit meer ge
 
 ## Actief
 
-- 2026-12-07 · format `aanbod` (tickets, groepen) scoort boven het merkgemiddelde (19,1 vs 12,9; 6 posts, deze week 04-12 12:20: 16,7) · voorlopig, bevestigd
-- 2026-12-07 · hook `cijfer` scoort het hoogst (21,0; 5 posts) · voorlopig, bevestigd
-- 2026-12-07 · pijler `groepen` scoort het hoogst (20,8; 4 posts) tegenover `crawl` (10,2; 18 posts) · voorlopig
-- 2026-12-07 · beste dagdeel is de middag, beste uur 12u (middag 16,6 over 9 posts; 12u 17,8 over 7) tegenover avond (11,7 over 18; 20u 11,4 over 14) en 17u (10,1 over 3) · voorlopig, in de zin van POSTTIJDEN
-- 2026-12-07 · reels halen het meeste bereik (gem. 106; reel-tekst 02-12: 139) maar de laagste score (2,4; 11 posts) · voorlopig: reels voor bereik, beelden (19,6; 13 posts) en carrousels (19,9; 4 posts) voor interactie
-- 2026-12-07 · cta `delen` (7,4; 6 posts) en `opslaan` (7,1; 3 posts) scoren onder het merkgemiddelde (12,9) · voorlopig
-- 2026-12-07 · hook `vraag` scoort laag (4,8; 3 posts, o.a. reel-tekst 02-12) · voorlopig
+- 2026-12-14 · format `aanbod` (tickets, groepen) scoort boven het merkgemiddelde (19,1 vs 12,9; 6 posts) · voorlopig, bevestigd
+- 2026-12-14 · format `beeld-eerst` scoort boven het merkgemiddelde (20,6; 3 posts, 11-12 12:25: 16,7) · voorlopig
+- 2026-12-14 · hook `cijfer` scoort het hoogst (21,0; 5 posts) · voorlopig, bevestigd
+- 2026-12-14 · pijler `groepen` scoort het hoogst (20,8; 4 posts) tegenover `stad` (14,9; 5 posts) en `crawl` (10,6; 19 posts) · voorlopig
+- 2026-12-14 · beste dagdeel is de middag, beste uur 12u (middag 16,6 over 10 posts; 12u 17,7 over 8) tegenover avond (11,7 over 20; 20u 11,4 over 16) en 17u (10,1 over 3) · voorlopig, bevestigd, in de zin van POSTTIJDEN
+- 2026-12-14 · reels halen het meeste bereik (gem. 113; reel-foto 09-12: 123) maar de laagste score (2,3; 12 posts; reel-tekst 1,9 over 3) · voorlopig: reels voor bereik, beelden (19,4; 14 posts) en carrousels (20,2; 5 posts) voor interactie
+- 2026-12-14 · cta `delen` (10,3; 8 posts) en `opslaan` (7,1; 3 posts) scoren onder het merkgemiddelde (12,9) · voorlopig
+- 2026-12-14 · hook `vraag` scoort laag (4,8; 3 posts) · voorlopig
 
 _Stand 30-11: 25 gemeten posts in 90 d, gemiddelde 13,2. Beste post: carrousel-walkthrough 23-11 (25,0)._
 
 _Stand 07-12: 28 gemeten posts in 90 d, gemiddelde 12,9. Deze week 3 posts. Beste post: aanbod 04-12 12:20 (score_48h 16,7, bereik 12, 2 likes). Volgers 18 (stabiel). Site: 0 Instagram-bezoekers deze week, 90 d: 20, 0 aanvragen, 0 bestellingen: te weinig voor een site-les._
+
+_Stand 14-12: 31 gemeten posts in 90 d, gemiddelde 12,9. Deze week 3 posts. Beste post: carrousel-hacklist 07-12 20:35 (score_48h 21,4, bereik 14, 3 likes); beeld-eerst 11-12 12:25 16,7; reel-foto 09-12 20:45 bereik 123, score 0,8. Volgers 18 (stabiel). Site: 0 Instagram-bezoekers deze week, 90 d: 20, 0 aanvragen, 0 bestellingen: te weinig voor een site-les._
 
 ## Vervallen
 
