@@ -1,0 +1,44 @@
+{
+ "brand": "vanxcel",
+ "hook": "Pick one road.",
+ "transition": "cut",
+ "music": "brands/vanxcel/music/filmisch-open-steppe.mp3",
+ "captionStyle": "bar",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-07-02-tajikistan-1061.mp4",
+   "from": 3.0,
+   "dur": 2.67,
+   "caption": "1. The ledge. Tajikistan."
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-05-12-georgia-0378.mp4",
+   "from": 2.0,
+   "dur": 2.67,
+   "caption": "2. Sheep. Georgia."
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-05-12-georgia-0368.mp4",
+   "from": 4.6,
+   "dur": 2.67,
+   "caption": "3. Snow walls. Georgia."
+  },
+  {
+   "type": "clip",
+   "src": "brands/vanxcel/clips/vx-2022-05-27-kazakhstan-0521.mp4",
+   "from": 0.5,
+   "dur": 2.67,
+   "caption": "4. Sand. Kazakhstan."
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "title": "1, 2, 3\nor 4?",
+   "sub": "Tell us in the comments. Then send it to whoever drives.",
+   "cta": "vanxcel.com"
+  }
+ ]
+}
