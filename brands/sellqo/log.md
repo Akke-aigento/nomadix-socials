@@ -2,6 +2,36 @@
 
 Wat er gepost is, per week (maandag). Lees dit vóór je een nieuwe week maakt: geen onderwerp, scène of changelog-item herhalen.
 
+## Week van 2026-12-21 (POSTS-2: 4 items, kerstweek)
+
+Gemaakt op 20-12 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: alle 4 items `pending_approval` (reel met bibliotheeknummer). **Bewust geen poll-sticker**: de 4 sticker-stories van 24/11, 01/12, 08/12 en 15/12 staan nog altijd op `manual` en gingen nooit online; deze story heeft geen sticker en gaat na "Week goedkeuren" vanzelf online.
+Kerstweek: geen items op do 24 (kerstavond, horeca draait) en vr 25; de reel schuift naar dinsdag, de story naar zondagavond (venster "zondag plannen").
+Bron voor claims: sellqo-repo (main b70817c): changelog `qr_staff_call`, `menu_lang_1`; landing `sector.horeca.f_qrcall_text`, `sector.horeca.f_qr_text`, `examples.subtitle`, `examples.try_bar/try_pizzeria/try_koffie/try_festival`. Live `pricing_plans`: menutalen (`features.multilingual_menu`) in Horeca, Horeca Delivery, Horeca Pro en Enterprise (de changelogtekst noemt nog "Horeca Small, Horeca Big"). Geen SellQo-prijzen gebruikt; prijzen in beeld zijn demoprijzen.
+**Echt beeld:** schermafbeeldingen van de demowinkels op sellqo.app/voorbeelden (gsm 360 px, DPR 3, 20-12). Enkel bekeken, taal gewisseld en productopties geopend; niets in een mandje gelegd, besteld of de bediening geroepen. Geen nieuw materiaal van Akke (mediabibliotheek `social` = kopieën van vorige posts).
+Meetdata 28 d: bereik 1–12, scores 0–50; geen signalen van Akke. Toegepast uit `lessen.md`: geen `lijst`-carrousel (scoorde 0) maar een walkthrough met echte schermen; reel en carrousel 's avonds (20u-slot); feature anders gebracht (echte schermafbeelding i.p.v. nagebouwde UI).
+Onafhankelijke review (subagent, zonder maakgeschiedenis), ronde 1: A 10, B **9 (afgekeurd)**, C **6 (afgekeurd)**, D 10. Verwerkt: B opnieuw opgebouwd (schermafbeeldingen in een kaart op navy, ondertitels op een rustige zone, opent op de Franse kaart zodat hook en beeld hetzelfde zeggen, eindkaart zonder ongetoonde keukenclaim, cover met volledige ondertitel); C vervangen door een ander idee: de eerste versie ("5 vragen aan de assistent", nagebouwde chatbellen zonder echt beeld) is geschrapt voor een Demo Walkthrough met echte schermen; D toont nu echte Franse gerechten; A caption. Ronde 2: B 11, C 9 → verwerkt ("echte winkels" → "demowinkels", uitsnedes tonen extra mozzarella en drie malingen, toogzin weg, nieuwe hook), D 11.
+Score na verwerking (eigen herbeoordeling): A 10, B 11, C 10, D 11.
+
+| Dag + uur | Wat | Pijler | Idee | Structuur / format | Hook | Score | Bron |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ma 21/12 16:20 **(test)** — maandag eind namiddag, vóór de avondservice; nog nooit geprobeerd | post | Feature | Gasten roepen de bediening of vragen de rekening via de tafel-QR; jij ziet het op de kassa bij Binnenkomend, tikt Afgehandeld | ui-scene met echte schermafbeelding / post-ober-roepen (nieuw) | contrast ("Tafel 4 wil de rekening. Zwaaien hoeft niet meer.") | 10/12 | changelog `qr_staff_call`, landing `f_qrcall_text`; QR-kaart Café De Wissel |
+| di 22/12 20:50 — sterkste slot (avond, 20u); do 24 valt weg (kerstavond) | reel (18,4 s, Eerlijk Werk) | Feature | QR-menukaart in de taal van je gast: FR-kaart, taalkeuze, gerechten + allergenen in het Frans, allergenenfilter, Engels, terug naar NL | reel-schermopname (schermafbeeldingen) | statement ("Je gast spreekt Frans. Je kaart ook.") | 11/12 | changelog `menu_lang_1`, landing `f_qr_text`, live `pricing_plans`; demo Bistro Mirabelle |
+| wo 23/12 20:35 — na sluiting, administratietijd (bewaren) | carrousel (6) | Bewijs | Probeer 4 demowinkels zelf: pintje in 3 maten, pizza formaat + extra, koffie gewicht + maling, festivaldag kiezen; niets aangerekend | **Demo Walkthrough** / HTML wo-demo (nieuw) | statement ("Zo bestellen jouw klanten. Probeer het zelf in 4 demowinkels.") | 10/12 | landing `examples.*`; Café De Wissel, Pizzeria Fiamma, Koffiebranderij Mokka, Zomerfest Leuven |
+| zo 27/12 20:20 — zondagavond, ondernemers plannen hun week | story (zonder sticker) | Bewijs | Lees de kaart van Bistro Mirabelle zelf in het Frans (vervolg op de reel) | beeld-eerst / story-demo-taal (nieuw) | statement | 11/12 | landing `examples.subtitle`, changelog `menu_lang_1` |
+
+De drie vragen:
+- **ma post** — naar wie bij jullie de zaal rondloopt of de vennoot ("zet dit aan voor de feestdagen"). Hook: "Tafel 4 wil de rekening. Zwaaien hoeft niet meer." Eén idee: gasten roepen je via de QR-code.
+- **di reel** — naar een zaak aan de kust, in Brussel of Brugge met toeristen/expats aan tafel. Hook: "Je gast spreekt Frans. Je kaart ook." + de Franse kaart. Eén idee: je QR-kaart in de taal van je gast.
+- **wo carrousel** — naar de vennoot of vriend die twijfelt hoe hun kaart of winkel online zou ogen. Hook: "Zo bestellen jouw klanten. Probeer het zelf." Eén idee: klik zelf rond in echte demowinkels.
+- **zo story** — geen doorstuur-item maar een doe-moment voor wie de reel zag. Hook: de Franse kaart. Eén idee: probeer het zelf.
+
+Labels (`content_tags`): ma `feature/ui-scene/post-ober-roepen/contrast/middel/delen/test(tijd)` · di `feature/reel-schermopname/remotion-reel/statement/middel/delen/explore, genre schermopname` ·
+wo `bewijs/demo-walkthrough/wo-demo/statement/middel/opslaan/explore, genre demo-walkthrough` · zo `bewijs/beeld-eerst/story-demo-taal/statement/kort/profiel/explore`.
+Gebruikte changelog-items: `qr_staff_call`, `menu_lang_1`. Gebruikte demo's: Café De Wissel (tafel 4, Pils), Pizzeria Fiamma (Margherita), Koffiebranderij Mokka (Huisblend Mokka), Zomerfest Leuven (dagticket), Bistro Mirabelle (kaart in FR/EN/NL).
+Muziek: di Eerlijk Werk (96 BPM, scènes 4 tellen = 2,5 s, start 0). Reel 5,6 MB.
+Gevonden bij de recon: (1) Bistro Mirabelle in het **Duits**: de categorieën (Starters, Main courses …) blijven Engels en "Veggie" is niet vertaald, ook in een verse sessie; NL→EN→NL toonde in dezelfde sessie ook Engelse categorieën in NL; (2) demo-webshop (Atelier Nord) toont "We openen binnenkort" terwijl /voorbeelden hem aanprijst (`try_webshop`); (3) Zaal De Linde: nog altijd "geen datums in verkoop" (sinds 22-11); (4) Zomerfest: "Online tickets kopen kan binnenkort"; (5) publieke changelog toont de december-items als "November 2026" en "1 updates"; (6) README en claim-audit zeggen "nooit cadeaubonsaldo", maar changelog `cadeaukaart_webshop` (15-12) zegt dat het restbedrag op de kaart blijft: regel na te kijken vóór we het gebruiken.
+Nog niet gebruikt (nieuw sinds vorige week): `assistent_shift`, `assistent_drukte_btw`, `assistent_facturen_uren`, `assistent_rapporten`, `assistent_pdf` (wachten op een echte opname van de assistent), `kassa_kroonkurken`/`kassa_kurk_producten`, `kassa_geschiedenis`, `kassa_korting_overal`, `kassa_zaal_volledig`, `widget_iphone`/`widget_meer` (Siri), `tip_van_de_dag`, `teambord`, `herinneringen`, `offerte_betaallink`, `leveranciers_uitgaven`, `maandrapport_onderneming`, `vegen_in_lijsten`, `variant_volgorde`, `peppol_echte_status`, `cadeaukaart_webshop` (zie 6).
+
 ## Week van 2026-12-14 (POSTS-2: 4 items)
 
 Gemaakt op 13-12 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: post, carrousel en reel (met bibliotheeknummer) `pending_approval`; poll-story `manual` + `sticker`.
