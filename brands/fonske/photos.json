@@ -18,7 +18,8 @@
       "faces": "ja",
       "note": "duo met shotjes aan de bar, lachend",
       "used": [
-        "2026-11-16 post-do-between-bars"
+        "2026-11-16 post-do-between-bars",
+        "2026-12-21 reel-cheers"
       ]
     },
     {
@@ -30,7 +31,8 @@
       "note": "groep binnen, duimen omhoog (zelfde moment als 37aca576)",
       "used": [
         "2026-11-04 reel-five-things",
-        "2026-12-07 post-vr-photos"
+        "2026-12-07 post-vr-photos",
+        "2026-12-21 reel-cheers"
       ]
     },
     {
@@ -73,7 +75,8 @@
       "note": "groep binnen, duimen omhoog, beste versie",
       "used": [
         "2026-10-26 recap",
-        "2026-11-24 post-early-bird"
+        "2026-11-24 post-early-bird",
+        "2026-12-21 carrousel-groupchat slide 4"
       ]
     },
     {
@@ -180,7 +183,8 @@
       "faces": "ja",
       "note": "still uit crawlvideo f3f4f5c4 (crawl_media) op 10,4 s: groep met paraplu's op een zebrapad in de regen, halftotaal (geen close-up), verlichte gevels en boom",
       "used": [
-        "2026-11-16 post-ma-rain"
+        "2026-11-16 post-ma-rain",
+        "2026-12-21 post-za-dry"
       ]
     },
     {
@@ -213,7 +217,8 @@
       "faces": "nee",
       "note": "still uit crawlvideo cdd717dc op 12,1 s: groep van achteren op natte kasseien, regen, plein met overkapping; geen gezichten",
       "used": [
-        "2026-11-23 carrousel-friday slide 4"
+        "2026-11-23 carrousel-friday slide 4",
+        "2026-12-21 story-zo-poll"
       ]
     },
     {
@@ -313,6 +318,50 @@
       "note": "still uit crawlvideo f3f4f5c4 op 16,0 s: plein met zebrapad in de regen, lichtjes, kleine figuren veraf",
       "used": [
         "2026-12-14 story-za-quiz"
+      ]
+    },
+    {
+      "id": "still-3e7b98d1-t4-0",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-3e7b98d1-t4-0.jpg",
+      "type": "group",
+      "faces": "ja",
+      "note": "still uit crawlvideo 3e7b98d1 op 4,0 s: twee jongens lachend, arm om elkaar, aan een tafel (groen café, Palm-bordje)",
+      "used": [
+        "2026-12-21 carrousel-groupchat cover"
+      ]
+    },
+    {
+      "id": "still-3e7b98d1-t0-5",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-3e7b98d1-t0-5.jpg",
+      "type": "group",
+      "faces": "ja",
+      "note": "still uit crawlvideo 3e7b98d1 op 0,5 s: groepje lachend aan een tafel in een groen café, breed",
+      "used": [
+        "2026-12-21 carrousel-groupchat slide 5"
+      ]
+    },
+    {
+      "id": "still-cdd717dc-t3-2",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-cdd717dc-t3-2.jpg",
+      "type": "street",
+      "faces": "nee",
+      "note": "still uit crawlvideo cdd717dc op 3,2 s: groep van achteren met paraplu's (rood, blauw) op natte kasseien, plein bij nacht",
+      "used": [
+        "2026-12-21 carrousel-groupchat slide 2"
+      ]
+    },
+    {
+      "id": "still-011ba278-t12-0",
+      "night": "2026-10-24",
+      "path": "2026-10-24/still-011ba278-t12-0.jpg",
+      "type": "street",
+      "faces": "ja",
+      "note": "still uit crawlvideo 011ba278 op 12,0 s: lachende crawler stapt een cafédeur uit, groep achter hem",
+      "used": [
+        "2026-12-21 carrousel-groupchat slide 3"
       ]
     }
   ]

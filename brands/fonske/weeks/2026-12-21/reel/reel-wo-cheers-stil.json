@@ -1,0 +1,44 @@
+{
+ "brand": "fonske",
+ "hook": "One crawl.\nFour ways to say cheers.",
+ "transition": "cut",
+ "captionStyle": "pop",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-12-21/reel/src/3e8a2ecd.mp4",
+   "from": 9.2,
+   "dur": 1.905,
+   "caption": "In English: cheers."
+  },
+  {
+   "type": "image",
+   "src": "brands/fonske/photos/2026-10-24/b1323f66-591c-4966-876e-a1e9fdd71fae.jpg",
+   "dur": 1.905,
+   "move": "in",
+   "caption": "In French: santé."
+  },
+  {
+   "type": "clip",
+   "src": "brands/fonske/weeks/2026-12-21/reel/src/3e7b98d1.mp4",
+   "from": 2.9,
+   "dur": 1.905,
+   "speed": 0.7,
+   "caption": "In Dutch: schol."
+  },
+  {
+   "type": "image",
+   "src": "brands/fonske/photos/2026-10-24/68287ecb-066a-4065-bbb4-25a0cf291352.jpg",
+   "dur": 1.905,
+   "move": "left",
+   "caption": "In Spanish: ¡salud!"
+  },
+  {
+   "type": "end",
+   "dur": 2.6,
+   "title": "Your crew.\nYour language.",
+   "sub": "English by default. Teams can ask for Dutch, French or Spanish.",
+   "cta": "Alcohol-free toasts count too"
+  }
+ ]
+}
