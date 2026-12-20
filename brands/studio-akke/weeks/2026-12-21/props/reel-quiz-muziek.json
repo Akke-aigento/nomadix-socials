@@ -1,0 +1,32 @@
+{
+ "brand": "studio-akke",
+ "hook": "Win hier een pint.",
+ "transition": "slide",
+ "captionStyle": "pop",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "brands/studio-akke/weeks/2026-12-21/clips/margriet-scroll.mp4",
+   "from": 0,
+   "dur": 5.33,
+   "speed": 0.75,
+   "caption": "De Fiere Margriet, een café in Leuven"
+  },
+  {
+   "type": "clip",
+   "src": "brands/studio-akke/weeks/2026-12-21/clips/margriet-quiz.mp4",
+   "from": 0,
+   "dur": 2.67,
+   "caption": "Op hun site: een bierquiz voor een gratis pint",
+   "zoom": true
+  },
+  {
+   "type": "end",
+   "dur": 4.0,
+   "title": "Geef mensen\neen reden om\nterug te komen.",
+   "sub": "Ik bouwde de site van De Fiere Margriet. Stuur dit naar een zaak die zoiets kan gebruiken.",
+   "cta": "studioakke.com"
+  }
+ ],
+ "music": "brands/studio-akke/music/beat-typemachine.mp3"
+}
