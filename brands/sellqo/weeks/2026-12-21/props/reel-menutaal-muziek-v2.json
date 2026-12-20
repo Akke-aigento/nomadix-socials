@@ -1,0 +1,64 @@
+{
+ "brand": "sellqo",
+ "hook": "Je gast spreekt Frans.\nJe kaart ook.",
+ "transition": "cut",
+ "captionStyle": "bar",
+ "scenes": [
+  {
+   "type": "image",
+   "src": "brands/sellqo/weeks/2026-12-21/img/r1-fr-top-v2.jpg",
+   "dur": 2.5,
+   "move": "in",
+   "caption": "Bistro Mirabelle. De kaart, in het Frans.",
+   "bg": "#0A1033"
+  },
+  {
+   "type": "image",
+   "src": "brands/sellqo/weeks/2026-12-21/img/r2-langmenu.jpg",
+   "dur": 2.5,
+   "move": "in",
+   "caption": "Je gast kiest bovenaan zijn taal.",
+   "bg": "#0A1033"
+  },
+  {
+   "type": "image",
+   "src": "brands/sellqo/weeks/2026-12-21/img/r3-fr-crevettes.jpg",
+   "dur": 2.5,
+   "move": "in",
+   "caption": "Tomate-crevettes. Contient : crustacés.",
+   "bg": "#0A1033"
+  },
+  {
+   "type": "image",
+   "src": "brands/sellqo/weeks/2026-12-21/img/r4-fr-filter.jpg",
+   "dur": 2.5,
+   "move": "in",
+   "caption": "Ook het allergenenfilter spreekt Frans.",
+   "bg": "#0A1033"
+  },
+  {
+   "type": "image",
+   "src": "brands/sellqo/weeks/2026-12-21/img/r5-en-crev.jpg",
+   "dur": 2.5,
+   "move": "in",
+   "caption": "Of Engels: Tomato with North Sea shrimp.",
+   "bg": "#0A1033"
+  },
+  {
+   "type": "image",
+   "src": "brands/sellqo/weeks/2026-12-21/img/r6-nl-top.jpg",
+   "dur": 2.5,
+   "move": "in",
+   "caption": "Eén tik, en hij staat weer in het Nederlands.",
+   "bg": "#0A1033"
+  },
+  {
+   "type": "end",
+   "dur": 3.4,
+   "title": "Eén kaart.\nIn de taal van je gast.",
+   "sub": "Nederlands, Engels, Frans of Duits. Gefilmd in onze demowinkel Bistro Mirabelle.",
+   "cta": "Link in bio"
+  }
+ ],
+ "music": "brands/sellqo/music/warm-eerlijk-werk.mp3"
+}
