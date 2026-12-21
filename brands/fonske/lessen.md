@@ -20,7 +20,7 @@ _Stand 07-12: 28 gemeten posts in 90 d, gemiddelde 12,9. Deze week 3 posts. Best
 
 _Stand 14-12: 31 gemeten posts in 90 d, gemiddelde 12,9. Deze week 3 posts. Beste post: carrousel-hacklist 07-12 20:35 (score_48h 21,4, bereik 14, 3 likes); beeld-eerst 11-12 12:25 16,7; reel-foto 09-12 20:45 bereik 123, score 0,8. Volgers 18 (stabiel). Site: 0 Instagram-bezoekers deze week, 90 d: 20, 0 aanvragen, 0 bestellingen: te weinig voor een site-les._
 
-_Stand 21-12: 34 gemeten posts in 90 d, gemiddelde 12,5. Deze week 3 posts. Beste post: carrousel-walkthrough (bachelor) 14-12 20:40 (score_48h 25,0, bereik 14, 4 likes); reel-types 16-12 20:50 bereik 128, score 0,8; beeld-eerst 18-12 12:20 0. Volgers 18 (stabiel). Site: 0 Instagram-bezoekers deze week, 90 d: 20, 0 aanvragen, 0 bestellingen: te weinig voor een site-les. Insights telde deze week maar 1 paginaweergave op de hele site (vorige week 71): na te kijken of de meting nog werkt._
+_Stand 21-12: 34 gemeten posts in 90 d, gemiddelde 12,5. Deze week 3 posts. Beste post: carrousel-walkthrough (bachelor) 14-12 20:40 (score_48h 25,0, bereik 14, 4 likes); reel-types 16-12 20:50 bereik 128, score 0,8; beeld-eerst 18-12 12:20 0. Volgers 18 (stabiel). Site: 0 Instagram-bezoekers deze week, 90 d: 20, 0 aanvragen, 0 bestellingen: te weinig voor een site-les. Hele site: 1 paginaweergave deze week (vorige week 71, waarvan 67 op 10-12)._
 
 ## Vervallen
 
