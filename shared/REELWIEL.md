@@ -11,7 +11,7 @@ Akke: "dergelijke reels moeten mee in de trein" en "het is vooral belangrijk dat
 | # | Vorm | Voorbeeld |
 |---|---|---|
 | 1 | Levende strip (Loveke, echte stripvakken) | loveke `weeks/2026-12-28/reel-meeste-moeite` |
-| 2 | Personage-strip (tasje, SellQo) | `brands/sellqo/weeks/2026-12-28/reel-23u47` |
+| 2 | Personage-strip (tasje, SellQo) | `brands/sellqo/weeks/2027-01-18/reel-23u47` |
 | 3 | A/B-proef: twee dezelfde, één gaat mis | `brands/vanxcel/weeks/2026-12-28/reel-fire-hazard` |
 | 4 | Groepschat of berichten | `brands/fonske/weeks/2026-12-28/reel-groupchat` |
 | 5 | Spraakbericht: golfvorm + ondertitels | nog te maken |
@@ -37,7 +37,7 @@ Een nieuwe vorm bedenken mag altijd en is beter dan een oude herhalen. Zet hem d
 6. **Elke vierde reel is een gok:** een vorm die nog nooit gebruikt is.
 7. Zien de drie laatste covers er naast elkaar uit als een reeks? Dan is de nieuwe te gewoon: ander idee.
 
-Uitzondering: `reel-elfde-factuur` (7-1) is een tweede tasje kort na de eerste, bewust gezet door Akke. Daarna rust het tasje tot eind januari.
+Al ingepland met deze regels (code-reels): tasje 28-12, 20-1 en 11-2 · strip 29-12 en 26-1 · A/B-proef 29-12 en 20-1 · groepschat 30-12. De weken ertussen vragen dus een andere vorm.
 
 ## 4. Wat een goede reel doet
 Eén idee · hook op beeld 0 in hooguit 7 woorden · een open vraag tot het einde · elke 2 s iets nieuws, op de beat · 10–17 s · een pointe, geen reclame · merk pas op de eindkaart · **eerst de oorzaak, dan het gevolg** · te volgen zonder geluid.

@@ -6,10 +6,10 @@ Wat er gepost is, per week (maandag). Lees dit vóór je een nieuwe week maakt: 
 
 | Dag + uur | Reel | Vorm (wiel) | Kleur · muziek · hook · tempo · einde | Bron |
 | --- | --- | --- | --- | --- |
-| wo 30/12 21:20 — laat op de avond, past bij "23:47" | "23:47. Je ligt in bed." Eén mok, twee keer verkocht | 2 personage-strip | koraal · speeldoos en pizzicato, 104 BPM · verhaal · rustig dan schrik · stuur naar | landing: één voorraad webshop + kassa |
-| do 7/1 21:05 — na sluiting, administratietijd | "Nog één factuur." Het is de elfde | 2 personage-strip | blauw · late jazz, 96 BPM · citaat · versnelt · stuur naar | landing `f_invoice_text`: na een betaalde bestelling maakt SellQo meteen de factuur |
+| wo 20/1 21:20 — laat op de avond, past bij "23:47" | "23:47. Je ligt in bed." Eén mok, twee keer verkocht | 2 personage-strip | koraal · speeldoos en pizzicato, 104 BPM · verhaal · rustig dan schrik · stuur naar | landing: één voorraad webshop + kassa |
+| do 11/2 21:05 — na sluiting, administratietijd | "Nog één factuur." Het is de elfde | 2 personage-strip | blauw · late jazz, 96 BPM · citaat · versnelt · stuur naar | landing `f_invoice_text`: na een betaalde bestelling maakt SellQo meteen de factuur |
 
-Daarna rust het tasje tot eind januari (REELWIEL §3).
+Gespreid (tasje ook op ma 28/12): telkens minstens 3 weken ertussen (REELWIEL §3).
 
 ## Week van 2026-12-28 — op aanvraag (TASJE-1, gemaakt 22-12)
 
