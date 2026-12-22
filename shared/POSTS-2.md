@@ -1,5 +1,7 @@
 # POSTS-2 — betere posts (vanaf week 23 nov 2026)
 
+> **Reels sinds 22-12-2026: `shared/REELWIEL.md` gaat voor** (aantal, vormen, afwisseling, eigen muziek).
+
 Beslist door Akke op 17-11-2026 na een week die "niet zo geweldig" was. **Bij verschil met een README, VARIATIE.md of GENRES.md gaat dit document voor.**
 Achtergrond en bronnen: projectdoc `claude/voorstel-betere-posts.md`.
 
@@ -14,7 +16,7 @@ Achtergrond en bronnen: projectdoc `claude/voorstel-betere-posts.md`.
 
 | # | Soort | Doel | Regel |
 |---|---|---|---|
-| 1 | **Reel** | bereik, sends | echt beeld (clip, foto's, schermopname), gemaakt met `shared/remotion` (geen HTML-animatie meer) |
+| 1 | **Reel** | bereik, sends | sinds 22-12 volgens `REELWIEL.md`: afwisselend met code (`shared/animatie`, eigen muziek) en met echt beeld (`shared/remotion`). Loveke, VanXcel en SellQo: 2 per week |
 | 2 | **Carrousel** 5–8 slides | saves, diepgang | één van de vijf structuren (§3), slides met `shared/remotion` (Slide) of een eigen template met echte foto |
 | 3 | **Post** (1 beeld) | gesprek | echte foto of één sterke zin; geen ontwerp om het ontwerp |
 | 4 | **Story** | band met volgers | rauw: foto of korte clip + 1 regel, of een sticker-vraag/poll (`manual`) |

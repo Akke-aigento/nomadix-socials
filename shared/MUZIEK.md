@@ -1,5 +1,7 @@
 # Muziek voor reels (alle merken)
 
+> **Sinds 22-12-2026 (Akke: "PAKKEN BETER"):** een reel met code krijgt een eigen compositie op maat (`shared/animatie/`). De bibliotheek hieronder blijft voor reels met echt beeld.
+
 ## v2 (14 nov 2026): geluid met karakter
 
 Beslissing Akke: "muziek is wat saai nu, maak er echt iets van." De eerste reeks was veilig: per merk zes sferen

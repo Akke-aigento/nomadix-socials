@@ -2,6 +2,15 @@
 
 Wat er gepost is, per week (maandag). Lees dit vóór je een nieuwe week maakt: geen onderwerp, scène of changelog-item herhalen.
 
+## Op aanvraag: reels REELS-3 (gemaakt 22-12)
+
+| Dag + uur | Reel | Vorm (wiel) | Kleur · muziek · hook · tempo · einde | Bron |
+| --- | --- | --- | --- | --- |
+| wo 30/12 21:20 — laat op de avond, past bij "23:47" | "23:47. Je ligt in bed." Eén mok, twee keer verkocht | 2 personage-strip | koraal · speeldoos en pizzicato, 104 BPM · verhaal · rustig dan schrik · stuur naar | landing: één voorraad webshop + kassa |
+| do 7/1 21:05 — na sluiting, administratietijd | "Nog één factuur." Het is de elfde | 2 personage-strip | blauw · late jazz, 96 BPM · citaat · versnelt · stuur naar | landing `f_invoice_text`: na een betaalde bestelling maakt SellQo meteen de factuur |
+
+Daarna rust het tasje tot eind januari (REELWIEL §3).
+
 ## Week van 2026-12-28 — op aanvraag (TASJE-1, gemaakt 22-12)
 
 Eén reel op vraag van Akke, buiten de weektaak. De weektaak van 27-12 maakt haar eigen items, op een ander uur en met een ander onderwerp dan het pakket Winkel; deze reel telt als de reel van maandag.

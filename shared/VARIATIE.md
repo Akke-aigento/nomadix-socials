@@ -8,6 +8,8 @@ Dit geldt voor elke weektaak, "Opnieuw maken" en "post op aanvraag", voor alle m
 Elk item krijgt een genre (kassabon, POV-scène, polaroids, krantenkop, rauwe foto …). Per week geen enkel genre twee keer,
 hoogstens 2 items in de oude kaartstijl, minstens 4 families en één wildcard. Bij verschil wint `GENRES.md` §2.
 
+**Voor reels geldt sinds 22-12-2026 `REELWIEL.md`:** zelfde vorm pas na 3 weken, en minstens 4 van de 6 punten anders dan de vorige twee reels.
+
 ## Harde regels
 
 1. **Nooit iets herhalen.** Geen titel, hook, beeld, case, tip of opbouw die al in `log.md` staat (ook niet licht herschreven).

@@ -259,3 +259,10 @@ De drie vragen (POSTS-2 §2):
 Kwaliteitspoort (zelf vóór review / onafhankelijke subagent / zelf na fixes): carrousel 10 / 8 / 10, reel 10 / 8 / 11, post 11 / 11 / 11, story 10 / 9 / 11. Verwerkt na review: telling klopt ("seven skies" voor 7 slides), concrete doorstuur-CTA op slide 7, reel opent op het sterkste beeld (de richel), labels ingekort zodat ze niet meer afbreken, story-vraag scherper voor bouwers ("a rig you use every weekend"), caption: dag 101 "Mangystau coast" i.p.v. "near Aktau". Niet overgenomen: "six months klopt niet met dag 27–102" (beslissing Akke 16-10), "dag 41 sneeuwclip zonder bron" (staat in media.json), "furthest point" (README: verste punt Naryn/Osh, keerpunt d88). Open (gedeelde component `shared/remotion`): hook-label en eindkaart-ondertitel te klein, kickers 28 px (zelfde punt als vorige weken).
 Muziek: Open Steppe (laatst 16-11; vorige reel Steppe Strings, ander genre: filmisch, rustige opbouw).
 In SellQo gezet op 20-12 (4 rijen: 3 `pending_approval`, story `manual`/sticker; recept story via raw-URL (pg_net) opgehaald en nagetrokken met md5 op het html-veld, geen dubbele uren) + melding "Week van 21 dec klaar".
+
+## Op aanvraag: reels REELS-3 (gemaakt 22-12)
+
+| Dag + uur | Reel | Vorm (wiel) | Kleur · muziek · hook · tempo · einde | Bron |
+| --- | --- | --- | --- | --- |
+| di 29/12 20:15 — sterkste slot, bouwtijd tussen kerst en nieuw | "One of these is a fire hazard." Dunne tegen dikke kabel | 3 A/B-proef | zwart en amber · synthwave, 108 BPM · belofte · bouwt op · vraag + stuur naar | en.json: "Too thick is never a problem. Too thin is a fire hazard." |
+| wo 20/1 20:10 — sterkste slot, 3 weken na de vorige A/B | "Same fuse. Wrong place." Zekering binnen 18 cm van de batterij | 3 A/B-proef | zwart en petrol · minimal techno, 120 BPM · contrast · stilte en klap · les | configurator safetyFuseDesc: binnen 18 cm, beschermt de kabel |
