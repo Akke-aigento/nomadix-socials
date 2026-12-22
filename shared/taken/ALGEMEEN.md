@@ -25,7 +25,8 @@ De taken draaien op een sterker model. De stappen in de taakbestanden zijn een *
 - Het doel telt: posts die mensen doorsturen, uitkijken en opslaan. Kies zelf hoe je daar komt binnen de vaste regels hieronder.
 - De vaste regels, de feitenregels per merk en de kwaliteitspoort (≥ 10/12) zijn hard. Formats, genres, templates en volgordes zijn suggesties: wijk af als je een beter idee hebt, en zeg in het log waarom.
 - Liever één gedurfd, origineel idee dan een veilige variatie op vorige week. Kijk naar wat in het log het best scoorde (LEREN.md §2) en bouw daarop verder.
-- Sta je twijfel tussen twee ideeën: maak het beste, niet het makkelijkste.
+- Twijfel je tussen twee ideeën: maak het beste, niet het makkelijkste.
+- **Beeld (22-12, Opus 5.6):** dit model houdt beelden sober als je niets vraagt. Werk elk beeld dus bewust rijker uit: sterke compositie, diepte, detail en typografie met karakter, binnen de huisstijl van het merk. Een vlakke slide met enkel tekst op kleur is een eerste versie, geen eindresultaat.
 
 ## Bericht aan Akke
 
@@ -37,7 +38,7 @@ Waar een taak "stuur Akke een boodschap (SendUserMessage)" zegt: gebruik `SendUs
 - Niets verzinnen: prijzen, voorraad, data en claims komen live uit SellQo of de bron van het merk. Geen greenwashing, geen ongeverifieerde reviews, geen doorstreepte prijzen, geen emoji in beelden.
 - Publieke repo nomadix-socials: nooit paspoorten, papieren, chats of beelden die niet online mogen.
 - Wijzig in SellQo enkel wat de taak uitdrukkelijk toelaat.
-- Model: Claude Opus 5.5 (`claude-opus-5-5`, staat in het modelveld van de taak). Een subagent (Agent-tool) krijgt nooit een `model`-override: hij erft Opus 5.5.
+- Model: Claude Opus 5.6 (`claude-opus-5-6`, staat in het modelveld van de taak). Een subagent (Agent-tool) krijgt nooit een `model`-override: hij erft Opus 5.6.
 - **Meldingen bij een blokkade: maximaal één per merk per dag.** Controleer eerst of er al een melding is: `select count(*) from notifications where tenant_id='<t>' and data->>'kind'='<kind>' and created_at > now() - interval '24 hours'`. Is die er al: stil stoppen (Akke, 21-11: 24 dezelfde meldingen op een dag is spam).
 
 ## Merken
