@@ -160,6 +160,7 @@ Elk idee hieronder is een startpunt. De feiten komen altijd uit de bible, SellQo
 13. `terminal`: een buildlog als commandoregel
 14. `mega-woord`: "€0" per bestelling, over het hele beeld
 15. `foto-puur`: een echte foto van één van onze eigen zaken (VanXcel-pakje, Loveke-hoodie), caption "draait op SellQo"
+16. `animatie`: het tasje als personage in een getekend decor (`brands/sellqo/templates/tasje/`, goedgekeurd door Akke 22-12; hoogstens één per week)
 
 ### VanXcel (Engels)
 1. `bagagelabel`: dag 80, Issyk Kul *(gemaakt)*

@@ -11,6 +11,8 @@ de werkwijze is dit bestand leidend, voor feiten en claims de bible (§8 "Beweze
 | --- | --- |
 | `brand.css`, `fonts/`, `logo-navy.png`, `logo-white.png`, `logo-icon.png` | Huisstijl: navy `#00145B`, koraal `#FD7B5B`, crème `#FFF7F2`, diep navy `#0A1033`; Poppins + Inter. Logo enkel als PNG, niet hertekenen. |
 | `templates/` | `feature` (UI-scène + titel), `tip-cover` + `tip-step` + `cta-dark` (carrousel), `buildlog` (changelog, donker), `story-dark`, `poll-story`, `reel-flow/` (geanimeerde UI-flow). Kopieer, pas aan, verander de stijl niet. |
+| `templates/tasje/` | Het tasje als personage + decor (winkel, rek, webshop), voor blogcovers en reels. Lees eerst de README daar. |
+| `blog/` | Blogcovers van sellqo.app (HTML-bron + JPG) |
 | `weeks/<maandag>/` | HTML-bronnen + `.recipe.json`; `linkedin/` met 1200×1200-versies (iframe van de post). |
 | `published/<maandag>/` | Wat online gaat (publiek, raw-URL); `linkedin/` om manueel te posten. |
 | `log.md` | Wat al gepost is, welke scènes en changelog-items gebruikt zijn. Lees dit eerst. |

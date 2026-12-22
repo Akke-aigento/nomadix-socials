@@ -2,6 +2,17 @@
 
 Wat er gepost is, per week (maandag). Lees dit vóór je een nieuwe week maakt: geen onderwerp, scène of changelog-item herhalen.
 
+## Week van 2026-12-28 — op aanvraag (TASJE-1, gemaakt 22-12)
+
+Eén reel op vraag van Akke, buiten de weektaak. De weektaak van 27-12 maakt haar eigen items, op een ander uur en met een ander onderwerp dan het pakket Winkel; deze reel telt als de reel van maandag.
+
+| Dag + uur | Wat | Pijler | Idee | Structuur / format | Hook | Bron |
+| --- | --- | --- | --- | --- | --- | --- |
+| ma 28/12 20:40 — sterkste slot (20u), na sluiting; tussen kerst en nieuw kijken winkeliers vooruit | reel (10,3 s, Open Voor Zaken) | Feature | Het tasje verkoopt een mok aan de kassa en één in de webshop; de teller gaat van 3 naar 1. Pakket Winkel, €49 per maand excl. btw | animatie / tasje (nieuw) | belofte ("Eén voorraad. Twee winkels.") | blogartikel `nieuw-pakket-winkel-webshop-en-kassa`, live `pricing_plans` (winkel = 49), 22-12 |
+
+Verwant: ma 19/10 "Verkocht aan de kassa. Ook weg uit je webshop." (beeldpost, meer dan 4 weken geleden). Ander format, ander personage, en nu met het pakket Winkel als aanbod.
+Labels: `feature/animatie/tasje/belofte/lang/link/explore`, genre `animatie`.
+
 ## Week van 2026-12-21 (POSTS-2: 4 items, kerstweek)
 
 Gemaakt op 20-12 door de weektaak volgens POSTS-2. Instagram **gekoppeld**: alle 4 items `pending_approval` (reel met bibliotheeknummer). **Bewust geen poll-sticker**: de 4 sticker-stories van 24/11, 01/12, 08/12 en 15/12 staan nog altijd op `manual` en gingen nooit online; deze story heeft geen sticker en gaat na "Week goedkeuren" vanzelf online.

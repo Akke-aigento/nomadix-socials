@@ -1,0 +1,90 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="nx-reel" content="1080x1920" data-duration="10.345" data-fps="30">
+<link rel="stylesheet" href="../../../brand.css"><style>
+body{width:1080px;height:1920px;overflow:hidden;background:#FFE9E1}
+#world{position:absolute;inset:0}
+.t{position:absolute;left:70px;right:70px;top:228px;text-align:center;white-space:nowrap;font:700 100px/1.06 Poppins;letter-spacing:-.02em;opacity:0}
+.t span{display:inline-block;padding:14px 38px 18px;border-radius:36px;background:#00145B;color:#fff;margin:6px 0}
+.t span.c{background:#FD7B5B}
+#t4{font-size:86px}
+#pill{position:absolute;left:50%;top:1492px;background:#fff;border-radius:60px;padding:20px 24px 20px 46px;font:600 46px Poppins;color:#00145B;display:flex;gap:26px;align-items:center;box-shadow:0 24px 50px -12px rgba(0,20,91,.45);white-space:nowrap}
+#num{background:#FD7B5B;color:#fff;font-weight:800;font-size:64px;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.card2{position:absolute;background:#fff;border-radius:34px;padding:26px 34px;width:400px;box-shadow:0 30px 60px -16px rgba(0,20,91,.45);font:600 36px Poppins;color:#8A93B8;text-align:center}
+.card2 b{display:block;font:700 46px Poppins;color:#00145B;margin-top:2px}
+#end{position:absolute;inset:0;background:#FFF7F2}
+#end>*{position:absolute;left:0;right:0;text-align:center}
+</style></head><body>
+<svg id="world" width="1080" height="1920"></svg>
+<div class="t" id="t1"><span>Eén voorraad.</span><br><span class="c">Twee winkels.</span></div>
+<div class="t" id="t2"><span>Verkocht aan</span><br><span class="c">de kassa</span></div>
+<div class="t" id="t3"><span>Verkocht in</span><br><span class="c">je webshop</span></div>
+<div class="t" id="t4"><span>Allebei bijgewerkt.</span><br><span class="c">Vanzelf.</span></div>
+<div class="card2" id="c1" style="left:60px;top:1230px">Kassa<b>Nog 1 mok</b></div>
+<div class="card2" id="c2" style="right:60px;top:1230px">Webshop<b>Nog 1 mok</b></div>
+<div id="pill">Mokken in voorraad<div id="num">3</div></div>
+<div id="end"><img id="lg" src="../../../logo-navy.png" style="width:500px;left:290px;top:270px">
+<div id="e1" style="top:570px;font:800 150px/1 Poppins;color:#FD7B5B;letter-spacing:-.03em">Winkel</div>
+<div id="e2" style="top:745px;font:600 54px/1.25 Poppins;color:#00145B">Je webshop én je kassa</div>
+<div id="e3" style="top:860px"><span style="display:inline-block;background:#00145B;color:#fff;border-radius:44px;padding:22px 46px;font:700 72px Poppins">€49 <small style="font:600 36px Poppins">per maand, excl. btw</small></span></div>
+<div id="e4" style="top:1050px;font:600 42px Poppins;color:#00145B">14 dagen gratis proberen</div>
+<svg id="esvg" viewBox="0 0 1080 1920" style="inset:0;width:1080px;height:1920px"></svg></div>
+<script src="../../../templates/tasje/scene.js"></script><script>
+const B=4*60/116, cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), p=(t,a,d)=>cl((t-a)/d), io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, out=x=>1-Math.pow(1-x,3),
+ back=x=>x<=0?0:x>=1?1:1+2.70158*Math.pow(x-1,3)+1.70158*Math.pow(x-1,2), mix=(a,b,k)=>a+(b-a)*k, m2=(a,b,k)=>[mix(a[0],b[0],k),mix(a[1],b[1],k)],
+ bump=(t,a,d)=>{const x=p(t,a,d);return Math.sin(x*Math.PI)};
+const arc=(a,b,h,k)=>[mix(a[0],b[0],k),mix(a[1],b[1],k)-h*4*k*(1-k)];
+const A0=[800,430],B0=[1120,430],C0=[960,430],POS=[430,630],BOX=[1560,850];
+const esv=document.getElementById('esvg');
+function setT(t){
+ // camera: [cx, cy, breedte]
+ const V=[[960,510,790],[340,440,800],[1600,480,800],[960,500,790]];
+ let c=V[0];const go=(a,b,s,d)=>{const k=io(p(t,s,d));if(t>=s)c=a.map((v,i)=>mix(v,b[i],k))};
+ go(V[0],V[1],1.72,.6);go(V[1],V[2],B*2-.42,.72);go(V[2],V[3],B*3-.3,.62);
+ const push=1-.035*((t%B)/B);const w=c[2]*push,h=w*1920/1080;
+ document.getElementById('world').setAttribute('viewBox',`${c[0]-w/2} ${c[1]-h/2} ${w} ${h}`);
+ // mokken
+ const gA=1.05,thA=1.62,laA=2.42, gB=3.78,thB=4.72,laB=5.38;
+ const hA=[760,560],hB=[1160,560];
+ let a=A0,ar=0;if(t>gA+.18)a=m2(A0,hA,io(p(t,gA+.18,.28)));if(t>thA){const k=p(t,thA,laA-thA);a=arc(hA,POS,150,k);ar=-360*k}
+ let b=B0,br=0;if(t>gB+.18)b=m2(B0,hB,io(p(t,gB+.18,.28)));if(t>thB){const k=p(t,thB,laB-thB);b=arc(hB,BOX,250,k);br=360*k}
+ const inBox=t>thB+(laB-thB)*.62;
+ const sqA=bump(t,laA,.2)*.12;put('mugA',a[0],a[1],ar,1-sqA*.5);
+ put('mugB',b[0],b[1],br,1,inBox?1:0);put('mugBf',b[0],b[1],br,1,inBox?0:1);
+ // kassa
+ const ok=back(p(t,laA+.06,.25));$('ok').setAttribute('transform',`translate(82 64) scale(${ok}) translate(-82 -64)`);$('ok').setAttribute('opacity',ok>0?1:0);
+ const rp=out(p(t,laA+.1,.5));put('rec',516,590-98*rp,0,1,rp>0?1:0);
+ // webshop
+ const cu=io(p(t,B*2+.1,.36));put('cur',mix(1640,1448,cu),mix(620,506,cu),0,1-.18*bump(t,B*2+.47,.16));
+ const to=back(p(t,B*2+.62,.28));put('toast',1690,580,0,to,to>0?1:0);
+ flaps(1-io(p(t,laB+.12,.3))*.93);
+ // tasje
+ const land=.42;let y=890-(t<land?(1-Math.pow(p(t,0,land),2))*1100:0);
+ let sq=1-.26*bump(t,land,.16)+.09*bump(t,land+.16,.2)+.018*Math.sin(t*2*Math.PI/(B/2));
+ const reach=(rest,item,g,h,th,far)=>{if(t<g)return rest;if(t<g+.18)return m2(rest,item,out(p(t,g,.18)));if(t<g+.46)return m2(item,h,io(p(t,g+.18,.28)));if(t<th-.12)return h;if(t<th)return m2(h,far,p(t,th-.12,.12));return m2(far,rest,io(p(t,th+.12,.35)))};
+ const br0=Math.sin(t*2*Math.PI/B)*8;
+ let hl=reach([812,730+br0],[A0[0],A0[1]-30],gA,[hA[0]+26,hA[1]-20],thA,[690,530]);
+ let hr=reach([1112,730-br0],[B0[0],B0[1]-30],gB,[hB[0]-26,hB[1]-20],thB,[1235,520]);
+ if(t<land+.1){hl=[790,y-330];hr=[1130,y-330]}
+ let mc=C0.slice(),happy=0,rot=0,j=0;
+ const s4=B*3+.18;
+ if(t>s4-.25){const k=io(p(t,s4-.25,.3));j=Math.abs(Math.sin(p(t,s4+.1,1.16)*Math.PI*2))*62;y-=j;mc=m2(C0,[960,400],k);mc[1]-=j;hl=m2(hl,[920,mc[1]-14],k);hr=m2(hr,[1004,mc[1]-14],k);happy=1;sq+=j/900;if(t>s4+.1&&t<s4+1.3)sq-=.09*(1-Math.min(1,j/14))}
+ rot=-7*bump(t,thA-.2,.42)+7*bump(t,thB-.2,.42);
+ const bl=Math.max(bump(t,.86,.14),bump(t,3.1,.14));
+ const lx=t>gA&&t<gB?-1:t>gB&&t<s4?1:0;
+ bagSVG({y,sq,rot,hl,hr,blink:bl,look:[lx,t>gA&&t<gA+.4||t>gB&&t<gB+.4?-1:0],happy:happy||(t>land&&t<.8?1:0),tail:Math.sin(t*2*Math.PI/(B/2))*7});
+ put('mugC',mc[0],mc[1],0,1);
+ const d=(890-y)/1100;$('shad').setAttribute('rx',120*(1-d*.7));$('shad').setAttribute('opacity',.35*(1-d*.6));
+ // teksten
+ const txt=(id,s,e)=>{const el=$(id),sp=el.querySelectorAll('span');el.style.opacity=t>=s&&t<e?1:0;sp.forEach((x,i)=>{const k=back(p(t,s+i*.16,.3)),q=p(t,e-.14,.14);x.style.transform=`translateY(${(1-k)*70-q*40}px) scale(${.7+.3*k}) rotate(${i?1.5:-1.5}deg)`;x.style.opacity=Math.min(1,k*2)*(1-q)})};
+ txt('t1',t<.05?-1:-1,1.8);txt('t2',2.12,B*2-.25);txt('t3',B*2+.2,B*3-.2);txt('t4',B*3+.2,B*4+.05);
+ const n=t<laA+.06?3:t<4.8?2:1, pp=1+.35*bump(t,laA+.06,.26)+.35*bump(t,4.8,.26);
+ $('num').textContent=n;$('num').style.transform=`scale(${pp})`;
+ const pi=back(p(t,.5,.35)),po=p(t,B*3-.2,.2);$('pill').style.transform=`translate(-50%,${(1-pi)*200+po*200}px)`;$('pill').style.opacity=Math.min(1,pi)*(1-po);
+ [['c1',-1,0],['c2',1,.14]].forEach(([i,s,dl])=>{const k=back(p(t,B*3+.55+dl,.35));$(i).style.transform=`translateX(${s*(1-k)*560}px) rotate(${s*3}deg)`;$(i).style.opacity=k>0?1:0});
+ // einde
+ const e=B*4-.12,ir=io(p(t,e,.42));$('end').style.clipPath=`circle(${ir*1500}px at 540px 1130px)`;$('end').style.visibility=ir>0?'visible':'hidden';
+ [['lg',.24],['e1',.34],['e2',.46],['e3',.58],['e4',.72]].forEach(([i,dl])=>{const k=back(p(t,e+dl,.32));$(i).style.transform=`translateY(${(1-k)*60}px)`;$(i).style.opacity=Math.min(1,k*1.5)});
+ if(ir>0){const up=back(p(t,e+.4,.45)),ey=2010+(1-up)*900,wv=Math.sin((t-e)*9)*40;
+  bagSVG({x:540,y:ey,s:.9,sq:1+.02*Math.sin(t*2*Math.PI/(B/2)),hl:[215,ey-430],hr:[900+wv,ey-790],happy:1,tail:Math.sin(t*6)*6});
+  esv.innerHTML=$('bag').innerHTML+$('hands').innerHTML.replaceAll('stroke-width="17"','stroke-width="34"').replaceAll('r="15"','r="30"').replaceAll('stroke-width="7"','stroke-width="14"');$('bag').innerHTML=$('hands').innerHTML=''}
+}
+setT(0);</script></body></html>
