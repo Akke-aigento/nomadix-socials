@@ -146,4 +146,4 @@ SellQo-insert 20 dec: 4 rijen (ids 8f88fd27 carrousel, 5fca565a reel, f5e89c8e p
 
 | Dag + uur | Reel | Vorm (wiel) | Kleur · muziek · hook · tempo · einde | Bron |
 | --- | --- | --- | --- | --- |
-| wo 30/12 20:50 — woensdagavond, sterkste reelslot | "The group chat, before / during / after." | 4 groepschat | amber en crème/nacht · ska-fanfare, 144 BPM · herkenning · snel · vraag + stuur naar | verzonnen chat (Sam, Lena, Tom, Noor), geen datum, prijs of café genoemd |
+| wo 30/12 21:10 — woensdagavond, sterkste reelslot | "The group chat, before / during / after." | 4 groepschat | amber en crème/nacht · ska-fanfare, 144 BPM · herkenning · snel · vraag + stuur naar | verzonnen chat (Sam, Lena, Tom, Noor), geen datum, prijs of café genoemd |
