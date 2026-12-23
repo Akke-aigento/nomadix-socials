@@ -204,3 +204,13 @@ Geen nieuwe klikbare links (CTA "link in bio") → geen UTM nodig.
 
 Onafhankelijke review (subagent): carrousel 8, story 10, reel 10, post 10 → verwerkt: carrousel van 7 naar 6 slides (stappen-slide geschrapt, de test is het hoogtepunt), slide 1 donker voor contrast, "€325" zonder btw uit de schermafbeelding gewist, CTA "bewaar of stuur naar wie je site schreef"; story zonder gsm met de eigen copywritingpagina (die zakt voor de eigen test en toont "omzet in klanten"), nu met het echte "zonder"-voorbeeld en een groter stickervak; reel met doorstuurregel op de eindkaart en cover met hook; post: caption zonder "zoveel adressen als je wil" (Mail Start = tot 5), grijs adres lichter, CTA naar de boekhouder. Niet overgenomen: de bierpul in de header en boven de quiz is het echte logo/icoon van de klantsite, geen emoji die wij toevoegden; de woordgaten in de ondertitel op 0,5 s zijn de pop-animatie (woord per woord).
 In SellQo gezet op 20 dec: 4 rijen (carrousel 1f72b9d7, reel 0f04d4c9 en post 0f9720c2 pending_approval; story 593cc45b manual sticker), recepten via pg_net in dezelfde insert (story en post), melding social_posts_ready verstuurd.
+
+## Op aanvraag: reel "Wat zit er in dit logo?" (23 dec, voor wo 30 dec)
+
+Telt mee als de reel van de week van 28 dec (`content_tags.origin` = `aanvraag`).
+
+| Dag | Wat | Pijler | Idee | Structuur / format | Hook | Uur + reden |
+| --- | --- | --- | --- | --- | --- | --- |
+| wo 30 | reel 16,8 s | Werk | Het logo klapt open tot een atelier waar een site gebouwd wordt; elke koffietas is één werkdag; eindigt tussen echte sites | 3D met code (nieuw: `reel-3d-atelier`) | "Wat zit er in dit logo?" | 12:25, reel op wo-middag (lessen: middag) |
+
+Reelwiel §3: vorm 3D-wereld · kleur teal en licht · muziek marimba en gitaar (eigen, 100 bpm, "Negen koffietassen") · hook raadsel · tempo rustig naar snel · einde logo. Bron en muziek: `weeks/2026-12-28/reel-logo-atelier/` (three.js 0.170.0 en Manrope lokaal nodig, zie `reel.mjs`).

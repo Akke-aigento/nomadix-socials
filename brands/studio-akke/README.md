@@ -34,7 +34,7 @@ Stand 16 okt 2026 (excl. btw): Landing Page €895 (1 pagina, 5–7 werkdagen), 
 
 - **Altijd "excl. btw"** bij een prijs. Geen doorstreepte prijzen, geen kortingen of acties die niet op de site staan.
 - Snelheid altijd met de voorwaarde: de termijn start zodra de materialen (logo, teksten, foto's) binnen zijn. "Werkdagen", niet "dagen".
-- "Acht sites live" mag (staat op de site). Nooit klantaantallen, "tevreden klanten", reviews, sterren, quotes of resultaten (bezoekers, omzet, "+40% leads") die niet aantoonbaar zijn.
+- "Acht sites live" mag (staat op de site). Borletti is offline en staat er niet meer op: nooit meer tonen; BennyRich kwam in de plaats (23-12). Nooit klantaantallen, "tevreden klanten", reviews, sterren, quotes of resultaten (bezoekers, omzet, "+40% leads") die niet aantoonbaar zijn.
 - Cases: enkel wat de site zelf zegt (categorie, omschrijving, kenmerken). Wat een klant van de site vindt, is niet gekend: niet invullen. Yeketi-klant heet altijd "Baram Maro" (nooit een familienaam).
 - AI en tools mogen genoemd worden zoals op de site ("moderne tools zoals Lovable"), zonder te overdrijven.
 - **Geen foto van Akke** tot hij bevestigt welke foto mag (de bureaufoto op "Over Akke" of een nieuwe). De ongebruikte `akke-photo.jpg` in de site-repo (man in pak) nooit gebruiken.

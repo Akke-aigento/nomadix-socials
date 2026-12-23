@@ -110,6 +110,11 @@ Lukt een stap niet, meld dat en stop, en zet niets half in SellQo. Dat geldt voo
   - cases enkel met wat de site zegt;
   - geen foto van Akke zolang de README dat niet toelaat;
   - de Yeketi-klant heet Baram Maro.
+- **Blog "Het atelier" (Akke, 23-12):** één van de vier items komt elke week uit de blog. Lees `content/atelier/*.json` in de repo studioakke en neem het nieuwste artikel met status `live` dat nog niet in het log staat.
+  - Vraag van de week = carrousel: de vraag op slide 1, het antwoord op slide 2, daarna de uitleg. Verbouwing = voor en na, als reel of carrousel. Logboek = reel over wat er misliep.
+  - Het item staat op zichzelf: wie niet doorklikt, heeft toch iets geleerd. CTA "link in bio", UTM naar `/atelier/<slug>`.
+  - Om de twee weken, in de week zonder verbouwing: een story die zaken uitnodigt om zich aan te melden ("Zet jouw zaak op de lijst", link naar `/atelier#verbouwing`).
+  - Een zaak uit De verbouwing enkel tonen als haar artikel `live` staat. Concepten nooit gebruiken. Geen live artikel = gewone week.
 - **Echt beeld:** portfolio-screenshots in `brands/studio-akke/media/`, schermopnames van echte sites en nieuw materiaal van Akke.
 
 ### The Fonske Crawl

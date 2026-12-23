@@ -1,0 +1,6 @@
+import {chromium} from '/opt/node-tools/node_modules/playwright/index.mjs';import http from 'http';import fs from 'fs';
+const [,,a,b,step,dir,port]=process.argv;fs.mkdirSync(dir,{recursive:true});
+http.createServer((q,r)=>{const u=q.url,f=u==='/three.js'?'node_modules/three/build/three.module.min.js':u==='/m.woff2'?'f/package/files/manrope-latin-wght-normal.woff2':'reel/'+(u==='/'?'index.html':u.slice(1));if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':f.endsWith('.js')?'text/javascript':f.endsWith('.html')?'text/html':'font/woff2'});r.end(fs.readFileSync(f))}).listen(+port,'127.0.0.1');
+const br=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}),p=await br.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto(`http://127.0.0.1:${port}/`);await p.waitForFunction('window.klaar2');await p.evaluate(()=>window.klaar);await p.evaluate(()=>document.fonts.ready);
+const t0=Date.now();for(let i=+a;i<+b;i+=+step){await p.evaluate(t=>setT(t),i/30);await p.screenshot({path:`${dir}/f${String(i).padStart(5,'0')}.jpg`,type:'jpeg',quality:93})}console.log('ms/beeld',(Date.now()-t0)/Math.ceil((b-a)/step));await br.close();process.exit()

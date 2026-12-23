@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="nx-reel" content="1080x1920" data-duration="16.8" data-fps="30">
+<style>@font-face{font-family:M;src:url(/m.woff2);font-weight:200 800}*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0b1a2e;font-family:M,Inter,sans-serif}
+#doek{position:absolute;inset:0;width:1080px;height:1920px}#t{position:absolute;left:80px;right:80px;top:222px;text-align:center;font-weight:800;font-size:104px;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+#e{position:absolute;inset:0;background:#0b1a2e;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;text-align:center}#e svg{width:300px}#e b{font-size:112px;font-weight:800;letter-spacing:-.04em}#e span{font-size:50px;font-weight:600;color:#9fe9e4}</style></head><body>
+<canvas id="doek"></canvas><div id="t"></div><div id="e"><svg viewBox="15 9 30 30" fill="none"><defs><linearGradient id="g" x1="18" y1="12" x2="42" y2="36" gradientUnits="userSpaceOnUse"><stop stop-color="#14b8a6"/><stop offset=".5" stop-color="#06b6d4"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs><path d="M30 12l12 6v12l-12 6-12-6V18z" stroke="url(#g)" stroke-width="2.5"/><path d="M30 16l8 4v8l-8 4-8-4v-8z" stroke="url(#g)" stroke-width="2"/><path d="M30 20l6 4-6 4-6-4z" fill="url(#g)"/></svg><b>Studio Akke</b><span>studioakke.com</span></div>
+<script type="module">
+import {SITES} from './beelden.js';import {maak} from './film.js';
+const B=2.4,film=maak(document.querySelector('#doek'),{sites:SITES,doel:()=>0,elke(){},rust:true}),T=document.querySelector('#t'),E=document.querySelector('#e');
+// tijd in maten -> plek in de film
+const K=[[0,0],[.8,.035],[1,.09],[2,.225],[2.15,.262],[4,.455],[4.2,.485],[5,.56],[5.35,.63],[6,.80],[6.45,.865]];
+const plek=m=>{let i=0;while(i<K.length-2&&m>K[i+1][0])i++;const [a,b]=K[i],[c,d]=K[i+1];return b+(d-b)*Math.max(0,Math.min(1,(m-a)/(c-a)))};
+const TX=[[0,1,'Wat zit er in dit logo?',1],[1.08,1.95,'Een atelier.',1],[2.12,3.95,'Elke koffietas is één werkdag.',0],[4.05,5.1,'Andere kleur? Kan.',0],[5.65,6.4,'En dan hang jij ertussen.',1]];
+const KL=['#F0476D','#6C5CE7','#FF8A3D','#1D8FE1'];
+window.klaar=new Promise(r=>setTimeout(r,2500));
+window.setT=t=>{const m=t/B;const k=m<4.25?0:Math.min(3,1+Math.floor((m-4.25)*4));film.zet({naam:'Jouw zaak',kleur:KL[k],om:m>4.5});film.beeld(plek(m),1/30);
+ const x=TX.find(q=>m>=q[0]&&m<q[1]);T.style.opacity=0;if(x){const i=x[0]?Math.min(1,(m-x[0])/.09):1,u=Math.min(1,(x[1]-m)/.06),s=1-Math.pow(1-i,3);T.textContent=x[2];T.style.color=(m<1.5||m>5.4)?'#fff':'#0b1a2e';T.style.opacity=Math.min(i*2,u);T.style.transform=`translateY(${(1-s)*46}px) scale(${.94+.06*s})`}
+ const e=Math.max(0,Math.min(1,(m-6.5)/.06));E.style.opacity=e;E.style.transform=`scale(${1.05-.05*e})`};
+window.klaar2=1;
+</script></body></html>
