@@ -266,3 +266,9 @@ In SellQo gezet op 20-12 (4 rijen: 3 `pending_approval`, story `manual`/sticker;
 | --- | --- | --- | --- | --- |
 | di 29/12 20:15 — sterkste slot, bouwtijd tussen kerst en nieuw | "One of these is a fire hazard." Dunne tegen dikke kabel | 3 A/B-proef | zwart en amber · synthwave, 108 BPM · belofte · bouwt op · vraag + stuur naar | en.json: "Too thick is never a problem. Too thin is a fire hazard." |
 | wo 20/1 20:10 — sterkste slot, 3 weken na de vorige A/B | "Same fuse. Wrong place." Zekering binnen 18 cm van de batterij | 3 A/B-proef | zwart en petrol · minimal techno, 120 BPM · contrast · stilte en klap · les | configurator safetyFuseDesc: binnen 18 cm, beschermt de kabel |
+
+## Op aanvraag: voorraad-story (23-12)
+
+| Dag + uur | Wat | Pijler | Onderwerp | Bron | Labels |
+| --- | --- | --- | --- | --- | --- |
+| wo 23/12, meteen (Akke: "post direct") | story zonder sticker | Product | "One left.": 1000W Powerstation sold out, 500W nog 1, €229 | voorraad van Akke in de chat; prijs en specs live uit SellQo; products/powerstation-500w.png en -1000w.png | pillar product · format voorraad · template stock-story · hook schaarste · caption kort · cta profiel · people nee · bucket explore |

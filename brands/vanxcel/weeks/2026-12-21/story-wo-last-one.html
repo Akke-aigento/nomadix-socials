@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="nx-size" content="1080x1920">
+<title>Powerstations: last one</title>
+<link rel="stylesheet" href="../../brand.css">
+<!-- voorraad-story (pijler Product, op aanvraag Akke 23-12). Voorraad van Akke zelf: 1000W op, 500W nog 1. Prijs en specs live uit SellQo 23-12. -->
+<style>
+  .gone { position:absolute; left:var(--pad); right:var(--pad); top:590px; height:250px; border:2px solid var(--line); border-radius:28px; background:var(--card); display:flex; align-items:center; padding:0 40px; gap:36px; }
+  .gone img { width:190px; height:180px; object-fit:contain; filter:grayscale(1); opacity:.45; }
+  .gone .display { color:var(--mute); font-size:72px; }
+  .gone .so { margin-left:auto; font-size:52px; color:var(--white); border:3px solid var(--white); border-radius:12px; padding:14px 20px 8px; white-space:nowrap; }
+</style>
+</head>
+<body>
+  <div class="glow" style="width:860px; height:760px; left:110px; top:840px"></div>
+  <img class="logo" style="top:260px; left:var(--pad)" src="../../logo-white.svg" alt="VanXcel">
+  <h1 class="display" style="position:absolute; left:var(--pad); right:var(--pad); top:390px; font-size:176px" data-slot="titel" data-label="Titel" data-max="18">One left.</h1>
+  <div class="gone">
+    <img src="../../products/powerstation-1000w.png" alt="">
+    <div class="display" data-slot="op" data-label="Uitverkocht product" data-max="24">1000W<br>Powerstation</div>
+    <div class="display so" data-slot="opl" data-label="Label" data-max="10">Sold out</div>
+  </div>
+  <img class="product" src="../../products/powerstation-500w.png" alt="VanXcel 500W Powerstation" style="left:190px; top:870px; width:700px; height:430px">
+  <div style="position:absolute; left:var(--pad); right:var(--pad); top:1330px">
+    <div style="display:flex; align-items:flex-end; justify-content:space-between">
+      <div class="display" style="font-size:92px" data-slot="naam" data-label="Product" data-max="24">500W Powerstation</div>
+      <div class="price amber" data-slot="prijs" data-label="Prijs" data-max="8">€229</div>
+    </div>
+    <p class="lead" style="margin-top:14px" data-slot="spec" data-label="Specs" data-max="60">560Wh, pure sine wave, 7.85 kg. Link in bio.</p>
+  </div>
+</body>
+</html>
