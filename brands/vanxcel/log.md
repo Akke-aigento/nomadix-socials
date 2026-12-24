@@ -272,3 +272,16 @@ In SellQo gezet op 20-12 (4 rijen: 3 `pending_approval`, story `manual`/sticker;
 | Dag + uur | Wat | Pijler | Onderwerp | Bron | Labels |
 | --- | --- | --- | --- | --- | --- |
 | wo 23/12, meteen (Akke: "post direct") | story zonder sticker | Product | "One left.": 1000W Powerstation sold out, 500W nog 1, €229 | voorraad van Akke in de chat; prijs en specs live uit SellQo; products/powerstation-500w.png en -1000w.png | pillar product · format voorraad · template stock-story · hook schaarste · caption kort · cta profiel · people nee · bucket explore |
+
+## Op aanvraag: 3D-producten die opengaan (24-12)
+
+Akke: "uitwerken en direct plannen voor posts". Beeld: eigen 3D-animaties. Muziek: vrije bestaande muziek (CC0 en publiek domein), zonder stiltes, knips of klikgeluiden (Akke, 23-12). Vorm 16 van het wiel, telkens minstens 3 weken uit elkaar.
+
+| Dag + uur | Wat | Vorm | Muziek · hook · einde | Labels |
+| --- | --- | --- | --- | --- |
+| wo 6/1 20:16, sterkste slot | reel "One box. Replaces four." Omvormer-lader 1500W | 16 exploded view | Grieg, orkest · belofte · eindkaart | exploded-view · product |
+| wo 13/1 20:41 | reel "What is this?" Accuschakelaar 200A | 11 raad het | Offenbach, cancan · vraag · antwoord | raad-het · product |
+| zo 24/1 20:34 | carrousel "One box. Replaces four." 8 beelden | uitleg per aansluiting | geen · belofte · bewaren | carrousel-uitleg · electrical |
+| wo 27/1 20:11 | reel "12 circuits. One feed." Zekeringhouder | 16 exploded view | Roller Fever, disco · cijfer · eindkaart | exploded-view · electrical |
+| wo 17/2 20:23 | reel "Your whole van on one panel" Schakelpaneel | 16 exploded view | Going Bananas · statement · eindkaart | exploded-view · product |
+| wo 10/3 20:37 | reel "One cut-out. Four devices." Stekkerdoos | 16 exploded view | Del Rio Bravo · cijfer · eindkaart | exploded-view · product |
