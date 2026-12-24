@@ -279,9 +279,11 @@ Akke: "uitwerken en direct plannen voor posts". Beeld: eigen 3D-animaties. Muzie
 
 | Dag + uur | Wat | Vorm | Muziek · hook · einde | Labels |
 | --- | --- | --- | --- | --- |
-| wo 6/1 20:16, sterkste slot | reel "One box. Replaces four." Omvormer-lader 1500W | 16 exploded view | Grieg, orkest · belofte · eindkaart | exploded-view · product |
+| wo 6/1 20:16, sterkste slot | reel "5-in-1. One box." Omvormer-lader 1500W | 16 exploded view | Grieg, orkest · belofte · eindkaart | exploded-view · product |
 | wo 13/1 20:41 | reel "What is this?" Accuschakelaar 200A | 11 raad het | Offenbach, cancan · vraag · antwoord | raad-het · product |
-| zo 24/1 20:34 | carrousel "One box. Replaces four." 8 beelden | uitleg per aansluiting | geen · belofte · bewaren | carrousel-uitleg · electrical |
+| zo 24/1 20:34 | carrousel "5-in-1. One box." 8 beelden | uitleg per aansluiting | geen · belofte · bewaren | carrousel-uitleg · electrical |
 | wo 27/1 20:11 | reel "12 circuits. One feed." Zekeringhouder | 16 exploded view | Roller Fever, disco · cijfer · eindkaart | exploded-view · electrical |
 | wo 17/2 20:23 | reel "Your whole van on one panel" Schakelpaneel | 16 exploded view | Going Bananas · statement · eindkaart | exploded-view · product |
 | wo 10/3 20:37 | reel "One cut-out. Four devices." Stekkerdoos | 16 exploded view | Del Rio Bravo · cijfer · eindkaart | exploded-view · product |
+
+Correctie (Akke, 24-12): de omvormer-lader is **5-in-1** (omvormer, acculader, zonnelader, alternatorlader, omschakelaar), nooit "vervangt vier". De automatische zekering reset zichzelf **niet**: ze schakelt vanzelf uit, je zet ze met de hand weer aan.

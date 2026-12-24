@@ -5,6 +5,12 @@ Een geplande taak ("VanXcel IG: weekcontent") voert de **weekroutine** hieronder
 De brand bible staat in het claude.ai-project "Nomadix Socials" (`claude/brand-vanxcel.md`); bij verschil over
 de werkwijze is dit bestand leidend, voor feiten over het merk de bible.
 
+
+## Vaste productfeiten (Akke, 24-12)
+
+- De omvormer-lader is **5-in-1**: omvormer, acculader, MPPT-zonnelader, alternatorlader en automatische omschakelaar. Nooit "4-in-1" of "vervangt vier".
+- De automatische zekering reset zichzelf **niet**. Ze schakelt vanzelf uit; je zet ze met de hand weer aan. Nooit "resets itself".
+
 ## Wat waar staat
 
 | Pad | Wat |
