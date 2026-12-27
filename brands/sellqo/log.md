@@ -35,6 +35,7 @@ Reelwiel §3, reel vr: vorm uitpakken · kleur karton en geel met wisselende ach
 Rekenwerk: € 3,09 = 200 g × € 13,50/kg + 50 g × € 1,20/kg + 100 ml × € 1,10/33 cl (voorbeeldprijzen, door de app zelf berekend). Voorraadrapport: € 240 + 360 + 288 + 1.020 + 552 + 540 = € 3.000.
 Labels: di `tips/rekenvoorbeeld/g-magazijn/cijfer/lang/opslaan/exploit, genre problem-proof` · vr `feature/reel-uitpakken/reel-uitgepakt/vraag/lang/reageren/explore, genre animatie` · zo `feature/beeld-eerst/post-recept/contrast/lang/delen/test(tijd), genre ui-scene-echt`.
 Gevonden: (1) **bug in Uitgepakt**: op het kassaticket krimpt de langste balk (`Slides.tsx` ReceiptSlide, `span` met breedte in % zonder `shrink-0`), waardoor 14 en 12 bestellingen even lang zijn; (2) Recepten inlezen is volgens de role-audit nog niet getest met een echte handgeschreven foto: daarom toont de post een getypte kaart en belooft de caption geen handschrift.
+In SellQo gezet op 27-12: 3 rijen, alle `pending_approval` (4f163357 carrousel, d05be0ec reel, 9cf276f9 post), recept zo via net.http_get (md5 gecontroleerd), geen dubbele uren, raw-URL's 200, melding `social_posts_ready` verstuurd.
 Nog niet gebruikt: `recept_per_maat`, `keuken_cijfers`, `gast_kassa`, `wie_zat_waar`, `klanten_horeca`, `tafel_rapport`, `themas_eigen_opbouw` (zeven thema's), `widget_nu`, `gratis_duidelijk`, `assistent_*`, `printful_pakketten`, `onboarding_licht`.
 
 ## Week van 2026-12-28 — op aanvraag (TASJE-1, gemaakt 22-12)
