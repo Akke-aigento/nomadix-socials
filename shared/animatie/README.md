@@ -20,7 +20,7 @@ Geen beeldmodel, geen ElevenLabs, geen samples. Goedgekeurd door Akke op 22-12 (
 6. Meet: -14 LUFS (±1), piek onder 0 dBFS, bestand onder 9,5 MB.
 
 ## Muziek: ook hier afwisselen
-Nooit hetzelfde genre als de vorige twee reels van dat merk. Al gebruikt: zie `voorbeelden/` en het log. Nog open: bossa, surfrock, chiptune, drum and bass, a-capella-achtig (gefluit in lagen), klassieke strijkers, cowboy, lo-fi, disco, middeleeuwse luit.
+Nooit hetzelfde genre als de vorige twee reels van dat merk. Al gebruikt: zie `voorbeelden/` en het log. Surfrock: loveke `reel-wijs/muziek.py`. Nog open: bossa, chiptune, drum and bass, a-capella-achtig (gefluit in lagen), klassieke strijkers, cowboy, lo-fi, disco, middeleeuwse luit.
 Let op: controleer elke melodienoot tegen het akkoord eronder. Je kan het zelf niet horen; schrijf dus eenvoudige, zekere harmonie.
 Een bibliotheeknummer (ElevenLabs, `MUZIEK.md`) blijft goed voor reels met echt beeld.
 
