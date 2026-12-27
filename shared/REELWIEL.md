@@ -26,6 +26,7 @@ Akke: "dergelijke reels moeten mee in de trein" en "het is vooral belangrijk dat
 | 14 | Schermopname van iets echts | `shared/remotion` |
 | 15 | Foto's met een verhaal | `shared/remotion` |
 | 16 | Exploded view: 3D-product gaat open en weer dicht | VanXcel-studio (Mac: Archief › VanXcel), eerst op 6-1-2027 |
+| 17 | Uitpakken (unboxing): een doos gaat open, er komen echte schermen uit | `brands/sellqo/weeks/2026-12-28/reel-uitgepakt` |
 
 Een nieuwe vorm bedenken mag altijd en is beter dan een oude herhalen. Zet hem dan in de tabel.
 

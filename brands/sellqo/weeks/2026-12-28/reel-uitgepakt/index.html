@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="nx-reel" content="1080x1920" data-duration="15" data-fps="30"><link rel="stylesheet" href="../../../brand.css"><style>
+@font-face{font-family:Caveat;font-weight:700;src:url(../../../fonts/caveat-latin-700-normal.woff2)}
+body{width:1080px;height:1920px;background:#FFCF6B}body>*{position:absolute}
+.bg{inset:0}.stage{left:0;top:0;width:1080px;height:1920px}
+.stage>*{position:absolute}
+.tx{left:50px;right:50px;top:236px;text-align:center;font:800 92px/1.04 Poppins;letter-spacing:-.03em}
+.tx.k{font-size:78px}
+.it{left:50%;filter:drop-shadow(0 34px 34px rgba(0,10,50,.4))}
+#knip{overflow:visible}
+</style></head><body>
+<div class="bg" id="bg"></div>
+<svg class="bg" id="ray" viewBox="0 0 1080 1920"></svg>
+<div class="stage" id="cam">
+ <svg id="achter" width="1080" height="1920" viewBox="0 0 1080 1920" style="overflow:visible"></svg>
+ <img class="it" id="ticket" src="img/ticket.png" style="width:600px"><div class="it" id="kaartw" style="perspective:1600px"><img id="kaart" src="img/kaart.png" style="width:640px;display:block"></div><img class="it" id="krant" src="img/krant.png" style="width:920px">
+ <svg id="voor" width="1080" height="1920" viewBox="0 0 1080 1920" style="overflow:visible"></svg>
+</div>
+<svg class="bg" id="conf" viewBox="0 0 1080 1920"></svg>
+<div class="tx" id="h" style="color:#00145B">Deze doos weet<br><span style="color:#E04A26">alles over je jaar.</span></div>
+<div class="tx k" id="a1" style="color:#fff">9 bestellingen tussen middernacht en 5 uur.</div>
+<div class="tx" id="a2" style="color:#FFCF6B">Slaap jij<br>eigenlijk ooit?</div>
+<div class="tx" id="b1" style="color:#00145B">Je bestseller.</div>
+<div class="tx k" id="b2" style="color:#fff">Die werkte harder<br>dan jij in augustus.</div>
+<div class="tx" id="c1" style="color:#fff">Voorpaginanieuws.</div>
+<div class="tx k" id="c2" style="color:#FFCF6B">Om 23:12? Jij keek<br>toch al op je gsm.</div>
+<div class="tx" id="e1" style="font-size:84px;white-space:nowrap;color:#00145B">Jouw 2026, Uitgepakt.</div>
+<div class="tx" id="e2" style="top:352px;font-size:52px;font-weight:700;color:#E04A26;letter-spacing:-.01em">Ligt klaar in SellQo. Lief of eerlijk?</div>
+<script src="anim.js"></script><script>
+const K='#D9A56B',KL='#ECC791',KD='#B98046',N='#00145B';
+const M=2,W=880,X0=100;
+// achterkant + binnenkant + kleppen; oorsprong bovenrand voorkant op y=0 binnen g
+const rays=()=>{let r='';for(let i=0;i<16;i++){const a=i*Math.PI/8,b=a+Math.PI/16;r+=`<path d="M540 900L${540+1800*Math.cos(a)} ${900+1800*Math.sin(a)}L${540+1800*Math.cos(b)} ${900+1800*Math.sin(b)}z" fill="#fff" opacity=".13"/>`}return r};
+$('ray').innerHTML=`<g id="rg">${rays()}</g>`;
+const cols=[[0,'#FFCF6B'],[4,'#101A5C'],[7,'#FD7B5B'],[10,'#14806F'],[13,'#FFCF6B']];
+let cf='';const rnd=i=>{const x=Math.sin(i*127.1)*43758.5;return x-Math.floor(x)};
+window.setT=u=>{const t=u+1; // eerste seconde ingekort: scènes en muziek lopen op t
+ // achtergrond: cirkel die uit de doos openklapt
+ let k=0;for(let i=0;i<cols.length;i++)if(t>=cols[i][0])k=i;
+ const q=k?out(p(t,cols[k][0],.4)):1,prev=cols[Math.max(0,k-1)][1];
+ $('bg').style.background=`radial-gradient(circle at 540px 1330px, ${cols[k][1]} ${q*1700}px, ${prev} ${q*1700+2}px)`;
+ $('rg').setAttribute('transform',`rotate(${t*7} 540 900)`);$('ray').style.opacity=t<3?0:Math.min(1,(t-3)*3);
+ // doos
+ const open=back(p(t,3,.45)),dn=io(p(t,3.45,.5)),up=io(p(t,13,.5));
+ const y=mix(mix(860,1330,dn),1050,up), H=620;
+ const hop=t<2?-90*(bump(t,.3,.3)+bump(t,.8,.3))-150*bump(t,1.4,.42):0;const sh=t<2?Math.sin(t*44)*20*(bump(t,.15,.6)+bump(t,.75,.5)+1.2*bump(t,1.3,.6)):0, kick=[4,7,10,13].reduce((a,b)=>a+bump(t,b-.06,.3),0);
+ const sq=1-kick*.05;
+ const T=`translate(${540+sh} ${y+H+hop}) rotate(${sh*.16}) scale(${1+kick*.03} ${sq}) translate(-540 ${-H})`;
+ const flap=(s)=>{const a=open; // klep: dicht = naar midden, open = naar buiten
+  const x0=s<0?X0:X0+W, x1=mix(540,s<0?X0-130:X0+W+130,a), hy=mix(-70,-150,Math.sin(Math.min(1,a)*Math.PI*.5));
+  return `<path d="M${x0} 0L${x0+(s<0?60:-60)*(1-a)} ${mix(-90,hy,a)}L${x1} ${mix(-90,hy,a)}L${mix(540,s<0?X0+300:X0+W-300,a)} 0z" fill="${KL}" stroke="${KD}" stroke-width="3"/>`};
+ $('achter').innerHTML=`<g transform="${T}">${t>=3?`<path d="M${X0} 0L${X0+60} -90H${X0+W-60}L${X0+W} 0z" fill="#7A4E22"/>`:''}${flap(-1)}${flap(1)}</g>`;
+ const cut=p(t,2.25,.6);
+ const tape=t<3?`<path d="M492 -90h96v90h-96z" fill="#F6E3BE"/><rect x="492" y="0" width="96" height="190" fill="#F6E3BE"/><path d="M540 -92V${-92+cut*282}" stroke="#7A4E22" stroke-width="${cut?9:0}"/>`:`<path d="M492 0h40l-10 190h-30zM548 0h40v190h-32z" fill="#F6E3BE"/>`;
+ const logo=t>=13.4;
+ $('voor').innerHTML=`<g transform="${T}"><rect x="${X0}" y="0" width="${W}" height="${H}" fill="${K}"/><rect x="${X0}" y="0" width="${W}" height="16" fill="${KL}"/><rect x="${X0+W-70}" y="0" width="70" height="${H}" fill="${KD}" opacity=".35"/>${tape}
+ <g transform="rotate(-2 540 380)"><rect x="210" y="${logo?170:236}" width="660" height="${logo?250:270}" rx="16" fill="#fff"/>${logo?`<image href="../../../logo-navy.png" x="330" y="205" width="420" height="180" preserveAspectRatio="xMidYMid meet"/>`:`<text x="250" y="316" font-family="Poppins" font-weight="800" font-size="60" fill="${N}">Atelier Nord</text><text x="548" y="384" font-family="Inter" font-weight="500" font-size="34" fill="#5a648f">(voorbeeldwinkel)</text><text x="250" y="386" font-family="Inter" font-weight="600" font-size="42" fill="${N}">Inhoud: 1 jaar</text><text x="250" y="450" font-family="Inter" font-weight="500" font-size="36" fill="#C9452A">Breekbaar: bevat herinneringen</text>`}</g></g>
+ ${t>=1.95&&t<3?`<g transform="translate(${mix(900,560,out(p(t,1.95,.28)))} ${y-150+cut*270}) rotate(38)"><path d="M-14 0L14 -20V-120H-14z" fill="#DDE3F5"/><rect x="-26" y="-330" width="52" height="220" rx="20" fill="#FD7B5B"/><rect x="-8" y="-300" width="16" height="90" rx="8" fill="${N}"/></g>`:''}`;
+ // items
+ const it=(id,a,b,yt,w,h,r=0)=>{const e=$(id),i=back(p(t,a,.5)),o=io(p(t,b-.3,.3)),f=back(p(t,13.05+(id=='kaartw'?.12:id=='krant'?.24:0),.5));
+  if(t<a||(t>=b&&t<13)){e.style.visibility='hidden';return}e.style.visibility='visible';
+  let x=0,yy=mix(y+40,yt,i),rr=r+Math.sin((t-a)*2.4)*1.1,s=mix(.5,1,Math.min(1,i));
+  if(t>=13){const F={ticket:[-250,560,-11,.62],kaartw:[250,570,10,.66],krant:[0,640,-2,.6]}[id];x=F[0];yy=mix(y+60,F[1],f);rr=F[2]+Math.sin(t*2.2+x)*1.2;s=F[3]}
+  else{x=o*-1000*(id=='kaartw'?-1:1);rr+=o*-24*(id=='kaartw'?-1:1)}
+  e.style.top=0;e.style.transformOrigin='50% 50%';e.style.transform=`translate(${-w/2+x}px,${yy-(1-s)*h/2+(t>=13?0:0)}px) rotate(${rr}deg) scale(${s})`};
+ it('ticket',4,7,470,600,925,-2);it('kaartw',7,10,480,640,840,2);it('krant',10,13,520,920,725,-3);
+ $('kaart').style.transform=t<13?`rotateY(${mix(540,0,out(p(t,7,1)))+Math.sin((t-7)*2.6)*10}deg)`:'none';
+ if(t>=10&&t<13){const s=out(p(t,10,.62));const o=io(p(t,12.7,.3));$('krant').style.transform=`translate(${-460-o*1000}px,${mix(700,520,s)}px) rotate(${mix(-1083,-3,s)}deg) scale(${mix(.05,1,s)+bump(t,10.6,.25)*.05})`}
+ // tekst
+ $('h').style.visibility=t<3?'visible':'hidden';$('h').style.transform=`scale(${1+bump(t,1,.35)*.04})`;
+ pop('a1',t,4.25,5.5,{y:-40});pop('a2',t,5.5,6.85,{y:0,s:1.5});pop('b1',t,7.25,8.5,{y:-40});pop('b2',t,8.5,9.85,{y:0,s:1.5});pop('c1',t,10.5,11.5,{y:-40});pop('c2',t,11.5,12.85,{y:0,s:1.5});
+ pop('e1',t,13.3,99,{y:-40});pop('e2',t,14,99,{y:0,s:1.4});
+ // confetti bij openen en slot
+ cf='';for(const [s,n] of [[3,46],[13,70]])if(t>s&&t<s+2.9)for(let i=0;i<n;i++){const d=t-s,a=-Math.PI/2+(rnd(i+s)-.5)*2.1,v=900+rnd(i*3+s)*1300,xx=540+Math.cos(a)*v*d*.62,yy=y+Math.sin(a)*v*d*.8+900*d*d;cf+=`<rect x="-11" y="-7" width="22" height="14" rx="3" fill="${['#FD7B5B','#00145B','#fff','#3E5BD6','#1FA971'][i%5]}" transform="translate(${xx} ${yy}) rotate(${i*40+d*400*(i%2?1:-1)}) scale(1 ${Math.cos(d*9+i)})"/>`}
+ $('conf').innerHTML=cf;
+};setT(0);</script></body></html>

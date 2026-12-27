@@ -11,6 +11,32 @@ Wat er gepost is, per week (maandag). Lees dit vóór je een nieuwe week maakt: 
 
 Gespreid (tasje ook op ma 28/12): telkens minstens 3 weken ertussen (REELWIEL §3).
 
+## Week van 2026-12-28 — weektaak (gemaakt 27-12)
+
+3 nieuwe items + de tasje-reel op aanvraag van ma 28/12 (telt mee als code-reel) = 4. Instagram **gekoppeld**, alle drie `pending_approval`. Geen sticker-story: de vier van 24/11 tot 15/12 gingen nooit online. Geen links in captions, dus geen UTM.
+Bron voor claims: sellqo-repo (main d4528fe): changelog `uitgepakt`, `uitgepakt_delen`, `stock_report`, `recept_inlezen`, `kaart_food_cost`; helpartikel `uitgepakt` (live); live `pricing_plans` (`yearUnboxed` staat aan in elk plan); cron `uitgepakt-jaarlijks` actief (1 jan 10:00 Brussel, dus de reel gaat pas 's avonds). Inventarisregels: wolterskluwer.com, cnc-cbn.be art. III.89, dezaak.nl (tel zo dicht mogelijk bij 31 dec, nooit aan verkoopprijs), accountable.eu (aankoopprijs excl. btw tenzij niet aftrekbaar).
+**Echt beeld (nieuwe weg):** de echte schermen van de app, gerenderd met het harnas in de sellqo-repo (`scripts/harness`, tijdelijke scenario's, niets gecommit) en voorbeelddata: kassaticket, ruilkaart en krant uit Uitgepakt, Voorraadrapport, nakijklijst van Recepten inlezen. Zo kunnen we beheerschermen tonen zonder login. Aangepast tegenover de app: vlag- en maan-emoji vervangen door getekende vlaggen en maan (geen emoji in beelden), en de balken op het ticket op schaal gezet (zie bug 1).
+Geen nieuw materiaal van Akke (mediabibliotheek = kopieën van posts). Meetdata 30 d: bereik 2–26, scores 0–50, ruis; geen signalen van Akke. Toegepast uit `lessen.md`: hook `cijfer`, tips + `opslaan` op de avond, geen `lijst`, vooral `explore`, reel voor bereik.
+Onafhankelijke review (subagent): carrousel 10, reel **9 (afgekeurd)**, post 11. Verwerkt: reel 1 s korter en nieuwe hook, naam "Uitgepakt" in beeld, "(voorbeeldwinkel)" op het etiket, balken juist, cover zonder confetti; slide 6 en caption zeggen nu eerst tellen, dan rapport (een rapport achteraf is een reconstructie zonder handmatige correcties); slides 3, 4 en 5 leesbaarder; post: derde ingrediënt zichtbaar, "Voorbeeld: kost per portie". Niet verwerkt: kleine tekst binnen de echte schermen, donker hengsel van het witte logo.
+Score na verwerking (eigen herbeoordeling): carrousel 11, reel 11, post 11.
+
+| Dag + uur | Wat | Pijler | Idee | Structuur / format | Hook | Score |
+| --- | --- | --- | --- | --- | --- | --- |
+| di 29/12 20:25 — na sluiting, administratietijd, twee dagen vóór 31 december | carrousel (7) | Ondernemerstips | Eén vergeten doos (24 mokken × € 10) = € 240 minder winst op papier; waar ze ligt, aan welke prijs je telt, Voorraadrapport, telblad | **Problem-Proof** / g-magazijn (nieuw, getekend, per slide een andere kleur) | cijfer ("Eén doos vergeten. Je winst klopt € 240 niet.") | 11/12 |
+| vr 01/01 20:15 — sterkste slot (20u) en ruim na 10:00, wanneer Uitgepakt klaarstaat | reel (15 s, eigen muziek "Inhoud: één jaar") | Feature | Unboxing van je jaar: kassaticket, bestseller als ruilkaart, krant, telkens met een plagerij uit de Eerlijk-stand | **17 Uitpakken** (nieuwe vorm, gok) / reel-uitgepakt | open vraag ("Deze doos weet alles over je jaar.") | 11/12 |
+| zo 03/01 10:40 **(test)** — zondagochtend, nog nooit geprobeerd | post | Feature | Recept van de kok inlezen: per portie, bereiding en kost | beeld-eerst met echt scherm / post-recept (nieuw) | contrast ("Je kok is op vakantie. Zijn stoofvlees niet.") | 11/12 |
+
+De drie vragen:
+- **di carrousel** — naar wie bij jullie donderdag telt of een collega-winkelier. Hook: zaklamp op een vergeten doos + € 240. Eén idee: wat je niet telt, kost je winst op papier.
+- **vr reel** — naar je vennoot of partner die weet dat jij om 23:12 op je gsm kijkt. Hook: een doos die beeft. Eén idee: pak je jaar uit.
+- **zo post** — naar de kok (of wie de recepten in zijn hoofd heeft). Hook: vakantiebriefje op een vettig recept. Eén idee: het recept blijft in de zaak.
+
+Reelwiel §3, reel vr: vorm uitpakken · kleur karton en geel met wisselende achtergrond · muziek disco 120 BPM (eigen, `componeer.py`) · hook raadsel · tempo snel, elke 1–1,5 s iets nieuws · einde vraag. Tegenover ma 28/12 (tasje, crème/koraal, vrolijke pop, belofte, logo) en di 22/12 (schermopname, navy, akoestisch, statement): alle zes anders.
+Rekenwerk: € 3,09 = 200 g × € 13,50/kg + 50 g × € 1,20/kg + 100 ml × € 1,10/33 cl (voorbeeldprijzen, door de app zelf berekend). Voorraadrapport: € 240 + 360 + 288 + 1.020 + 552 + 540 = € 3.000.
+Labels: di `tips/rekenvoorbeeld/g-magazijn/cijfer/lang/opslaan/exploit, genre problem-proof` · vr `feature/reel-uitpakken/reel-uitgepakt/vraag/lang/reageren/explore, genre animatie` · zo `feature/beeld-eerst/post-recept/contrast/lang/delen/test(tijd), genre ui-scene-echt`.
+Gevonden: (1) **bug in Uitgepakt**: op het kassaticket krimpt de langste balk (`Slides.tsx` ReceiptSlide, `span` met breedte in % zonder `shrink-0`), waardoor 14 en 12 bestellingen even lang zijn; (2) Recepten inlezen is volgens de role-audit nog niet getest met een echte handgeschreven foto: daarom toont de post een getypte kaart en belooft de caption geen handschrift.
+Nog niet gebruikt: `recept_per_maat`, `keuken_cijfers`, `gast_kassa`, `wie_zat_waar`, `klanten_horeca`, `tafel_rapport`, `themas_eigen_opbouw` (zeven thema's), `widget_nu`, `gratis_duidelijk`, `assistent_*`, `printful_pakketten`, `onboarding_licht`.
+
 ## Week van 2026-12-28 — op aanvraag (TASJE-1, gemaakt 22-12)
 
 Eén reel op vraag van Akke, buiten de weektaak. De weektaak van 27-12 maakt haar eigen items, op een ander uur en met een ander onderwerp dan het pakket Winkel; deze reel telt als de reel van maandag.
