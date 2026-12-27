@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="nx-reel" content="1080x1920" data-duration="16.8" data-fps="30">
+<link rel="stylesheet" href="../../../brand.css">
+<style>
+:root{--sea:#07545C;--paper:#F1E9D8;--inkk:#14211F}
+body{width:1080px;height:1920px;background:var(--sea)}
+canvas{position:absolute;inset:0}
+.shade{position:absolute;left:0;right:0;top:0;height:960px;background:linear-gradient(180deg,rgba(3,38,42,.95),rgba(3,38,42,.86) 62%,rgba(3,38,42,.6) 78%,transparent)}
+.T{position:absolute;left:72px;right:72px;font-family:"Bebas Neue";line-height:.88;letter-spacing:.005em;color:#fff}
+.T b{font-weight:400;color:var(--amber)}
+#hook{top:236px;font-size:196px}
+#hud{position:absolute;left:72px;right:72px;top:232px;display:flex;justify-content:space-between;align-items:flex-end;font-family:"Bebas Neue";color:#fff}
+#hud .d{font-size:190px;line-height:.8}#hud .d i{font-style:normal;font-size:64px;margin-right:18px;color:rgba(255,255,255,.75);vertical-align:78px;line-height:0}
+#hud .c{font-size:112px;line-height:.8;text-align:right}#hud .c i{font-style:normal;display:block;font-size:44px;line-height:1.1;color:rgba(255,255,255,.75);letter-spacing:.04em}
+.pr{position:absolute;left:0;top:0;width:640px;background:#FBF8F0;padding:22px 22px 0;box-shadow:0 26px 50px rgba(0,20,22,.5),0 3px 6px rgba(0,0,0,.3);transform-origin:50% 50%;will-change:transform}
+.pr img{display:block;width:596px;height:660px;object-fit:cover}
+.pr p{font-family:"Bebas Neue";font-size:66px;line-height:98px;color:var(--inkk);height:96px;letter-spacing:.02em;white-space:nowrap}
+.pr p span{float:right;color:var(--petrol)}
+#end{top:236px;font-size:190px}
+#logo{position:absolute;left:400px;width:280px;top:1500px;background:#04292D;padding:18px 34px;border-radius:16px}
+.paper{position:absolute;inset:0;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .3  0 0 0 0 .27  0 0 0 0 .2  0 0 0 .9 -.2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+</style></head><body>
+<canvas id="cv" width="1080" height="1920"></canvas><div class="paper"></div><div class="shade"></div>
+<div id="prints"></div>
+<div id="hook" class="T">6 months.<br>17 countries.<br><b>One line.</b></div>
+<div id="hud"><div class="d"><i>Day</i><span id="day"></span></div><div class="c"><i>Countries</i><span id="cnt"></span></div></div>
+<div id="end" class="T">Your 2027<br>is still a<br><b>blank map.</b></div>
+<img id="logo" src="../../../logo-white.svg">
+<script src="../../../../../shared/animatie/anim.js"></script><script src="map.js"></script>
+<script>
+const BT=.6,D=16.8,TE=14.4;
+// id, day, land, bijsnijden, rotatie. Land van 1194 volgens de coordinaten (41.37 N 43.27 E): Georgia.
+const ST=[['0043',4,'Bosnia','35% 60%',-4],['0090',9,'Greece','50% 30%',3],['0204',20,'Turkey','50% 35%',-2.5],['0357',41,'Georgia','50% 45%',4],['0486',50,'Azerbaijan','30% 60%',-3.5],['0587',60,'Kazakhstan','60% 40%',2.5],['0995',86,'Kyrgyzstan','50% 70%',3.5],
+['1059',92,'Tajikistan','40% 60%',-4],['1194',118,'Georgia','50% 60%',-3],['1221',123,'Bulgaria','60% 50%',4]];
+ST.forEach((s,i)=>s.t=2.4+i*1.2);
+const P=MAP.pts,cum=[0];for(let i=1;i<P.length;i++)cum[i]=cum[i-1]+Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]);
+const near=(id,day)=>{const q=MAP.pos[id];let b=0,bd=1e9;P.forEach((p,i)=>{const d=Math.hypot(p[0]-q[0],p[1]-q[1])+Math.abs(p[2]-day)*60;if(d<bd){bd=d;b=i}});return b};
+const HOLD=.68,K=[[-.5,0]];ST.forEach(s=>{const c=cum[near(s[0],s[1])];K.push([s.t,c],[s.t+HOLD,c])});K.push([15.15,cum.at(-1)]);
+const S=t=>{if(t<=K[0][0])return 0;for(let i=1;i<K.length;i++)if(t<K[i][0]){const a=K[i-1],b=K[i],x=(t-a[0])/(b[0]-a[0]);return mix(a[1],b[1],x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2)}return cum.at(-1)};
+const at=s=>{let i=1;while(i<P.length-1&&cum[i]<s)i++;const x=cl((s-cum[i-1])/(cum[i]-cum[i-1]||1));return[mix(P[i-1][0],P[i][0],x),mix(P[i-1][1],P[i][1],x),mix(P[i-1][2],P[i][2],x),i]};
+const land=new Path2D(MAP.land),grat=new Path2D(MAP.grat);MAP.C.forEach(c=>c.P=new Path2D(c.p));
+const ord=['Belgium','Germany','Austria','Slovenia','Croatia','Bosnia','Montenegro','Albania','Greece','Turkey','Georgia','Azerbaijan','Kazakhstan','Kyrgyzstan','Tajikistan','Uzbekistan','Bulgaria'];
+const cday={Germany:1.5};const dOf=n=>cday[n]||MAP.C.find(c=>c.n===n).d;
+const LAB={Belgium:[0,-10,34],Germany:[0,-60,64],Austria:[60,-10,36],Croatia:[-60,-60,30],Greece:[-10,-60,46],Turkey:[-120,10,84],Georgia:[-10,-30,42],Azerbaijan:[20,-10,40],Kazakhstan:[150,20,170],Kyrgyzstan:[0,-20,58],Tajikistan:[20,20,46],Uzbekistan:[-60,-40,84],Bulgaria:[0,10,40],Albania:[0,0,24],Bosnia:[-10,-10,28],Slovenia:[0,0,0],Montenegro:[0,0,0]};
+const pd=$('prints');
+const mk=(id,l,d,pos)=>{const e=document.createElement('div');e.className='pr';e.innerHTML=`<img src="../img/${id}.jpg" style="object-position:${pos}"><p>${l}<span>${d}</span></p>`;pd.appendChild(e);return e};
+const HK=mk('0102','Meet Sandy','Day 9','70% 60%');ST.forEach(s=>s.e=mk(s[0],s[2],'Day '+s[1],s[3]));
+const put=(e,x,y,s,r,o=1)=>{e.style.visibility=o>0?'visible':'hidden';e.style.opacity=o;e.style.transform=`translate(${x-320}px,${y-389}px) rotate(${r}deg) scale(${s})`};
+const cx=$('cv').getContext('2d');
+// camera: vloeiend gemiddelde van de autopositie
+const camAt=t=>{let x=0,y=0,n=0;for(let d=-.25;d<=.35;d+=.05){const a=at(S(Math.min(t+d,TE)));x+=a[0];y+=a[1];n++}return[x/n,y/n]};
+window.setT=t=>{
+ const s=S(t)*(1-io(p(t,16.2,.55))),car=at(s),zi=io(p(t,.8,1.5)),zo=io(p(t,TE-.05,.9)),z=zi*(1-zo);
+ const c=camAt(Math.min(t,TE)),kF=.182,kZ=.62;
+ const k=Math.exp(mix(Math.log(kF),Math.log(kZ),z)),X=mix(250,c[0],z),Y=mix(-230,c[1],z),sy=mix(zo>0?960:985,1395,z);
+ const px=(a,b)=>[540+(a-X)*k,sy+(b-Y)*k];
+ cx.setTransform(1,0,0,1,0,0);cx.fillStyle='#0A5F68';cx.fillRect(0,0,1080,1920);
+ cx.setTransform(k,0,0,k,540-X*k,sy-Y*k);cx.lineJoin=cx.lineCap='round';
+ for(const [w,a] of [[46,.10],[30,.14],[16,.2]]){cx.strokeStyle=`rgba(160,226,224,${a})`;cx.lineWidth=w/k*(.45+.55*z);cx.stroke(land)}
+ cx.fillStyle='#D9CDB4';cx.fill(land);cx.strokeStyle='#14312F';cx.lineWidth=2/k;cx.stroke(land);
+ const er=io(p(t,16.2,.55));const day=car[2];let n=0;
+ for(const cn of ord){const C=MAP.C.find(c=>c.n===cn),on=(cn==='Belgium'||day>=dOf(cn)-.01)||zo>0;if(on){n++;cx.globalAlpha=1-er;cx.fillStyle='#FBF4E2';cx.fill(C.P);cx.strokeStyle='rgba(20,49,47,.55)';cx.lineWidth=1.6/k;cx.stroke(C.P);cx.globalAlpha=1}C.on=on}
+ cx.strokeStyle='rgba(10,60,66,.13)';cx.lineWidth=1.3/k;cx.stroke(grat);
+ if(z>.3){cx.textAlign='center';for(const C of MAP.C){const L=LAB[C.n];if(L[2]<44)continue;cx.fillStyle=`rgba(20,49,47,${(C.on?.62:.26)*p(z,.3,.5)})`;cx.font=`${L[2]*1.5}px "Bebas Neue"`;cx.fillText(C.n.toUpperCase().split('').join('\u200a'),C.c[0]+L[0],C.c[1]+L[1])}}
+ // de lijn
+ {const line=()=>{cx.beginPath();cx.moveTo(P[0][0],P[0][1]);for(let i=1;i<car[3];i++)cx.lineTo(P[i][0],P[i][1]);cx.lineTo(car[0],car[1])};
+  const lw=mix(8,13,z);line();cx.strokeStyle='#14211F';cx.lineWidth=(lw+7)/k;cx.stroke();line();cx.strokeStyle='#F59E0B';cx.lineWidth=lw/k;cx.stroke();
+  for(const q of ST)if(t>=q.t&&t<16.25){const m=MAP.pos[q[0]];cx.beginPath();cx.arc(m[0],m[1],mix(6,11,z)/k,0,7);cx.fillStyle='#fff';cx.fill();cx.strokeStyle='#14211F';cx.lineWidth=3.5/k;cx.stroke()}}
+ // kop van de lijn (start: Belgie pulseert vanaf beeld 0)
+ const r=mix(13,20,z)*(1+.18*Math.sin(t*2*Math.PI/BT));cx.beginPath();cx.arc(car[0],car[1],(r+13)/k,0,7);cx.fillStyle='rgba(245,158,11,.32)';cx.fill();cx.beginPath();cx.arc(car[0],car[1],r/k,0,7);cx.fillStyle='#F59E0B';cx.fill();cx.strokeStyle='#14211F';cx.lineWidth=5/k;cx.stroke();
+document.querySelector('.shade').style.opacity=1-.22*z;
+ // teksten
+ const ho=1-io(p(t,1.75,.35));$('hook').style.opacity=ho;$('hook').style.transform=`translateY(${-60*(1-ho)}px)`;
+ const hu=p(t,2.05,.3)*(1-p(t,TE-.05,.2));$('hud').style.opacity=hu;$('day').textContent=Math.max(1,Math.floor(day));$('cnt').textContent=Math.min(17,n)+'/17';
+ // foto's
+ const hq=io(p(t,1.35,.6));put(HK,mix(600,1600,hq),mix(1310,1500,hq),.72,mix(4,24,hq),hq<1?1:0);
+ ST.forEach((q,i)=>{const nx=q.t+HOLD+.06,a=q.t-.12,m=px(...MAP.pos[q[0]]);
+  if(t<TE+.05){q.e.querySelector('p').style.color=q.e.querySelector('span').style.color='';if(t<a||t>nx+.2){put(q.e,0,0,1,0,0);return}
+   const kI=back(p(t,a,.3)),kO=p(t,nx-.1,.26);let sc=mix(1.35,1,kI)*mix(1,.06,io(kO)),y=mix(850,m[1],io(kO))+(1-kI)*60,x=mix(540,m[0],io(kO));
+   put(q.e,x,y,sc*(1+.02*(t-q.t)),q[4]*(1+(1-kI)),Math.min(1,p(t,a,.1)*1)*(1-p(kO,.8,.2)))}
+  else{const d=TE+.1+i*.05,kk=back(p(t,d,.32));q.e.querySelector('p').style.color=q.e.querySelector('span').style.color='transparent';
+   const gx=540+(i-4.5)*88,gy=1290+(i-4.5)*(i-4.5)*5;put(q.e,gx,gy+(1-kk)*420,.42,(i-4.5)*4,p(t,d,.08))}});
+ const ek=t<TE+.15?0:1;$('end').style.visibility=ek?'visible':'hidden';$('end').style.opacity=p(t,TE+.15,.25);$('end').style.transform=`translateY(${40*(1-out(p(t,TE+.15,.4)))}px)`;
+ $('logo').style.opacity=p(t,TE+.7,.3);
+};
+setT(0);
+</script></body></html>

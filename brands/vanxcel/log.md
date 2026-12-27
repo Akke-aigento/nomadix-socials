@@ -287,3 +287,28 @@ Akke: "uitwerken en direct plannen voor posts". Beeld: eigen 3D-animaties. Muzie
 | wo 10/3 20:37 | reel "One cut-out. Four devices." Stekkerdoos | 16 exploded view | Del Rio Bravo · cijfer · eindkaart | exploded-view · product |
 
 Correctie (Akke, 24-12): de omvormer-lader is **5-in-1** (omvormer, acculader, zonnelader, alternatorlader, omschakelaar), nooit "vervangt vier". De automatische zekering reset zichzelf **niet**: ze schakelt vanzelf uit, je zet ze met de hand weer aan.
+
+## Week van 2026-12-28 (REELS-3: 4 items, waarvan 1 op aanvraag)
+
+Instagram **gekoppeld**: carrousel, reel (bibliotheekmuziek in de MP4) en post op `pending_approval`. De A/B-reel "fire hazard" (di 29/12, op aanvraag, al goedgekeurd) telt mee als code-reel. Geen story: het minimum is 2 reels + carrousel + post of story.
+Leren: journey-carrousel met verhaal-hook ma-avond blijft het sterkst (46,2 · 33,3 · 62,5), maar de reeks "luchten" zakte (10,0 op 21/12) → deze keer één verrassend beeld als hook en een bewaarreden (coördinaten). Reel-kies haalde 118 bereik en score 0 → andere vorm (kaart, nooit gedaan: de gok van REELWIEL §3.6). Post: nieuw, eerste `grap`-hook van dit merk.
+Signalen Akke (30 d): kat-carrousel geschrapt (14-12) → kat blijft weg. Nieuw materiaal Akke: geen (enkel eigen posts en 3D-beelden in `media_assets`).
+Landen nagerekend met de coördinaten (Natural Earth 10m): foto's 0802, 0804, 0811, 0812, 0815 heten "kyrgyzstan" in media.json maar liggen in **Kazachstan** (42,98–43,07 N, 78,43–78,56 E); 1194 heet "turkey" maar ligt in **Georgië**. In de posts staat het juiste land; media.json is op dat punt niet gewijzigd.
+Vervaagd: nummerplaten (0178, 0102, 0357, 0486, 0740, 1221) en grille-letters. Enkel foto's, dus geen clipcheck.
+
+| Dag | Wat | Pijler | Onderwerp | Media | Uur + reden | Labels |
+| --- | --- | --- | --- | --- | --- | --- |
+| ma 28/12 | carrousel (8), Value-Stack, beeld eerst, tekst boven, routekaartje + echte coördinaten op elke slide | Journey | "There's a forest in this lake.": dag 74 en 75 in Zuidoost-Kazachstan (rivier, rode canyon, regenboog, gravel, yurts, kloof) → "Put it on the 2027 list." | vx-…-0811, 0787, 0793, 0802, 0804, 0815, 0825, 0812 | 20:25, avondvenster; journey-carrousel ma-avond 8× beste slot | pillar journey · format carrousel-verhaal · genre value-stack · template carrousel-coordinates · hook verhaal · caption lang · cta delen · people nee · bucket exploit · quality 11 |
+| vr 1/1 | reel (16,8 s, muziek "Gravel" 100 BPM, stop = 2 tellen), kaart die zich tekent met 10 echte foto's | Journey | "6 months. 17 countries. One line.": van Soumagne naar Kirgizië en terug → de lijn wist zich: "Your 2027 is still a blank map." | vx-…-0102, 0043, 0090, 0204, 0357, 0486, 0587, 0995, 1059, 1194, 1221 | 17:10 **(test)**: nieuwjaarsdag late namiddag, iedereen op de zetel; vrijdag 17 u nog nooit geprobeerd. Het sterkste slot is voor de reel van di | pillar journey · format reel-kaart · genre kaart-tekent · template map-line · hook cijfer · caption middel · cta reageren · people ja · bucket test · experiment inhoud · quality 11 |
+| zo 3/1 | post (1 beeld), echte foto + automatisch antwoord | Journey | "Out of office.": Sandy antwoordt op je mail vanop een vlakte in Turkije (dag 19), "please contact the sheep" | vx-2022-04-20-turkey-0178 | 20:50, zondagavond vóór de eerste werkweek van het jaar | pillar journey · format auto-reply · genre echte-foto · template out-of-office · hook grap · caption middel · cta delen · people ja · bucket explore · quality 11 |
+
+Reelwiel, zes punten (reel-one-line tegenover fire-hazard en roads): vorm kaart (A/B-proef / clips) · kleur petrol en papier (zwart-amber / foto's) · muziek bluesrock (synthwave / filmisch) · hook cijfer (belofte / vraag) · tempo rijden-stoppen op de beat (bouwt op / vast 4 tellen) · einde lijn wist zich, lus naar beeld 0 (vraag + stuur naar / vraag). Zes van zes anders.
+
+De drie vragen (POSTS-2 §2):
+- **Carrousel** · naar wie de route kiest op de volgende reis; bewaren om de coördinaten · hook: boomstammen in een groen meer + "There's a forest in this lake." · één idee: Kazachstan is meer dan vlakte, in twee dagen.
+- **Reel** · naar je co-driver op nieuwjaarsdag · hook: titel + Sandy + een lijn die vertrekt · één idee: één lijn voor de hele reis, en jouw kaart is nog leeg.
+- **Post** · naar de collega die morgen zijn mailbox weer opent · hook: "Out of office." onder Sandy op een lege vlakte · één idee: onbereikbaar zijn.
+
+Kwaliteitspoort (zelf / onafhankelijke subagent / zelf na fixes): carrousel 11 / 11 / 11, reel 10 / 9 / 11, post 11 / 11 / 11. Verwerkt na review: reelfoto's vliegen weg zodra de lijn vertrekt (teller en foto spreken elkaar niet meer tegen), twee foto's minder, volledige lijn ruim een seconde in beeld, kleine landnamen weg, cover met de volledige lijn; carrousel: coördinaten ook op slide 8, "pines" → "forest", lichter verloop, caption "sand" i.p.v. "steppe"; post: "1984 Land Cruiser · auto-reply" en "Mon 08:59". Bewust behouden: de schapen (grap; schapen op de weg dag 20, clip 0196). Niet gedaan: tweede oproep in beeld bij de reel (één idee, einde wisselen).
+Kaart: Natural Earth 50m (publiek domein), punten uit media.json; script `weeks/2026-12-28/reel-one-line/geo-bake.mjs` (npm: world-atlas, topojson-client, d3-geo). Enkel de grenzen van de 17 bezochte landen getekend. Nieuwe templates: `carrousel-coordinates` (make-carrousel.py), `map-line`, `out-of-office`.
+Muziek: Gravel (laatst 02-12; vorige reels synthwave en filmisch).

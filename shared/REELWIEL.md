@@ -15,7 +15,7 @@ Akke: "dergelijke reels moeten mee in de trein" en "het is vooral belangrijk dat
 | 3 | A/B-proef: twee dezelfde, één gaat mis | `brands/vanxcel/weeks/2026-12-28/reel-fire-hazard` |
 | 4 | Groepschat of berichten | `brands/fonske/weeks/2026-12-28/reel-groupchat` |
 | 5 | Spraakbericht: golfvorm + ondertitels | nog te maken |
-| 6 | Kaart of route die zich tekent | nog te maken |
+| 6 | Kaart of route die zich tekent | `brands/vanxcel/weeks/2026-12-28/reel-one-line` |
 | 7 | Split-screen: hij/zij, zaal/keuken, vroeger/nu | nog te maken |
 | 8 | 8-bit spelletje (levens, score, eindbaas) | nog te maken |
 | 9 | Voorwerp vertelt (bonnetje, ticket, factuur, doos) | nog te maken |

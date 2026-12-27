@@ -1,0 +1,13 @@
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,20,22,.8) 0,rgba(4,20,22,.5) 26%,rgba(4,20,22,.04) 44%,transparent 74%,rgba(4,20,22,.6) 100%)}
+.tx{position:absolute;left:64px;right:64px;top:60px;color:#fff}
+.day{font:400 62px/1 "Bebas Neue";letter-spacing:.04em;color:#fff;margin-bottom:14px}
+h1{font:400 154px/.88 "Bebas Neue";letter-spacing:.005em;text-shadow:0 2px 30px rgba(0,20,22,.35)}h1 b{font-weight:400;color:#8FE3DF}
+p{font:500 40px/1.32 Inter;margin-top:20px;color:#fff;white-space:pre-line;text-shadow:0 1px 14px rgba(0,20,22,.6)}
+.ft{position:absolute;left:48px;right:48px;bottom:44px;display:flex;align-items:center;gap:30px;color:#fff;background:rgba(4,30,33,.86);border-radius:22px;padding:14px 40px 14px 18px}
+.map{width:176px;flex:none}
+.map polyline{fill:none;stroke:#fff;stroke-width:4;stroke-dasharray:2 8;stroke-linecap:round;opacity:.85}
+.map circle{fill:#fff}.map .h{fill:rgba(245,158,11,.35)}.map .c{fill:#F59E0B;stroke:#fff;stroke-width:3}
+.co{font:400 62px/1 "Bebas Neue";letter-spacing:.03em}
+.ft em{font:700 34px/1 Inter;color:rgba(255,255,255,.8);margin-left:auto}
+.sw{margin-left:auto;background:#fff;color:#0A0A0A;border-radius:99px;padding:16px 32px;font:700 34px/1 Inter}
+.cover h1{font-size:172px}
